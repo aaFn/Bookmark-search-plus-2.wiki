@@ -4,7 +4,7 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
-- 2.0.3 Nugs and improvements
+- 2.0.3 Bugs and improvements
 	- Corrected bug on search result highlight showing all items under first open ancestor,
       and not just the ones at higher level on the path to that ancestor
     	https://github.com/aaFn/Bookmark-search-plus-2/issues/6
