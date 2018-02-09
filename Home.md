@@ -11,7 +11,7 @@ Release notes:
     - Corrected behavior of insert (right click) an item into a folde and not before it,
       to better mimick the natve FF Bookmark sidebar behavior.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/5
-    - Changed the keyboard shortcut to Ctrl+Q for not hitting already existing combinations
+    - Changed the keyboard shortcut to Ctrl+Shift+Q for not hitting already existing combinations
       on FF .. Ctrl+Shift+Q seems "free" in FF today.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/4
     - Changed default state of folders when no info on them (add-on install load, or new folder)
