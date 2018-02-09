@@ -14,7 +14,7 @@ Release notes:
     - Changed the keyboard shortcut to Ctrl+Shift+B in Linux and to Ctrl+Q for other platforms,
       for not hitting already existing combinations on FF .. (which vary by platform)
         https://github.com/aaFn/Bookmark-search-plus-2/issues/4
-    - Changed default state of folders when no info on them (add-on install load, or new folder)
+    - Changed default state of folders when no info on them (add-on install, or new folder)
       so that the folder is now closed by default.
       That should make life easier for people with large number of bookmarks, and is also
       preparing for visual perf improvement with asynchronous/background load and display,
