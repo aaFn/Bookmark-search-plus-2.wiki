@@ -12,7 +12,7 @@ Release notes:
       to better mimick the natve FF Bookmark sidebar behavior.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/5
     - Changed the keyboard shortcut to Ctrl+Q for not hitting already existing combinations
-      on FF .. Ctrl+Q seems "free" in FF today.
+      on FF .. Ctrl+Shift+Q seems "free" in FF today.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/4
     - Changed default state of folders when no info on them (add-on install load, or new folder)
       so that the folder is now closed by default.
