@@ -5,10 +5,10 @@ Please find here the release notes, TODO's and limitations I know of today.
 Release notes:
 --------------
 - 2.0.3 Bugs and improvements
-	- Corrected bug on search result highlight showing all items under first open ancestor,
+    - Corrected bug on search result highlight showing all items under first open ancestor,
       and not just the ones at higher level on the path to that ancestor
     	https://github.com/aaFn/Bookmark-search-plus-2/issues/6
-    - Corrected behavior of insert (right click) an item into a folde and not before it,
+    - Corrected behavior of insert (right click) an item into a folder and not before it,
       to better mimick the natve FF Bookmark sidebar behavior.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/5
     - Changed the keyboard shortcut to Ctrl+Shift+B in Linux and to Ctrl+Q for other platforms,
