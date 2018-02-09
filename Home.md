@@ -36,7 +36,7 @@ LIMitations / TODO's:
   context menu, add middle click action.
     https://github.com/aaFn/Bookmark-search-plus-2/issues/3
 
-- TODO: Start to display even when not is all loaded. Enable search, but identify
+- TODO: Start to display even when not all is loaded/ready. Enable search, but identify
   those search result rows which cannot be shown yet, because not yet loaded/displayed,
   and disable the "Show" action from context menu.
     https://github.com/aaFn/Bookmark-search-plus-2/issues/2
