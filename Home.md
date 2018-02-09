@@ -113,3 +113,6 @@ LIMitations / TODO's:
 
 - LIM: No management / display of bookmark tags, keywords, description field .. as Firefox does
   not expose those fields through its Web Extension API's.
+
+- LIM: No way to synchronize the folders open state with the native FF bookmarks sidebar,
+  or with the "All bookmarks" window, as this is not exposed by the Web Extension API's.
