@@ -71,7 +71,7 @@ LIMitations / TODO's:
 - TODO: Add section to show the current tab as a "simili bookmark", allowing:
     - local (inside sidebar, more practical) drag & drop for bookmark creation,
     - on double click or right click menu, expands as a tabs panel for switching very quickly when we
-      large number of open tabs (similar to "Tab Sidebar" and "Vertical Tabs Reloaded" add-ons),
+      have large number of open tabs (similar to "Tab Sidebar" and "Vertical Tabs Reloaded" add-ons),
     - double click back or right click menu on it to restore the Bookmarks view,
     - and most of all to search on them (not available in the two mentioned add-ons).
 
