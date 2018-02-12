@@ -4,6 +4,32 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.4 Bugs and improvements
+    - Display text besides the animated waiting image at add-on load, to explain this is is for
+      loading and preparing bookmarks pane.
+    - Added some perf measurements in traces about loading & displaying, to prepare for
+      assessing any perfs impact or display improvements of true asynchronous load when coming.
+    - Display in traces font-family and size used by the platform to prepare for adding an option
+      later of setting fonts.
+    - Cosmetics on row highlighting
+    - Streamlined display structure to gain a few marginal perfs.
+    - Removed a weird effect on continuous window actions (= drag, move vertical scroll bar ..)
+      being delayed or perturbed while loading favicons = hashed move, non responsive for some
+      time, action registered but happening much later ..
+      Looks ok now, but not sure of the exact cause, signal me if there is still some problems.
+    - Added "Show bookmark" action in results context menu in search pane, as another
+      way to show the source row, in addition to clicking outside favicon or text part.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/3 
+    - Added Shift+Click to systematically open a bookmark or search result in current tab,
+      wherever we click on the row (without Shift, this is only when clicking on the favicon
+      or on the text).
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/3 
+    - Configured Middle click on bookmarks to open in a new tab next to current bookmark.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/3 
+    - Corrected a bug when dragging a tab over results rows and going to bookmarks pane,
+      triggering a TypeError: row is undefined.
+    - Corrected a bug where menu entries in bold (= default) in a context menu were not actioned.
+    - Corrected a few minor bugs, no effect, but cleaner without them.
 - 2.0.3 Bugs and improvements
     - Corrected bug on search result highlight showing all items under first open ancestor,
       and not just the ones at higher level on the path to that ancestor
@@ -26,16 +52,6 @@ Release notes:
 
 LIMitations / TODO's:
 ---------------------
-- BUG: When drawing a tab to bookmark it and it goes over results rows, apparently getting
-  TypeError: row is undefined  panel.js:1972:9 -> bkmkDragEnterHandler
-  TypeError: row is undefined  panel.js:2008:9 -> bkmkDragOverHandler
-  TypeError: row is undefined  panel.js:2075:9 -> bkmkDragExitHandler
-  TypeError: row is undefined  panel.js:2045:9 -> bkmkDragLeaveHandler
-
-- TODO: Enrich behavior on search result clicks, add a "Show in bookmarks" action in
-  context menu, add middle click action.
-    https://github.com/aaFn/Bookmark-search-plus-2/issues/3
-
 - TODO: Start to display even when not all is loaded/ready. Enable search, but identify
   those search result rows which cannot be shown yet, because not yet loaded/displayed,
   and disable the "Show" action from context menu.
@@ -43,9 +59,6 @@ LIMitations / TODO's:
  
 - TODO: Internationalization (i18n) of the UI with users who want to help.
   Currently only english available.
-
-- TODO: more tests under Linux ? Indeed, some behavior (and Firefox bugs ...) are different
-  from Windows.
 
 - TODO: I have no Mac nor Open/FreeBSD, cannot verify how this is behaving under them, and if
   there are also variations / different bugs there .. I am hoping that since these are all
