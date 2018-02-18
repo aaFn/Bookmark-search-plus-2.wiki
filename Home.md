@@ -4,6 +4,55 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.5 Bugs and improvements
+    - Added support for drag and dropping the (i) icon of the Location bar
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/8
+    - Changed shortcut for MacOS to Alt+B
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/4
+    - Corrected a bug when copy-pasting into a folder
+    - Changed cut behavior to leave bookmark in place, but dimmed, until it is
+      pasted (moved) into its new place.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/15
+    - Changed menu "Paste" action to "paste before" to make it more obvious, compared
+      to "Paste into".
+    - Removed a limitation that inserting/creating a bookmark was not visible immediately
+      when under a closed folder which was however expanded because of a show result in bookmark
+      pane.
+    - Corrected a bug when dragging a link to the bookmark tree and its title had special
+      characters like "|", which made the properties panel showing trunked information.
+    - Changed order of actions in search result context menu for a bookmark to ensure the default
+      action is always at top.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/3
+    - Revamped a little the Options panel.
+    - Changed default behavior on search results to always "Show bookmark" only (unless Shift is
+      pressed at same time, which is opening the result bookmark in active tab at same time).
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/14
+    - Added an Advanced mode preference for users who want to keep a varying behavior when clicking on
+      different parts of a search result bookmark, like was the case in old "Sidebar Bookmark
+      Search Plus" (default being not checked, in line with previous item):
+      - "Show bookmark" only when clicking outside favicon and text,
+      - "Show bookmark" + "Open" in active tab when clicking on favicon or text.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/14 
+    - Improved context menu in Advanced mode on search result bookmarks, to highlight "Show bookmark"
+      as default action when right clicking outside of favicon and text, and "Open" when
+      right clicking on favicon or text.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/3
+    - Added quit context menu through Esc key without selecting anything when the sidebar has
+      focus
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/9 
+    - Added close search on pressing Esc key when the search input has focus
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/10
+    - Added a preference <[ ] On "Show bookmark", force state to open for all ancestor folders of shown
+      bookmark> to set to open state all folders leading to the bookmark being shown from a search
+      result.
+      Default value of the preference is unchecked = those folder have their current state untouched,
+      showing all bookmarks on the path to the selected one independent of close or open state
+      of their folders. When checked, those folders are forced to open state.
+      In both cases, checked or unchecked, the user can modify the state of folders by clicking
+      on twisties.
+      And when closing the search, the tree is reset to the state of each folder at moment of
+      search close: open folders remain open, and closed folders have their bookmarks hidden again.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/6
 - 2.0.4 Bugs and improvements
     - Display text besides the animated waiting image at add-on load, to explain this is is for
       loading and preparing bookmarks pane.
