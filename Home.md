@@ -14,7 +14,7 @@ Release notes:
       "tahoma" under Windows 7, ending in a very different look.
     - Decreased fonts from 13px to 12px on Mac, like in Linux, as it was a little too big
       compared to native FF Bookmark sidebar.
-    - Added "Open parent(s)" action in context menu of an highlighted result, to open all parent
+    - Added "Open parent(s)" action in context menu of a shown result, to open all parent
       folders if the row was hidden, and if the preference "After "Show Bookmark", leave bookmark
       open by default when closing search" is not set (if set, Open parent(s) is done automatically).
     - Simplified wording for preferences, using shorter sentences for better readability.
