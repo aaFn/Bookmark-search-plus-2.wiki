@@ -4,6 +4,31 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.6 Improvements
+    - Added dynamic refresh of search results (if there is a search active) when a bookmark or
+      folder (but not a separator) is created, modified or removed.
+      This allows to keep the search pane active for longer, while working on  the tree.
+    - Adapted fonts on Windows platform so that Windows 7 looks more in line with Windows 10,
+      specifying "Segoe UI" instead of "caption". This results in no change for Windows 10,
+      as "caption" is mapped to "Segoe UI" in that platform. However, "caption" was mapped to
+      "tahoma" under Windows 7, ending in a very different look.
+    - Decreased fonts from 13px to 12px on Mac, like in Linux, as it was a little too big
+      compared to native FF Bookmark sidebar.
+    - Added "Open parent(s)" action in context menu of an highlighted result, to open all parent
+      folders if the row was hidden, and if the preference "After "Show Bookmark", leave bookmark
+      open by default when closing search" is not set (if set, Open parent(s) is done automatically).
+    - Simplified wording for preferences, using shorter sentences for better readability.
+    - Gained around 10% on display performances during initial load by removing the usage of
+      DocumentFragment, which was supposed to improve things but apparently doesn't ..
+    - Prepared things for the experimental delayed load feature for large bookmark trees,
+      which should accelerate significantly the availability of the sidebar interface.
+      There is however a caveat :-(
+      Per documentation, FF does not give the separators when calling bookmarks.getChildren()
+      (nor bookmarks.get()) ..!
+      So I have to stick for now to bookmarks.getTree() (or bookmarks.getSubTree()) which is still
+      long in itself, and I have no way to break it in smaller pieces ..
+      However, from experience, this is around 1/3rd of the total time, so that should still allow
+      to be faster by a factor of around 3 for people with large number of bookmarks ...
 - 2.0.5 Bugs and improvements
     - Added support for drag and dropping the (i) icon of the Location bar
         https://github.com/aaFn/Bookmark-search-plus-2/issues/8
@@ -175,6 +200,7 @@ LIMitations / TODO's:
 
 - LIM: No management / display of bookmark tags, keywords, description field .. as Firefox does
   not expose those fields through its Web Extension API's.
+  See https://bugzilla.mozilla.org/show_bug.cgi?id=1225916
 
 - LIM: No way to synchronize the folders open state with the native FF bookmarks sidebar,
   or with the "All bookmarks" window, as this is not exposed by the Web Extension API's.
