@@ -4,6 +4,27 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.7 Improvements
+    - Large performance improvement on insert / move / delete bookmark.
+      This was not visible with medium numbers of bookmarks (up to 10000), but getting more
+      and more visible with very big numbers beyond that (some people have nearly 80000 bookmarks).
+      This is now a constant and nearly instantaneous time to execute such operations on the tree,
+      independent of the number of bookmarks or of the distance between source and destination
+      positions in case of move.
+    - Introducing experimental mode of delaying load / display of non visible bookmarks, for
+      people having very big numbers of bookmarks (cf. nearly 80000 above).
+      However, hitting https://bugzilla.mozilla.org/show_bug.cgi?id=1396364 .. which is putting
+      to a halt that effort for now.
+      This would be a major breakthrough for those people, with fast availability of
+      the sidebar to start working with it, while hidden bookmarks are still being loaded in the
+      sidebar behind the scene.
+      So for now this mode is not effective, I am leaving the preference in the options page,
+      and the code for it inside, but not activating it, until either the bug is corrected,
+      or I devise a workaround.
+    - A few adjustments to preferences panel.
+    - Forbid a paste into cut folder (would lead to unpredicatble result ..).
+    - Added the version in the add-on title, and show it when hovering on the search magnifying
+      glass.
 - 2.0.6 Improvements
     - Added dynamic refresh of search results (if there is a search active) when a bookmark or
       folder (but not a separator) is created, modified or removed.
@@ -178,11 +199,6 @@ LIMitations / TODO's:
   and so we end up with Network errors where the normal browser on such a page gets to some
   other page and finds a favicon ..
   Tried {redirect: "follow"} without success ... :-(
-
-- LIM: Pasting a folder and its object is slow. It has the approximate rhythm of 1 item by second.
-  That appears inherent to the Firefox bookmarks.create() method (bug ??).
-  I couldn't find any way to accelerate it, and there is no other available method to
-  create BookmarkTreeNode subtrees in one shot.
 
 - LIM: Did not find a way in Web Extension API's to open modal dialogs for "New bookmark.." and
   "New folder.." actions on context menus.
