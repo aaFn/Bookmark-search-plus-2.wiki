@@ -4,6 +4,19 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.8 Improvement
+    - Save the bookmark property popup position when closing it, and restore it at the same
+      place. Exception: if invisible / in a different screen, then center it on same screen
+      as browser Window.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/19
+    - Added Escape and Enter keyboard shortcuts in the popup to Save/Add or Cancel/Close.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/19
+    - Changed behavior of the favicon fetches to avoid annoying user/password prompts by
+      default. This can somewhat decrease the success rate of getting favicons though, so adding
+      an option to enable cookies passing, with the annoying side effect of these prompts.
+      Note that clicking "Refresh favicon" on the context menu always includes authentication.
+      This allows to "force" favicon retrieval with higher chances.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/21
 - 2.0.7 Improvements
     - Large performance improvement on insert / move / delete bookmark.
       This was not visible with medium numbers of bookmarks (up to 10000), but getting more
