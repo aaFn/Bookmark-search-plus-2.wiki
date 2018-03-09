@@ -4,7 +4,7 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
-- 2.0.8 Improvement
+- 2.0.8 Improvements
     - Save the bookmark property popup position when closing it, and restore it at the same
       place. Exception: if invisible / in a different screen, then center it on same screen
       as browser Window.
