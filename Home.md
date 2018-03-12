@@ -4,6 +4,17 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.9 Bugs and improvements
+    - Refresh search pane on favicon change/update for a bookmark when the pane is open,
+      in case a search result contains that bookmark, to display the favicon change in
+      "real time".
+    - Corrected a bug where pressing Enter in the Bookmark edition popup does not always save
+      last modifications.
+    - Corrected a bug which was not measuring properly save times for bookmark states when
+      enabling traces.
+    - Protect against oddities (neither bookmark nor folder nor separator, or bookmark
+      objects which are incomplete like without a URL), and trace them.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/23
 - 2.0.8 Improvements
     - Save the bookmark property popup position when closing it, and restore it at the same
       place. Exception: if invisible / in a different screen, then center it on same screen
