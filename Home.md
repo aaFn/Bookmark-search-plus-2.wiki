@@ -4,6 +4,32 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.10 Bugs and improvements
+    - Added option to immediately close search pane after showing a bookmark, per users
+      demand. Unchecked by default.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/20
+    - Added close of search pane when Esc is pressed anywhere in the sidebar, plus set focus
+      to the search box, if no context menu to close.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/20
+    - Tried to make faster and less conspicuous the change of position when opening bookmark
+      property popups, necessary because position is ignored by FF when creating popups/panels
+        https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/windows/create
+    - Added support of two settings of FF which are made available to add-ons as of FF 59.x,
+      for opening bookmarks and search results in new tabs, instead of in current tab by
+      default:
+        about:config browser.tabs.loadBookmarksInTabs
+        about:config browser.search.openintab setting
+        Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/22
+    - Added robustness in the code for unusual cases where bookmarks have no type field, and
+      so we need to use the presence of the url field to distinguish between folders and bookmarks.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/23
+    - Removed a memory leak due to URL object which needs to be revoked after it has been
+      instantiated with "new URL (xx)", in favicon retrieval background process (worker),
+      as documented in https://developer.mozilla.org/en-US/docs/Web/API/URL/revokeObjectURL
+      and in https://developer.mozilla.org/en-US/docs/Web/API/URL/createObjectURL.
+      This could get to very high amounts of memory on initial load of the add-on when all
+      bookmarks require favicon retrieval, and crash FF.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/12
 - 2.0.9 Bugs and improvements
     - Refresh search pane on favicon change/update for a bookmark when the pane is open,
       in case a search result contains that bookmark, to display the favicon change in
