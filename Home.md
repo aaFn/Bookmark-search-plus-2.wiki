@@ -4,6 +4,27 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.12 Bugs and improvements
+    - Small adjustment to highlight colors to make things more consistent between search pane
+      and bookmark pane.
+    - Made the insertion line a little more color intense when dragging bookmarks for better
+      visiblity.
+    - Firmed up support for FF56. However, there are limitations: separators are not well
+      supported by the WebExtension API until FF57, so I have to make them non movable and
+      non deleteable. Also there is no way to create a separator in the API, so that
+      operation is not supported.
+      And there are cases where we can't know that there is a separator, typically when the
+      separator is the last item in a folder.
+      Some other limitations/bugs like new tabs cannot refer to a parent tab, so they are
+      always created at end, and not besides current open tab. Or open bookmark in a new window
+      does not get the sidebar loaded, you have to go to the menus or to use the shortcut key
+      to force their loading. Or no way to have a timeout on failing connections, so favicon
+      retrieval can be slower in case of errors.
+      Plus probably some others I didn't catch ..
+      => I strongly advise to upgrade to FF57 or higher !
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/23
+    - Changing minimum version of the add-on to be on FF 56, instead of FF 54. FF 56 appears to
+      be the real minimum I can support ..
 - 2.0.11 Bugs and improvements
     - Some more robusteness against odd bookmarks
         https://github.com/aaFn/Bookmark-search-plus-2/issues/23
