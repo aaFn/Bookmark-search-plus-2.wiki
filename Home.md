@@ -4,6 +4,15 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.11 Bugs and improvements
+    - Some more robusteness against odd bookmarks
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/23
+    - Correct option "close search after show bookmark" to imply "leave tree open", else
+      user can end up not seeing the bookmark when the tree goes back to closed state.
+    - Changed the highlight behavior on focus and results to something hopefully simpler
+      and less confusing. Benefit is that after search pane close, a shown bookmark remains
+      highlighted if it is still visible.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/20
 - 2.0.10 Bugs and improvements
     - Added option to immediately close search pane after showing a bookmark, per users
       demand. Unchecked by default.
