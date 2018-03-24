@@ -4,6 +4,17 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.13 Bugs and improvements
+    - Fix folder twistie color change when hovering the mouse on a selected folder row
+      (it was not highlighting).
+    - Added context menu on top (system) folders to allow creating bookmarks, folders and
+      separators inside them. Also allowed paste into them, and drag and drop into them,
+      like native sidebar.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/27
+    - Modified scrolling behavior on "Show bookmark" for a search result , to now show the
+      bookmark at center of bookmark pane, so as to make previous context visible (previous
+      siblings, parents if no too far ..).
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/25
 - 2.0.12 Bugs and improvements
     - Small adjustment to highlight colors to make things more consistent between search pane
       and bookmark pane.
