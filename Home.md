@@ -11,7 +11,7 @@ Release notes:
       separators inside them. Also allowed paste into them, and drag and drop into them,
       like native sidebar.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/27
-    - Modified scrolling behavior on "Show bookmark" for a search result , to now show the
+    - Modified scrolling behavior on "Show bookmark" for a search result, to now show the
       bookmark at center of bookmark pane, so as to make previous context visible (previous
       siblings, parents if no too far ..).
         https://github.com/aaFn/Bookmark-search-plus-2/issues/25
