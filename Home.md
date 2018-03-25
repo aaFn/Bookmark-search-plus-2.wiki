@@ -4,6 +4,12 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.14 Bugs
+    - Corrected regression on drop into folder brought by 2.0.13.
+    - Scroll to center for "Show bookmark" is only supported with FF > 58.0, so only
+      apply that improvement for versions >= 58.0, and revert to old behavior in older
+      version.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/25
 - 2.0.13 Bugs and improvements
     - Fix folder twistie color change when hovering the mouse on a selected folder row
       (it was not highlighting).
