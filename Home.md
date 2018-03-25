@@ -6,6 +6,7 @@ Release notes:
 --------------
 - 2.0.14 Bugs
     - Corrected regression on drop into folder brought by 2.0.13.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/27
     - Scroll to center for "Show bookmark" is only supported with FF > 58.0, so only
       apply that improvement for versions >= 58.0, and revert to old behavior in older
       version.
