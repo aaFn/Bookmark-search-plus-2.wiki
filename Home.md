@@ -4,6 +4,18 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.15 Bugs and improvements
+    - Fix menu sizes not being consistent on Linux variation.
+    - Added an option to disable favison retrieval, as some users really do not use favicons.
+      Note that this allows to trigger massive refresh of all favicons, apart from the initial
+      load at install of the add-on, by setting the option, reloading the add-on, then removing
+      the option, and reloading again the add-on.
+      So removing the corresponding TODO, since this is done through this sequence.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/30
+    - Added option to remember size of resizeable objects = search pane, and bookmark properties
+      popup.
+      Along with a "Reset to defaults" button to come back to defaults if needed.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/26
 - 2.0.14 Bugs
     - Corrected regression on drop into folder brought by 2.0.13.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/27
@@ -270,10 +282,6 @@ LIMitations / TODO's:
    This is a rare case, but it happens.
    For examble: https://sol-resine.ooreka.fr/comprendre/resine-sol-garage
  
-- TODO: Add massive refresh of all favicons, apart from the initial load at first start of the
-  sidebar just after installing the add-on.
-  For now, this can only be done individually by right clicking on bookmark items, one by one.
-
 - TODO: Add section to show the current tab as a "simili bookmark", allowing:
     - local (inside sidebar, more practical) drag & drop for bookmark creation,
     - on double click or right click menu, expands as a tabs panel for switching very quickly when we
