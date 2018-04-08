@@ -4,6 +4,23 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.16 Improvements
+    - Decreased memory usage on massive favicon loads by spacing the saves to local storage.
+      Apparently, browser.storage.local.set() is leaving significant chunks of memory to garbage
+      collect, and having saves too close to each other (initially at each new favicon load)
+      is not sparing enough time for the GC to officiate properly.
+    - Improved display performances by around 200% through converting favicons to 16x16 when
+      fetching them, and storing them in that format for later load and display.
+      This avoids that conversion occurs each time the add-on is loaded, when displaying the
+      favicons. This is so yielding a decrease of load/waiting duration by about 50% on my
+      machine with around 1900 bookmarks and as many favicons.
+      This is also using much less local storage + decreasing by 2 the duration to save favicons.
+      No visual impact to favicons, thanks to rewriting on my own some of the Canvas 2d context
+      drawImage() algorithms, which are a little poor :-(
+      A migration task has been added to trigger only once, 1 minute after add-on loading,
+      and until all stored valid favicons are converted, so that this improvement applies also to
+      existing favicons.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/2
 - 2.0.15 Bugs and improvements
     - Fix menu sizes not being consistent on Linux variation.
     - Added an option to disable favison retrieval, as some users really do not use favicons.
