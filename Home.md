@@ -4,6 +4,13 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.17 Bugs
+    - Added support for Mobile bookmarks when not empty (no way to know that Mobile bookmarks / sync
+      is activated or not).
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/33
+    - Added a better status of migration to 16x16 favicons, some more robustness to it, and
+      a way to retrigger it in case it is believed it didn't complete properly.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/35
 - 2.0.16 Improvements
     - Decreased memory usage on massive favicon loads by spacing the saves to local storage.
       Apparently, browser.storage.local.set() is leaving significant chunks of memory to garbage
