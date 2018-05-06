@@ -4,6 +4,35 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.18 Bugs & improvements
+    - Corrected a bug when moving a folder holding separators in FF 56, where separators were not
+      shown again.
+    - Corrected a bug when creating or inserting a bookmark in FF 56 as last child of its parent
+      after separator(s) (going undetected until a non separator is created after them, because of
+      FF 56 limitations), where this/those separator(s) was(were) not shown.
+    - A little more internal traces to understand better impact of local store load / save durations.
+    - Accelerated operations like copy, cut, move (drag & drop) and create new bookmark when there
+      are lots of bookmarks, by building an internal tree representation of the bookmark nodes
+      rather than relying solely on a flat adjacency list plus the displayed bookmark table rows
+      with levels.
+      This also prepares for next acceleration phase, for quick switch on and off of the sidebar,
+      in a further release.
+    - Corrected a bug where context menus where going too much on left (or on top) when the sidebar
+      width (or height) was insufficient for the context menu width (or height).
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/38
+    - Improved context menus width behavior to adapt when user is setting the minimum character size
+      in FF Options to a value higher than default menu fonts.
+      They are now expanding to the right to avoid cutting menu items.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/38
+    - Added detection of when we lose keyboard focus to close context menus if they are open.
+      This makes context menus more friendly now.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/38
+    - Added a toolbar button for switching on and off the sidebar.
+      For now, the switch on is still a little long when there are lots of bookmarks (10000 or more).
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/18
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/36
+    - Update search result to show the "waiting favicon refresh" when we refresh a favicon, if
+      there is a search result open.
 - 2.0.17 Bugs
     - Added support for Mobile bookmarks when not empty (no way to know that Mobile bookmarks / sync
       is activated or not).
@@ -350,3 +379,15 @@ LIMitations / TODO's:
 
 - LIM: No way to synchronize the folders open state with the native FF bookmarks sidebar,
   or with the "All bookmarks" window, as this is not exposed by the Web Extension API's.
+
+- LIM: The add-on works with FF56, however:
+    - Separators are not perfectly managed with the add-on because of FF56 limitations.
+    - It is not possible to create separators with the add-on, the function was made available
+      in the FF API only from version 57.
+    - Separators at end of a folder go undetected until there's seomthing added after them in
+      the bookmarks library in the native bookmark sidebar. Again goes away with FF57 and later.
+    - Also, the button is doing nothing, because the API function of opening/closing the sidebar
+      is only available with FF57 and higher.
+      So I am disabling it under FF56 .. Please remove it from the toolbar manually when using FF56,
+      it is useless in that version (but there is no way in code to make it appear conditionnally
+      to the FF version .. it is there for all or not there for all .. :-( ).
