@@ -4,6 +4,19 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.19 Bugs & improvements
+    - Corrected an internal error happening during some drag operations. Apparently without
+      consequence, but cleaner without.
+        See https://github.com/aaFn/Bookmark-search-plus-2/issues/35
+    - Corrected a regression where "Open parent folder(s)" menu item was not showing anymore
+    - Accelerated execution of "Open parent folder(s)" when there are big numbers of bookmarks
+      between row and its ancestors.
+    - Corrected a bug where showing a second result under the same parent than previous shown
+      result was losing the information of its visibility or not, since showing previous result
+      already unhid everything above it.
+    - Corrected a blocking bug introduced in 2.0.18 with new internal acceleration tree structure,
+      of failure at start when a bookmark was created while the add-on was not active.
+      Emergency fix ..
 - 2.0.18 Bugs & improvements
     - Corrected a bug when moving a folder holding separators in FF 56, where separators were not
       shown again.
