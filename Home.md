@@ -4,6 +4,23 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.20 Bugs & improvements
+    - Accelerated setting zones of no-drop or no-paste when dragging or cutting a folder
+      with many bookmarks inside.
+    - Also show bookmark in the bookmark pane when right clicking on a result in the search pane.
+      (any click on a result row in the search pane should show the source bookmark)
+    - Corrected a regression where dragging a link from a web page to the bookmarks tree pane
+      was not creating a new bookmark. Introduced in 2.0.18.
+    - Tried to decrease somewhat further amplitude of the memory "saw phenomenon" when saving
+      favicons while fetching or converting them massively, by spacing further two continuous
+      saves to local store (hysteris increased from 3s to 5s), to leave more time to the Garbage
+      Collector to act.
+      Also introduced a delay of 60s between tree build at load time and first favicon being
+      retrieved in background, to give time to things to stabilize after display, and to users
+      to Disable favicon fetching in the options panel and recycle the add-on for it to take
+      effect, in case the memory saw phenomenon due to favicon fetching is really annoying
+      and creating problems.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/40
 - 2.0.19 Bugs & improvements
     - Corrected an internal error happening during some drag operations. Apparently without
       consequence, but cleaner without.
