@@ -4,6 +4,10 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.21 Improvements
+    - Added intermediate messages on the status when initially loading the sidebar, to better
+      visually track each step. And if one is blocking load, identify which one it is. 
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/40
 - 2.0.20 Bugs & improvements
     - Accelerated setting zones of no-drop or no-paste when dragging or cutting a folder
       with many bookmarks inside.
