@@ -16,9 +16,9 @@ Release notes:
       tree by tuning the objects to save and by pre-jsonifying those objects instead of relying
       entirely on the FF API.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/40
-    - Reduced further the memory saw phenomenon which is due to local storage saves, by
-      dynamically spacing them function of frequency of modifications to the tree, and by reducing
-      the size of what to save. 
+    - Reduced further the memory saw phenomenon at initial massive favicon fetching which is
+      happening when calling the FF API local storage set() function, by dynamically spacing them
+      function of frequency of modifications to the tree, and by reducing the size of what to save. 
         https://github.com/aaFn/Bookmark-search-plus-2/issues/40
     - Added error handling on storage saves to detect a few errors which can come back from
       the FF API implying corruption of the saves .. However not all is coming back from the FF API,
