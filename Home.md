@@ -4,6 +4,31 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.22 Bugs & improvements
+    - Corrected a bug when the add-on was stopped while the favicon of a bookmark was being
+      fetched, where the favicon was not reset to be fetched when restarting.
+    - Introduced a priority process for manual "Refresh favicon" and for existing modified
+      bookmark favicon retrieval, over initial favicon massive load on install of BSP2
+      = insert at head of queue, for imediate responsiveness to user action (instead of waiting
+      the end of the massive load, which might be interrupted by an FF stop, and so the manual
+      refresh request would be lost).
+    - Significantly reduced amount of local storage and duration of load and save of bookmark
+      tree by tuning the objects to save and by pre-jsonifying those objects instead of relying
+      entirely on the FF API.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/40
+    - Reduced further the memory saw phenomenon which is due to local storage saves, by
+      dynamically spacing them function of frequency of modifications to the tree, and by reducing
+      the size of what to save. 
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/40
+    - Added error handling on storage saves to detect a few errors which can come back from
+      the FF API implying corruption of the saves .. However not all is coming back from the FF API,
+      so this cannot catch all the cases, far from it .. :-(
+    - Introduced a resiliency option of dual save slots (flip-flop) for people having trouble with
+      local storage getting corrupted when FF is low on memory or getting out of memory.
+      If the option is activated, each save to local store will take the other slot than previous
+      save, preserving a fallback in case the last save was corrupted.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/40
+    - Some cleanup on options format in local storage.
 - 2.0.21 Improvements
     - Added intermediate messages on the status when initially loading the sidebar, to better
       visually track each step. And if one is blocking load, identify which one it is. 
