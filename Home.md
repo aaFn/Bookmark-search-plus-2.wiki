@@ -4,6 +4,11 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.23 Bug
+    - Removed the annoying "force trace" textarea left by error from a temporary version made for
+      investigating issue
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/40
+      - Sorry for the inconvenience.
 - 2.0.22 Bugs & improvements
     - Corrected a bug when the add-on was stopped while the favicon of a bookmark was being
       fetched, where the favicon was not reset to be fetched when restarting.
