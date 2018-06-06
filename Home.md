@@ -6,8 +6,7 @@ Release notes:
 --------------
 - 2.0.23 Bug
     - Removed the annoying "force trace" textarea left by error from a temporary version made for
-      investigating issue
-        https://github.com/aaFn/Bookmark-search-plus-2/issues/40
+      investigating issue https://github.com/aaFn/Bookmark-search-plus-2/issues/40.
       - See https://github.com/aaFn/Bookmark-search-plus-2/issues/42
       - Sorry for the inconvenience.
 - 2.0.22 Bugs & improvements
