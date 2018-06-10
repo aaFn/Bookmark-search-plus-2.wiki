@@ -4,6 +4,12 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.24 Improvements
+    - Reproduced the native bookmarks behavior on Shift and Ctrl Keys:
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/44
+    - And therefore, changed Shift to Alt to force opening the clicked bookmark in non-advanced
+      mode:
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/3
 - 2.0.23 Bug
     - Removed the annoying "force trace" textarea left by error from a temporary version made for
       investigating issue https://github.com/aaFn/Bookmark-search-plus-2/issues/40.
