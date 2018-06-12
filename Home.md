@@ -4,6 +4,10 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 Release notes:
 --------------
+- 2.0.25 Improvements
+    - Support working with the websites.resistFingerprinting setting as manipulated in the
+      Privacy Settings add-on, which alter the Navigator.buildID returned value.
+        https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/privacy/websites
 - 2.0.24 Improvements
     - Reproduced the native bookmarks behavior on Shift and Ctrl Keys:
         https://github.com/aaFn/Bookmark-search-plus-2/issues/44
