@@ -1,0 +1,23 @@
+On demand by users, this page is to document the reason for each Firefox permission asked by BSP2.
+The reason for the permissions is very simple for each, and most come from limitations of the Frefoc API :-(
+
+- **Access your data for all websites** -> This is because FF does not give to add-ons the access to the favicons it stores internally (the little pictures besides each bookmark), so BSP2 has to get it directly from the website you have bookmarked. Which requires that permission.
+Note as explained on the main add-on page that BSP2 in its desire to be extremely respectful for data privacy does not go to the Google service for storing Favicons as some other FF bookmark add-ons are doing .. so it is not leaking anything about you to the Internet or "services" out there.
+
+- **Read and modify bookmarks** -> I guess this one is obvious, BSP2 purpose is to manage bookmarks :-)
+
+- **Read and modify browser settings** -> This is necessary because some users asked BSP2 to respect browser settings, which means BSP2 has to read them, which require the permission first. See https://github.com/aaFn/Bookmark-search-plus-2/issues/22
+
+- **Access browsing history** -> This again because of a limitation of FF API = add-ons cannot anymore create dialogs, for example for editing a bookmark property (title, url). They can only create browsing windows to do that .. and browsing windows then are added to the browsing history and pollute it heavily :-(
+So there is a need to go to history and remove those garbage ... this is what FF API doc itself recommends to do, see ttps://developer.mozilla.org/en-US/Add-ons/WebExtensions/user_interface/Extension_pages
+
+- **Access browser tabs** -> Again this is because FF does not give to add-ons the access to the favicons it stores internally.  When reloading a tab, it contains the URL to the favicon, so this is an accelerator to get it in BSP2, hence the need for that permission.
+
+- **Store client-side data**, and **Store unlimited amount of client-side data** -> Once again this is because FF does not give to add-ons the access to the favicons. Once BSP2 has retrieved it, it has to store it so that it does not have to fetch it again on Internet. This can be some significant space for people having many bookmarks like 10000 or 80000 (yes ... some people have that amount .. :-) ), and does not fit within the 2 MB of the simple permission, hence the need for "unlimited".
+
+Mind that permissions are not dynamic, i.e. an add-on cannot ask for them only when needed .. so the add-on needs to ask for all of them at once at install time, even when disabled by some options (see the "Disable favicon fetching" option of BSP2, which will then not use many of the above permissions .. but no way to remove them dynamically).
+
+I hope this is clear and as transparent as possible to everybody.
+If you want to get assurance by yourself, the code is open, plain text, and fully commented, so you can have a look at it at any time (take the .xpi file in your Firefox profile, add .zip to it, and open it with you preferred zip archive to look at the sources in files which are there).
+
+You can also post issues on https://github.com/aaFn/Bookmark-search-plus-2/issues if you want more explanations.
