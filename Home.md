@@ -1,9 +1,14 @@
-Welcome to the Bookmark-search-plus-2 wiki!
+Welcome to the Bookmark-search-plus-2 wiki !
 
-Please find here the release notes, TODO's and limitations I know of today.
+Explanation of Firefox  permissions asked for by BSP2:
+------------------------------------------------------
+https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions
+
 
 Release notes:
 --------------
+Please find here the release notes, TODO's and limitations I know of today.
+
 - 2.0.25 Improvements
     - Support working with the websites.resistFingerprinting setting as manipulated in the
       Privacy Settings add-on, which alter the Navigator.buildID returned value.
