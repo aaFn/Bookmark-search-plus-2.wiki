@@ -1,7 +1,7 @@
 Welcome to the Bookmark-search-plus-2 wiki !
 
-Explanation of Firefox  permissions asked for by BSP2:
-------------------------------------------------------
+Explanation of Firefox  permissions demanded by BSP2:
+-----------------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions
 
 
