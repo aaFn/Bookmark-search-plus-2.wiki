@@ -9,7 +9,7 @@ Note as explained on the main add-on page that BSP2 in its desire to be extremel
 - **Read and modify browser settings** -> This is necessary because some users asked BSP2 to respect browser settings, which means BSP2 has to read them, which require the permission first. See https://github.com/aaFn/Bookmark-search-plus-2/issues/22
 
 - **Access browsing history** -> This again because of a limitation of FF API = add-ons cannot anymore create dialogs, for example for editing a bookmark property (title, url). They can only create browsing windows to do that .. and browsing windows then are added to the browsing history and pollute it heavily :-(
-So there is a need to go to history and remove those garbage ... this is what FF API doc itself recommends to do, see ttps://developer.mozilla.org/en-US/Add-ons/WebExtensions/user_interface/Extension_pages
+So there is a need to go to history and remove those garbage ... this is what FF API doc itself recommends to do, see https://developer.mozilla.org/en-US/Add-ons/WebExtensions/user_interface/Extension_pages
 
 - **Access browser tabs** -> Again this is because FF does not give to add-ons the access to the favicons it stores internally.  When reloading a tab, it contains the URL to the favicon, so this is an accelerator to get it in BSP2, hence the need for that permission.
 
