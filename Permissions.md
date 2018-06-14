@@ -1,5 +1,5 @@
 On demand by users, this page is to document the reason for each Firefox permission asked by BSP2.
-The reason for the permissions is very simple for each, and most come from limitations of the Frefoc API :-(
+The reason for the permissions is very simple for each, and most come from limitations of the Frefox API :-(
 
 - **Access your data for all websites** -> This is because FF does not give to add-ons the access to the favicons it stores internally (the little pictures besides each bookmark), so BSP2 has to get it directly from the website you have bookmarked. Which requires that permission.
 Note as explained on the main add-on page that BSP2 in its desire to be extremely respectful for data privacy does not go to the Google service for storing Favicons as some other FF bookmark add-ons are doing .. so it is not leaking anything about you to the Internet or "services" out there.
