@@ -8,7 +8,16 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
-
+- 2.0.26 Improvements
+    - Accelerated display phase by a factor between 2 and 4 depending on cases, by using cloneNode()
+      techniques, background images for folders and for disabled favicon mode, and most of all by
+      deferring favicon display (which is the longest piece) out of the main cycles, in background
+      after the main display is done. Total time is roughly the same than before or a little inferior,
+      however the bookmark tree pane is available much before.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/5
+    - Added an option to revert to old favicon display behavior during main display phase, and to
+      not defer them, in case the new behavior would create problems for some users. It is not
+      disabling the usage of cloneNode() though, which is supposed to always have a gain.
 - 2.0.25 Improvements
     - Support working with the websites.resistFingerprinting setting as manipulated in the
       Privacy Settings add-on, which alter the Navigator.buildID returned value.
