@@ -8,6 +8,18 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.28 Bugs & improvements
+    - Bug introduced in 2.0.27 with BSP2 waiting indefinitely on "Load FF API..". This was due
+      to a misunderstanding from me on how to use browser.runtime.onInstalled.addListener() = no
+      event is sent on it when FF regularly restarts, but the code was waiting on it to systematically
+      arrive in order to decide if we need to reload bookmarks from the FF API to resync or not .. and
+      so it was hanging on normal FF restarts.
+      This was working perfectly during test because the addon was tested as a temporary addon, and this
+      event alway gets fired in such a mode ...
+      Cured by setting a 20 ms timeout on it, should suffice .. If timeout, this means no update
+      nor install.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/5
+    - Removed browser console traces on exchanged message with background task. They are not needed now.
 - 2.0.27 Bugs & improvements
     - Implemented optimization of loading the bookmark tree from local store where the add-on keeps
       it up to date, instead of from FF API each time. 
