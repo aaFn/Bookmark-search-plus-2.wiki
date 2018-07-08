@@ -15,7 +15,7 @@ Please find here the release notes, TODO's and limitations I know of today.
       arrive in order to decide if we need to reload bookmarks from the FF API to resync or not .. and
       so it was hanging on normal FF restarts.
       This was working perfectly during test because the addon was tested as a temporary addon, and this
-      event alway gets fired in such a mode ...
+      event always gets fired in such a mode ...
       Cured by setting a 20 ms timeout on it, should suffice .. If timeout, this means no update
       nor install.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/5
