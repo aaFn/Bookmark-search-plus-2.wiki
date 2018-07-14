@@ -8,6 +8,21 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.29 Bugs & improvements
+    - Corrected a bug on migrating from old save structure before 2.0.18 when in the new background
+      task of 2.0.27+.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/50
+    - Increased a little more the spacing between saves on massive favicon operations, as it appears
+      that some people still get the FF memory hungry monster active ..
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/49
+    - Avoid saving to local store a favicon if it is the same as previously. This reduces the chances
+      to activate the FF memory hungry monster :-)  
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/49
+    - Added information in options panel that Disable favicon fetching clears the cached favicons
+      (implying a refetch when the option will be disabled later ..).
+    - Added an option to "Pause favicon fetching option" which stops the fetch but keeps things already
+      fetched in the cache. The fetch process can be restarted at anytime by coming back to "Active".
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/49
 - 2.0.28 Bugs & improvements
     - Bug introduced in 2.0.27 with BSP2 waiting indefinitely on "Load FF API..". This was due
       to a misunderstanding from me on how to use browser.runtime.onInstalled.addListener() = no
