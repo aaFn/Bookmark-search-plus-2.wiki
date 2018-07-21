@@ -8,6 +8,20 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.30 Bugs & improvements
+    - Corrected a bug where pause favicons fetching was not respected when loading bookmarks
+      from FF API.
+    - Improved to maintain counters all the time and not only during initial load. Added a counter
+      for number of favicons remaining to fetch.
+    - Corrected a bug on folders counting where "root________" was counted, while it is not visible.
+    - Display counters as stats in the options panel, including a progress indicator of favicon
+      fetching (0.0% means no more favicon to fetch).
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/49
+    - Corrected a bug when deleting a folder holding children where these were not removed from the
+      internal cache.
+      It is recommended to hit the "Reload from FF API now" button once in the add-on options panel
+      to fully resync, although this shouldn't really create any problem, so I am not going to force
+      it on update.
 - 2.0.29 Bugs & improvements
     - Corrected a bug on migrating from old save structure before 2.0.18 when in the new background
       task of 2.0.27+.
