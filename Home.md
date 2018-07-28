@@ -8,6 +8,10 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.31 Bugs
+    - Corrected a bug where OS Platform was not always identified from start in the sidebar (to set
+      OS specifics for display), because of the sidebar running faster than the background
+      page.
 - 2.0.30 Bugs & improvements
     - Corrected a bug where pause favicons fetching was not respected when loading bookmarks
       from FF API.
