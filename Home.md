@@ -8,6 +8,12 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.32 Bugs
+    - Corrected a bug where the saved state may not deserialize properly and would return a null
+      object, thus leaving BSP2 hanging in "Wait background load..." state.
+      Now checking the returned value, and if null, forcing an FF API reload, which is longer
+      but should always work.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/52
 - 2.0.31 Bugs
     - Corrected a bug where OS Platform was not always identified from start in the sidebar (to set
       OS specifics for display), because of the sidebar running faster than the background
