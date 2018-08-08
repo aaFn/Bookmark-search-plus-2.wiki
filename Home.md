@@ -8,6 +8,17 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.33 Bugs
+    - Corrected a regression when sorting bookmarks inside a folder from the bookmark library, where
+      things were not displayed in right order in the folder being sorted (had to switch the sidebar
+      off and on to get things displayed right).
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/43
+    - Corrected a bug where moving the last bookmark of the boookmark panel to its place (on reorder)
+      was failing and making the bookmark invisible until next add-on recycle.
+    - Corrected a bug where adding a bookmark item inside an empty folder located at end of the
+      bookmarks panel was making the inserted object visible while the folder was closed.
+    - Corrected a bug when bookmarks were deleted while retrieving their favicon, which was generating
+      an exception. This was having no effect, but it is cleaner to not get any exception :-)
 - 2.0.32 Bugs
     - Corrected a bug where the saved state may not deserialize properly and would return a null
       object, thus leaving BSP2 hanging in "Wait background load..." state.
