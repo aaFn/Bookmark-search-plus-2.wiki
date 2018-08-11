@@ -11,7 +11,7 @@ Please find here the release notes, TODO's and limitations I know of today.
 - 2.0.34 Improvements
     - Added a "Go parent folder" action on the context menu, both for result and for bookmark pane rows.
       Quite useful for folders with 100 or more rows, to avoid to scroll up looking or the first less
-      indented item (which is also eye tiring).
+      indented item (which is also eye tiring, in particular when earlier sibblings are open folders).
        https://github.com/aaFn/Bookmark-search-plus-2/issues/55
 - 2.0.33 Bugs
     - Corrected a regression when sorting bookmarks inside a folder from the bookmark library, where
