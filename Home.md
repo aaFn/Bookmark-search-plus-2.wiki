@@ -7,7 +7,6 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions
 
 Release notes:
 --------------
-Please find here the release notes, TODO's and limitations I know of today.
 - 2.0.34 Improvements
     - Added a "Go parent folder" action on the context menu, both for result and for bookmark pane rows.
       Quite useful for folders with 100 or more rows, to avoid to scroll up looking or the first less
@@ -32,8 +31,7 @@ Please find here the release notes, TODO's and limitations I know of today.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/52
 - 2.0.31 Bugs
     - Corrected a bug where OS Platform was not always identified from start in the sidebar (to set
-      OS specifics for display), because of the sidebar running faster than the background
-      page.
+      OS specifics for display), because of the sidebar running faster than the background page.
 - 2.0.30 Bugs & improvements
     - Corrected a bug where pause favicons fetching was not respected when loading bookmarks
       from FF API.
@@ -115,7 +113,7 @@ Please find here the release notes, TODO's and limitations I know of today.
       Privacy Settings add-on, which alter the Navigator.buildID returned value.
         https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/privacy/websites
 - 2.0.24 Improvements
-    - Reproduced the native bookmarks behavior on Shift and Ctrl Keys:
+    - Reproduced  the native bookmarks behavior on Shift and Ctrl Keys:
         https://github.com/aaFn/Bookmark-search-plus-2/issues/44
     - And therefore, changed Shift to Alt to force opening the clicked bookmark in non-advanced
       mode:
@@ -283,7 +281,7 @@ Please find here the release notes, TODO's and limitations I know of today.
       does not get the sidebar loaded, you have to go to the menus or to use the shortcut key
       to force their loading. Or no way to have a timeout on failing connections, so favicon
       retrieval can be slower in case of errors.
-      Plus probably some others I didn't catch ..
+      + Probably some others I didn't catch ..
       => I strongly advise to upgrade to FF57 or higher !
         https://github.com/aaFn/Bookmark-search-plus-2/issues/23
     - Changing minimum version of the add-on to be on FF 56, instead of FF 54. FF 56 appears to
@@ -490,11 +488,6 @@ Please find here the release notes, TODO's and limitations I know of today.
 
 LIMitations / TODO's:
 ---------------------
-- TODO: Start to display even when not all is loaded/ready. Enable search, but identify
-  those search result rows which cannot be shown yet, because not yet loaded/displayed,
-  and disable the "Show" action from context menu.
-    https://github.com/aaFn/Bookmark-search-plus-2/issues/2
- 
 - TODO: Internationalization (i18n) of the UI with users who want to help.
   Currently only english available.
 
@@ -505,9 +498,6 @@ LIMitations / TODO's:
 
 - TODO: Android and Chrome OS also ? Are mobile users going to have that many bookmarks and
   install + make use of that extension ?? Again, will wait for user feedback.
-
-- TODO: Resize of search results pane is not yet retained / displayed as an option.
-  So it is reset at each sidebar reload.
 
 - TODO: Ignore favicon links when they are in comments when retrieving favicons from a page
   (since I am using a quick parser of my own, it is not semantical, and therefore it is misled
@@ -559,12 +549,12 @@ LIMitations / TODO's:
 
 - LIM: No way to synchronize the folders open state with the native FF bookmarks sidebar,
   or with the "All bookmarks" window, as this is not exposed by the Web Extension API's.
-
+  
 - LIM: The add-on works with FF56, however:
     - Separators are not perfectly managed with the add-on because of FF56 limitations.
     - It is not possible to create separators with the add-on, the function was made available
       in the FF API only from version 57.
-    - Separators at end of a folder go undetected until there's seomthing added after them in
+    - Separators at end of a folder go undetected until there's something added after them in
       the bookmarks library in the native bookmark sidebar. Again goes away with FF57 and later.
     - Also, the button is doing nothing, because the API function of opening/closing the sidebar
       is only available with FF57 and higher.
