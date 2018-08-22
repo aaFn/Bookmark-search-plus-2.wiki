@@ -7,6 +7,7 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions
 
 Release notes:
 --------------
+Please find here the release notes, TODO's and limitations I know of today.
 - 2.0.34 Improvements
     - Added a "Go parent folder" action on the context menu, both for result and for bookmark pane rows.
       Quite useful for folders with 100 or more rows, to avoid to scroll up looking or the first less
@@ -113,7 +114,7 @@ Release notes:
       Privacy Settings add-on, which alter the Navigator.buildID returned value.
         https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/privacy/websites
 - 2.0.24 Improvements
-    - Reproduced  the native bookmarks behavior on Shift and Ctrl Keys:
+    - Reproduced the native bookmarks behavior on Shift and Ctrl Keys:
         https://github.com/aaFn/Bookmark-search-plus-2/issues/44
     - And therefore, changed Shift to Alt to force opening the clicked bookmark in non-advanced
       mode:
@@ -281,7 +282,7 @@ Release notes:
       does not get the sidebar loaded, you have to go to the menus or to use the shortcut key
       to force their loading. Or no way to have a timeout on failing connections, so favicon
       retrieval can be slower in case of errors.
-      + Probably some others I didn't catch ..
+      Plus probably some others I didn't catch ..
       => I strongly advise to upgrade to FF57 or higher !
         https://github.com/aaFn/Bookmark-search-plus-2/issues/23
     - Changing minimum version of the add-on to be on FF 56, instead of FF 54. FF 56 appears to
@@ -549,7 +550,7 @@ LIMitations / TODO's:
 
 - LIM: No way to synchronize the folders open state with the native FF bookmarks sidebar,
   or with the "All bookmarks" window, as this is not exposed by the Web Extension API's.
-  
+
 - LIM: The add-on works with FF56, however:
     - Separators are not perfectly managed with the add-on because of FF56 limitations.
     - It is not possible to create separators with the add-on, the function was made available
