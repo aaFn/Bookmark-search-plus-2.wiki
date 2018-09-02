@@ -19,6 +19,8 @@ So there is a need to go to history and remove those garbage ... this is what FF
 
 Mind that permissions are not dynamic, i.e. an add-on cannot ask for them only when needed .. so the add-on needs to ask for all of them at once at install time, even when disabled by some options (see the "Disable favicon fetching" option of BSP2, which will then not use many of the above permissions .. but no way to remove them dynamically).
 
+**Privacy policy**: BSP2 does not collect, register or disseminate any data about you, and is even very careful about not leaking anything about you to others in spite of Firefox limitations. For example, the Firefox API does not provide bookmark favicons (https://bugzilla.mozilla.org/show_bug.cgi?id=1315616 and https://bugzilla.mozilla.org/show_bug.cgi?id=1411120) although this is an integral part of bookmarks. Therefore those favicons need to be fetched (you can disable that though on the options page). As said above, some other add-ons are using the Google facility www.google.com/s2/favicons?domain_url=... for that, which is leaking things about you to Google. BSP2 in its desire for being extremely respectful of your data privacy does not go to that service. Everything was recoded from the ground up to get the favicon directly from the bookmarked site though standard HTTP/HTTPS, and only once.
+
 I hope this is clear and as transparent as possible to everybody.
 If you want to get assurance by yourself, the code is open, plain text, and fully commented, so you can have a look at it at any time (take the .xpi file in your Firefox profile, add .zip to it, and open it with you preferred zip archive to look at the sources in files which are there).
 
