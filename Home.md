@@ -8,6 +8,28 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.35 Bugs & improvements
+    - Catch some background task errors resulting in "Wait background load..." hang and report them
+      in the console log.
+      Please report those errors on GitHub by copying the console contents on:
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/52 
+    - Realized TODO: added using browser.topSites API to fill the Most Visited special bookmark for those
+      who have it. It was so far just a special icon / bookmark item without any href, or item).
+      It is now a folder with up to 10 items inside, and is the best possible approximation to the
+      "Most Visited" special folder in the native Bookmark sidebar if present, by using the same list as
+      new page top sites.
+      This requires a new permission :-( = topSites permission is onw required.
+    - Realized TODO: added using browser.bookmarks.getRecent() to fill the Recently Bookmarked special
+      bookmark for those who have it. It was so far just a special icon / bookmark item without any href
+      or item.
+      It is now a folder with up to 10 items inside, and is fully aligned with the "Recently Bookmarked"
+      special folder in the native Bookmark sidebar, if present.
+    - Aligned with latest FF behavior to not anymore open the bookmark property window when dragging
+      and dropping a link from a page, or the (i) icon in the address bar, to the bookmarks tree.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/37
+    - Added an option to change the font size of the bookmarks to suit your taste, between 10 px and 16 px.
+      Default is 12 px when the option is not set.
+         https://github.com/aaFn/Bookmark-search-plus-2/issues/56
 - 2.0.34 Improvements
     - Added a "Go parent folder" action on the context menu, both for result and for bookmark pane rows.
       Quite useful for folders with 100 or more rows, to avoid to scroll up looking or the first less
@@ -512,13 +534,6 @@ LIMitations / TODO's:
       have large number of open tabs (similar to "Tab Sidebar" and "Vertical Tabs Reloaded" add-ons),
     - double click back or right click menu on it to restore the Bookmarks view,
     - and most of all to search on them (not available in the two mentioned add-ons).
-
-- TODO: Use topSites API to fill the Most visited part of bookmarks (currently just a special
-  icon / bookmark item without any href, should become a folder with up to 10 items inside).
-
-- TODO: Use bookmarks.getRecent() to fill the Recently bookmarked part of bookmarks (currently
-  just a special icon / bookmark item without any href, should become a folder with up to 10 items
-  inside).
 
 - TODO: Be able to select and manipulate multiple bookmark items with Shift+arrow-up/down,
   Shift-hold+click and Ctrl-hold+click.
