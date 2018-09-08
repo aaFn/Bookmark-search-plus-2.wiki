@@ -8,6 +8,19 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.36 Bugs & Improvements
+    - Added folder sort function, respecting separators like in Native bookmark sidebar and library:
+      - Sorting is case insensitive
+      - Separators are sorting "frontiers" = sorting is executed only inside portions delimited by
+        separators. I.e. two lists of bookmarks on each side of a separator in a folder are not sorted
+        together, but sorted individually.
+      - Folders are put at front before bookmarks in each individual list.
+      - Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/43
+    - Added robustness checks to detect corruptions on saved bookmark tree, and force a reload of
+      the bookmark tree from the FF API.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/52
+    - Support for modified tabs notification when there is a cached page reload (internal URL in
+      "wyciwyg://"). Cf. https://en.wikipedia.org/wiki/WYCIWYG
 - 2.0.35 Bugs & improvements
     - Catch some background task errors resulting in "Wait background load..." hang and report them
       in the console log.
