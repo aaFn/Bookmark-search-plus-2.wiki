@@ -8,6 +8,9 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions-and-Privacy-poli
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.37 Bugs
+    - Corrected a bug where after some error conditions, background favicon fetching would stop until next
+      FF restart.
 - 2.0.36 Bugs & Improvements
     - Added folder sort function, respecting separators like in Native bookmark sidebar and library:
       - Sorting is case insensitive
