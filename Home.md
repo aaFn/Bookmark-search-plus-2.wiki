@@ -8,6 +8,10 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions-and-Privacy-poli
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.39 Bugs
+    - Corrected a bug where opening properties on a bookmark item whose title contained "&" was improperly
+      showing in the property window, and was changing (trunking) the title of the bookmark.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/58
 - 2.0.38 Bugs
     - Corrected a bug where dragging & dropping a tab with a URL containing "#" could end up with wrong open
       tab being bookmarked (bug in a workaround for an FF bug on browser.tabs.query() which returns an empty
