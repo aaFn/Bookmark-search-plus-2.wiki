@@ -8,6 +8,20 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions-and-Privacy-poli
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.40 Bugs & Improvements
+    - Corrected a regression where modified tab events with favicon already coded as data: URL were not
+      properly handled.
+    - Better handling of visited URL history cleaning when opening bookmark property popups, and better
+      handling of modified tab events to get tab favicons.
+    - Added feature of copying bookmark item when the Ctrl key is pressed while dragging and dropping,
+      like in native bookmark sidebar.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/63
+    - Added keyboard navigation in bookmarks pane with support for up, down pageUp, pageDown, home, end,
+      delete and enter keys (and shift+enter as well as ctrl+enter).
+      Still missing for context menus and search result keyboard, to come in a later release.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/46
+    - Corrected a bug when refreshing contents of the most visited special folder, not showing the latest
+      list.
 - 2.0.39 Bugs
     - Corrected a bug where opening properties on a bookmark item whose title contained "&" was improperly
       showing in the property window, and was changing (trunking) the title of the bookmark.
