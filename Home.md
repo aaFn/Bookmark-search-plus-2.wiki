@@ -8,6 +8,26 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions-and-Privacy-poli
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.41 Bugs & Improvements
+    - Improved to catch the mouse middle button click at "mousedown" event and to prevent the default FF
+      autoscroll feature to activate itself when middle clicking on a bookmark inside the sidebar. This will
+      now only open the bookmark in a separate tab, without doing "fancy" things in the sidebar itself.
+    - Changed behavior to not trigger (search bookmark + update favicon) on a tab update when we are in pause
+      favicon fetching.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/64
+    - Improved the Most visited special folder handling in FF63 and upper to take advantage of FF API
+      topSites.get() now proposing the "includeFavicon" option. This returns the favicon of each item as a
+      "data:" URI, avoiding favicon fetching.
+      Also using the "limit" option to limit to 10 items instead of trunking the resulting array, for call
+      efficiency.
+        https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/topSites/get
+    - Improved to use browser.runtime.getBrowserInfo() instead of Navigator.BuildID to retrieve browser
+      version for adapting to functions varying by version. Indeed, with FF64, Navigator.BuildID is returning
+      a fixed value and cannot be used anymore ...
+        https://bugzilla.mozilla.org/show_bug.cgi?id=583181
+    - Corrected a bug of not catching an error on favicon fetching for an undocumented case where
+      Response.blob() ends in error, in some cases of favicon getUri() retrieval. This was interrupting
+      the favicon fetching process with no hope of getting the next favicons. 
 - 2.0.40 Bugs & Improvements
     - Corrected a regression where modified tab events with favicon already coded as data: URL were not
       properly handled.
