@@ -1,0 +1,147 @@
+This summarizes in one place all that was elaborated in
+
+- [https://github.com/aaFn/Bookmark-search-plus-2/issues/3](https://github.com/aaFn/Bookmark-search-plus-2/issues/3)
+- [https://github.com/aaFn/Bookmark-search-plus-2/issues/44](https://github.com/aaFn/Bookmark-search-plus-2/issues/44)
+- and [https://github.com/aaFn/Bookmark-search-plus-2/issues/66](https://github.com/aaFn/Bookmark-search-plus-2/issues/66)
+
+and which is now active since 2.0.42, when click on bookmarks items (not folders nor separators).
+
+### Left click
+
+<table>
+  <tr>
+    <th></td>
+    <th colspan="2"><i>Bookmark pane</i></td>
+    <th colspan="2"><i>Result pane in simple mode</i></td>
+    <th colspan="2"><i>Result pane in advanced mode</i></td>
+  </tr>
+  <tr>
+    <th><i>Key modifier</i></td>
+    <th><i>Blank</i></td>
+    <th><i>Image or text</i></td>
+    <th><i>Blank</i></td>
+    <th><i>Image or text</i></td>
+    <th><i>Blank</i></td>
+    <th><i>Image or text</i></td>
+  </tr>
+  <tr>
+    <td><b>None</b></td>
+    <td align="center">select</td>
+    <td align="center">select + open in cur tab</td>
+    <td colspan="2" align="center">select + show</td>
+    <td align="center">select + show</td>
+    <td align="center">select + show + open in cur tab</td>
+  </tr>
+  <tr>
+    <td><b>Shift</b></td>
+    <td align="center">select</td>
+    <td align="center">select + open in new window</td>
+    <td colspan="2" align="center">select</td>
+    <td align="center">select</td>
+    <td align="center">select + open in new window</td>
+  </tr>
+  <tr>
+    <td><b>Ctrl</b></td>
+    <td align="center">select</td>
+    <td align="center">select + open in new tab</td>
+    <td colspan="2" align="center">select</td>
+    <td align="center">select</td>
+    <td align="center">select + open in new tab</td>
+  </tr>
+  <tr>
+    <td><b>Alt</b></td>
+    <td colspan="2" align="center">select + open in cur tab</td>
+    <td colspan="2" align="center">select + open in cur tab</td>
+    <td colspan="2" align="center">select + open in cur tab</td>
+  </tr>
+</table>
+
+### Middle click
+
+<table>
+  <tr>
+    <th></td>
+    <th colspan="2"><i>Bookmark pane</i></td>
+    <th colspan="2"><i>Result pane in simple mode</i></td>
+    <th colspan="2"><i>Result pane in advanced mode</i></td>
+  </tr>
+  <tr>
+    <th><i>Key modifier</i></td>
+    <th><i>Blank</i></td>
+    <th><i>Image or text</i></td>
+    <th><i>Blank</i></td>
+    <th><i>Image or text</i></td>
+    <th><i>Blank</i></td>
+    <th><i>Image or text</i></td>
+  </tr>
+  <tr>
+    <td><b>None</b></td>
+    <td colspan="2" align="center">open in new tab (no select)</td>
+    <td colspan="2" align="center">open in new tab (no select)</td>
+    <td colspan="2" align="center">open in new tab (no select)</td>
+  </tr>
+  <tr>
+    <td><b>Shift</b></td>
+    <td colspan="2" align="center">same (*)</td>
+    <td colspan="2" align="center">same (*)</td>
+    <td colspan="2" align="center">same (*)</td>
+  </tr>
+  <tr>
+    <td><b>Ctrl</b></td>
+    <td colspan="2" align="center">same</td>
+    <td colspan="2" align="center">same</td>
+    <td colspan="2" align="center">same</td>
+  </tr>
+  <tr>
+    <td><b>Alt</b></td>
+    <td colspan="2" align="center">same</td>
+    <td colspan="2" align="center">same</td>
+    <td colspan="2" align="center">same</td>
+  </tr>
+</table>
+
+<i>(*) Actually, shows the FF default shift + right click menu .. Could not find a way to prevent it so far. Maybe with new FF64 menu functions ?</i>
+
+### Right click
+
+<table>
+  <tr>
+    <th></td>
+    <th colspan="2"><i>Bookmark pane</i></td>
+    <th colspan="2"><i>Result pane in simple mode</i></td>
+    <th colspan="2"><i>Result pane in advanced mode</i></td>
+  </tr>
+  <tr>
+    <th><i>Key modifier</i></td>
+    <th><i>Blank</i></td>
+    <th><i>Image or text</i></td>
+    <th><i>Blank</i></td>
+    <th><i>Image or text</i></td>
+    <th><i>Blank</i></td>
+    <th><i>Image or text</i></td>
+  </tr>
+  <tr>
+    <td><b>None</b></td>
+    <td colspan="2" align="center">context menu (no select)</td>
+    <td colspan="2" align="center">context menu (no select)</td>
+    <td colspan="2" align="center">context menu (no select)</td>
+  </tr>
+  <tr>
+    <td><b>Shift</b></td>
+    <td colspan="2" align="center">same</td>
+    <td colspan="2" align="center">same</td>
+    <td colspan="2" align="center">same</td>
+  </tr>
+  <tr>
+    <td><b>Ctrl</b></td>
+    <td colspan="2" align="center">same</td>
+    <td colspan="2" align="center">same</td>
+    <td colspan="2" align="center">same</td>
+  </tr>
+  <tr>
+    <td><b>Alt</b></td>
+    <td colspan="2" align="center">same</td>
+    <td colspan="2" align="center">same</td>
+    <td colspan="2" align="center">same</td>
+  </tr>
+</table>
