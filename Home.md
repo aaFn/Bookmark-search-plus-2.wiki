@@ -4,10 +4,42 @@ Explanation of Firefox  permissions demanded by BSP2:
 -----------------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions-and-Privacy-policy
 
+Mouse clicks and modifiers summary table (as of 2.0.42+)
+--------------------------------------------------------
+https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-summary-table-(as-of-2.0.42-)
+
 
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.42 Bugs & Improvements
+    - Improved bug catching when a trap is happening in nested promises and an outer try{} or .then()
+      statement has a catch() part.
+      It appears that errors in the inner promise .then() statement are not (anymore ??) caught
+      properly on the browser console and not showing there, resulting in "silent failures".
+      There is now a .catch() statement also in these nested promises to make sure the trap is logged.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/65
+    - Removed showing bookmark in bookmarks pane when left clicking on a search result with Shift, Ctrl or
+      Alt pressed at same time. This is to allow for results multi-selection in a later release, without
+      changing the scope of what is shown in the bookmark pane, as per
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/66
+      and summarized in
+        https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-summary-table-(as-of-2.0.42-)
+    - Removed showing bookmark when middle or right clicking on a search result. This is to allow for
+      actions on search results without changing the scope of what is shown in the bookmark pane, as per
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/66
+      and summarized in
+        https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-summary-table-(as-of-2.0.42-)
+    - Improved search result pane to reflect cut status of original bookmarks (they are dimmed when cut),
+      when opening, and real time refresh when a result list is already active.
+      This is in preparation to support having "cut" and "copy" actions added to the search results context
+      menu.   
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/66
+    - Added Cut and Copy actions in the search result pane right click context menu.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/66
+    - Allow drag and drop from search result pane into the bookmark pane, for move of the real bookmark at
+      dropped place. Note: this results in a copy when Ctrl is pressed at the same time than drop.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/66
 - 2.0.41 Bugs & Improvements
     - Improved to catch the mouse middle button click at "mousedown" event and to prevent the default FF
       autoscroll feature to activate itself when middle clicking on a bookmark inside the sidebar. This will
