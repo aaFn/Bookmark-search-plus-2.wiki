@@ -7,7 +7,7 @@ This summarizes in one place all that was elaborated in
 and which is now active since 2.0.42, when click on bookmarks items (not folders nor separators).
 
 ### Legend
-* **select**: means that the cursor is set on the item, and any key action will go to it (like Del for item delete, Enter to activate the default action which is open the bookmark in current tab, arrow up or arrow down for moving the cursor by one ...).
+* **select**: means that the cursor is set on the item, and any key action will go to it (like Del for item delete, Enter to activate the default action which is open the bookmark in current tab, arrow up or arrow down for moving the cursor by one ...). When the selected item is in the search pane, there is no move / show in the bookmark pane.
 * **show**: means that the original item will be made visible in the bookmark pane, by opening necessary folders and scrolling it into view.
 
 ### Left click
