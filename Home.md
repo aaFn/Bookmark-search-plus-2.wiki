@@ -12,6 +12,10 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.43 Bugs & Improvements
+    - Simplification of the code to save the bookmark tree in local storage, in order to reduce the number
+      of objects to garbage collect and to ease the GC work.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/64
 - 2.0.42 Bugs & Improvements
     - Improved bug catching when a trap is happening in nested promises and an outer try{} or .then()
       statement has a catch() part.
