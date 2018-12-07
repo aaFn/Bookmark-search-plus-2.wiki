@@ -12,6 +12,11 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.44 Improvements
+    - As it looks like this FF bug https://bugzilla.mozilla.org/show_bug.cgi?id=1396364 is gettting worse
+      than before, add a trace just before calling the FF API to see in the console that we are waiting for
+      the FF API to return to us, in case things seem stuck.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/72
 - 2.0.43 Bugs & Improvements
     - Simplification of the code to save the bookmark tree in local storage, in order to reduce the number
       of objects to garbage collect and to ease the GC work.
