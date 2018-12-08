@@ -12,6 +12,16 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.45 Improvements
+    - Added handling of left and right keyboard arrows on folders and bookmarks, as per native Bookmark
+      sidebar.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/73
+    - Added keyboard navigation in search result pane with support for up, down, pageUp, pageDown, home, end
+      and enter keys (and shift+enter as well as ctrl+enter and alt+enter).
+      Still missing for context menus, to come in a later release.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/46
+    - Added support for "Enter" key inside the search box = it now sets the keyboard focus on the first
+      search result (if any), to allow for further keyboard based navigation in the search result list.
 - 2.0.44 Improvements
     - As it looks like this FF bug https://bugzilla.mozilla.org/show_bug.cgi?id=1396364 is gettting worse
       than before, add a trace just before calling the FF API to see in the console that we are waiting for
@@ -77,7 +87,7 @@ Please find here the release notes, TODO's and limitations I know of today.
     - Added feature of copying bookmark item when the Ctrl key is pressed while dragging and dropping,
       like in native bookmark sidebar.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/63
-    - Added keyboard navigation in bookmarks pane with support for up, down pageUp, pageDown, home, end,
+    - Added keyboard navigation in bookmarks pane with support for up, down, pageUp, pageDown, home, end,
       delete and enter keys (and shift+enter as well as ctrl+enter).
       Still missing for context menus and search result keyboard, to come in a later release.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/46
