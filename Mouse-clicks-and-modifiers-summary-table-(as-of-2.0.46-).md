@@ -4,7 +4,7 @@ This summarizes in one place all that was elaborated in
 - [https://github.com/aaFn/Bookmark-search-plus-2/issues/44](https://github.com/aaFn/Bookmark-search-plus-2/issues/44)
 - and [https://github.com/aaFn/Bookmark-search-plus-2/issues/66](https://github.com/aaFn/Bookmark-search-plus-2/issues/66)
 
-and which is now active since 2.0.42, when click on bookmarks items (not folders nor separators).
+and which is now active since 2.0.42, modified in 2.0.46, when click on bookmarks items (not folders nor separators).
 
 ### Legend
 * **select**: means that the cursor is set on the item, and any key action will go to it (like Del for item delete, Enter to activate the default action which is open the bookmark in current tab, arrow up or arrow down for moving the cursor by one ...) as long as it keeps the keyboard focus.
@@ -81,15 +81,15 @@ and which is now active since 2.0.42, when click on bookmarks items (not folders
   </tr>
   <tr>
     <td><b>None</b></td>
-    <td colspan="2" align="center">select + open in new tab</td>
-    <td colspan="2" align="center">select + open in new tab</td>
-    <td colspan="2" align="center">select + open in new tab</td>
+    <td colspan="2" align="center">select(*) + open in new tab</td>
+    <td colspan="2" align="center">select(*) + open in new tab</td>
+    <td colspan="2" align="center">select(*) + open in new tab</td>
   </tr>
   <tr>
     <td><b>Shift</b></td>
-    <td colspan="2" align="center">same(*)</td>
-    <td colspan="2" align="center">same(*)</td>
-    <td colspan="2" align="center">same(*)</td>
+    <td colspan="2" align="center">same(**)</td>
+    <td colspan="2" align="center">same(**)</td>
+    <td colspan="2" align="center">same(**)</td>
   </tr>
   <tr>
     <td><b>Ctrl</b></td>
@@ -105,7 +105,9 @@ and which is now active since 2.0.42, when click on bookmarks items (not folders
   </tr>
 </table>
 
-<i>(*) Actually, shows the FF default shift + right click menu .. Could not find a way to prevent it so far. Maybe with new FF64 menu functions ?</i>
+<i>(*) Since 2.0.46</i>
+
+<i>(**) Actually, shows the FF default shift + right click menu .. Could not find a way to prevent it so far. Maybe with new FF64 menu functions ?</i>
 
 ### Right click
 
@@ -127,9 +129,9 @@ and which is now active since 2.0.42, when click on bookmarks items (not folders
   </tr>
   <tr>
     <td><b>None</b></td>
-    <td colspan="2" align="center">select + context menu</td>
-    <td colspan="2" align="center">select + context menu</td>
-    <td colspan="2" align="center">select + context menu</td>
+    <td colspan="2" align="center">select(*) + context menu</td>
+    <td colspan="2" align="center">select(*) + context menu</td>
+    <td colspan="2" align="center">select(*) + context menu</td>
   </tr>
   <tr>
     <td><b>Shift</b></td>
@@ -150,3 +152,5 @@ and which is now active since 2.0.42, when click on bookmarks items (not folders
     <td colspan="2" align="center">same</td>
   </tr>
 </table>
+
+<i>(*) Since 2.0.46</i>
