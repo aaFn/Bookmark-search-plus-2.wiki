@@ -12,6 +12,21 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.46 Improvements
+    - Improved the mouse hovering pointer behavior on folders, to indicate which part of the line is going
+      to have an open/close action on the folder, and which part will only do a select.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/73
+    - Changed the span of folder text so that the blank part at right can become an inactive part, like for
+      bookmarks, leaving only the twistie, folder favicon and text as active parts.
+    - Changed the middle and right clicks behavior to also do a select and keyboard focus.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/73
+      Updated table in https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-summary-table-(as-of-2.0.46-)
+      to reflect it.
+    - Added an option to customize the add-on shortcut.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/74
+    - Added the path to bookmark item in the Properties dialog.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/74
+    - Added support for multiple tabs drag and drop for creating bookmarks, which comes with FF64.
 - 2.0.45 Improvements
     - Added handling of left and right keyboard arrows on folders and bookmarks, as per native Bookmark
       sidebar.
