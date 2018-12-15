@@ -81,15 +81,15 @@ and which is now active since 2.0.42, when click on bookmarks items (not folders
   </tr>
   <tr>
     <td><b>None</b></td>
-    <td colspan="2" align="center">open in new tab (no select)</td>
-    <td colspan="2" align="center">open in new tab (no select)</td>
-    <td colspan="2" align="center">open in new tab (no select)</td>
+    <td colspan="2" align="center">select + open in new tab</td>
+    <td colspan="2" align="center">select + open in new tab</td>
+    <td colspan="2" align="center">select + open in new tab</td>
   </tr>
   <tr>
     <td><b>Shift</b></td>
-    <td colspan="2" align="center">same (*)</td>
-    <td colspan="2" align="center">same (*)</td>
-    <td colspan="2" align="center">same (*)</td>
+    <td colspan="2" align="center">same(*)</td>
+    <td colspan="2" align="center">same(*)</td>
+    <td colspan="2" align="center">same(*)</td>
   </tr>
   <tr>
     <td><b>Ctrl</b></td>
@@ -127,9 +127,9 @@ and which is now active since 2.0.42, when click on bookmarks items (not folders
   </tr>
   <tr>
     <td><b>None</b></td>
-    <td colspan="2" align="center">context menu (no select)</td>
-    <td colspan="2" align="center">context menu (no select)</td>
-    <td colspan="2" align="center">context menu (no select)</td>
+    <td colspan="2" align="center">select + context menu</td>
+    <td colspan="2" align="center">select + context menu</td>
+    <td colspan="2" align="center">select + context menu</td>
   </tr>
   <tr>
     <td><b>Shift</b></td>
