@@ -22,7 +22,7 @@ Please find here the release notes, TODO's and limitations I know of today.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/73
       Updated table in https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-summary-table-(as-of-2.0.46-)
       to reflect it.
-    - Added an option to customize the add-on shortcut.
+    - Added an option to customize the add-on shortcut (only available with FF >= 60).
         https://github.com/aaFn/Bookmark-search-plus-2/issues/74
     - Added the path to bookmark item in the Properties dialog.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/74
