@@ -12,6 +12,10 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.47 Bugs
+    - Corrected a bug where it was possible to drag & drop a bookmark item onto a special "place:" folder.
+    - Corrected a bug where resetting to default sidebar shortcut in the options page was not effective
+      immediately in case of 2 modifiers in the default combination (e.g. under Linux). 
 - 2.0.46 Improvements
     - Improved the mouse hovering pointer behavior on folders, to indicate which part of the line is going
       to have an open/close action on the folder, and which part will only do a select.
