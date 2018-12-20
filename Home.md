@@ -12,6 +12,14 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.48 Bugs & Improvements
+    - Corrected height of separator bookmarks items, which were 1 pixel more than other bookmark items.
+    - Removed the annoying effect of tree wobbling below the blue insert line, when dragging and dropping
+      bookmark items.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/77
+    - Made the blue insertion line thicker to better visually highlight the insertion point when dragging
+      and dropping. This is also aligning with the native bookmark sidebar insertion line thickness.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/77
 - 2.0.47 Bugs
     - Corrected a bug where it was possible to drag & drop a bookmark item onto a special "place:" folder.
     - Corrected a bug where resetting to default sidebar shortcut in the options page was not effective
