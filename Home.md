@@ -12,6 +12,14 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.49 Bugs & Improvements
+    - Corrected a rare bug where dragging an element from outside the sidebar, to the sidebar, after having
+      dragged a bookmark item inside it, was forbiding to drop the new element before or after the place of
+      the old dragged bookmark item.
+    - Added an option to space bookmark items. Default is 0px, and fyi native bookmark sidebar is 6px.
+      I gave a max of 10px. Increments are by 2px because each increment is adding 1px on each side (top and
+      bottom) of items.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/78
 - 2.0.48 Bugs & Improvements
     - Corrected height of separator bookmark items, which were 1 pixel more than other bookmark items.
     - Removed the annoying effect of tree wobbling below the blue insert line, when dragging and dropping
