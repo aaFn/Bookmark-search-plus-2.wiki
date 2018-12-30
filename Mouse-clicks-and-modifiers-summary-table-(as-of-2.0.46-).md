@@ -107,7 +107,7 @@ and which is now active since 2.0.42, modified in 2.0.46, when click on bookmark
 
 <i>(*) Since 2.0.46</i>
 
-<i>(**) Actually, shows the FF default shift + right click menu .. Could not find a way to prevent it so far. Maybe with new FF64 menu functions ?</i>
+<i>(**) Actually, shift+right click shows the FF default right click context menu without any modification by any add-on or javascript .. Could not find a way to prevent it so far, this appears to be a feature of FF to avoid add-ons completely obscuring / prevfenting access to FF native functions, as a safety measure</i>
 
 ### Right click
 
