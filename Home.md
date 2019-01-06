@@ -12,6 +12,25 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.50 Bugs & Improvements
+    - Added a native FF context menu extension for bookmarks, to show their path. This is adding a
+      "BSP2 Show path to bookmark item" specific submenu, to display the path to the bookmark item.
+      For now, this works only on bookmarks toolbar or menu. This doesn't currently work for bookmark sidebar and
+      library window items ... cf. API limitation on "bookmark" type
+        -> https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/menus/ContextType
+      Let's hope it will be enabled by FF also on the bookmark sidebar and library window one day !
+      **This is requiring a new "menus" permission**, which I updated here
+        -> https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions-and-Privacy-policy
+    - Fixed the BSP2 icon not always appearing on the FF Add-ons management page.
+    - Fixed a bug where an exception could occur on favicon load and convert to 16x16, when arriving after
+      bookmark delete in a rapid sequence of add / delete.
+    - Fixed a bug where the "Most visited" and "Recently Bookmarked" lists would not properly refresh if the
+      old list was fully included from position 0 in the new list (i.e. new list having items
+      additional to the old list, after its end).
+    - Fixed rare cases of wrong search results displayed when browser.bookmarks.search() has long
+      durations before sending back the Promise result, and there were things changing in between in the
+      input box, or there were several searches queued and dispatched after last key stroke.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/72
 - 2.0.49 Bugs & Improvements
     - Corrected a rare bug where dragging an element from outside the sidebar, to the sidebar, after having
       dragged a bookmark item inside it, was forbiding to drop the new element before or after the place of
