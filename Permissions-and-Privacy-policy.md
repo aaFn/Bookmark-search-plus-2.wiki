@@ -10,13 +10,15 @@ Note as explained on the main add-on page, and in the privacy policy below, that
 
 - **Read and modify browser settings** -> This is necessary because some users asked BSP2 to respect browser settings, which means BSP2 has to read them, which require the permission first. See https://github.com/aaFn/Bookmark-search-plus-2/issues/22
 
-- **Access browsing history** -> This again because of a limitation of FF API = add-ons cannot anymore create dialogs, for example for editing a bookmark property (title, url). They can only create browsing windows to do that .. and browsing windows then are added to the browsing history and pollute it heavily :-(
+- **Access browsing history** (listed 2 times) -> This again because of a limitation of FF API = add-ons cannot anymore create dialogs, for example for editing a bookmark property (title, url). They can only create browsing windows to do that .. and browsing windows then are added to the browsing history and pollute it heavily :-(
 So there is a need to go to history and remove those garbage ... this is what FF API doc itself recommends to do, see https://developer.mozilla.org/en-US/Add-ons/WebExtensions/user_interface/Extension_pages .
 Also, BSP2 accesses the list of “Top Sites” that are shown in the browser's new tab page to display that under the "Most Visited Sites" special folder. This is the closest approximation of the contents of that special dynamic bookmark folder, not provided by the FF API.
 
 - **Access browser tabs** -> Again this is because FF does not give to add-ons the access to the favicons it stores internally.  When reloading a tab, it contains the URL to the favicon, so this is an accelerator to get it in BSP2, hence the need for that permission.
 
 - **Store client-side data**, and **Store unlimited amount of client-side data** -> Once again this is because FF does not give to add-ons the access to the favicons. Once BSP2 has retrieved it, it has to store it so that it does not have to fetch it again on Internet. This can be some significant space for people having many bookmarks like 10000 or 80000 (yes ... some people have that amount .. :-) ), and does not fit within the 2 MB of the simple permission, hence the need for "unlimited".
+
+- Added a native FF context menu extension for bookmarks, to show their path. This is adding a "BSP2 Show path to bookmark item" specific submenu, to display the path to the bookmark item. For now, this works only on bookmarks toolbar or menu. This doesn't currently work for bookmark sidebar and library window items ... cf. API limitation on "bookmark" type -> https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/menus/ContextType Let's hope it will be enabled by FF also on the bookmark sidebar and library window one day ! This is requiring a new "menus" permission, which I updated here -> https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions-and-Privacy-policy
 
 Mind that permissions are not dynamic, i.e. an add-on cannot ask for them only when needed .. so the add-on needs to ask for all of them at once at install time, even when disabled by some options (see the "Disable favicon fetching" option of BSP2, which will then not use many of the above permissions .. but no way to remove them dynamically).
 
