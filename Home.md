@@ -12,6 +12,22 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.51 Bugs & Improvements
+    - Shortened the submenu name added by BSP2 to FF native context menus to "BSP2 Path to bookmark item"
+      (removed "Show").
+    - Fixed the size of both the font and place size input fields in the BSP2 Options page, and increased
+      the size of the font one from 3em to 4em, as under XFCE this is too small and the button arrows are
+      overlaying the text inside the input.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/81
+    - Corrected a code exception occurring when dragging a bookmark item over the scrollbars.
+    - Prevent initial auto-scrolling from happening when dragging from outside to inside, by temporarily
+      disabling scrollbars until we get out of the bookmarks pane (with an hysteresis delay of 0.5s), or
+      until we go further inside the bookmarks, to enable auto-scroll to happen while remaining inside.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/77
+      Note that on Linux, I do not appear to get continuous dragover events (every 350 ms as per spec
+      https://developer.mozilla.org/en-US/docs/Web/Events), so this is creating an odd effect some times,
+      and I might end up disabling that improvement on Linux if I do not find a work around ... :-(
+    - Also prevent Search result pane scrolling when dragging an element out of it. 
 - 2.0.50 Bugs & Improvements
     - Added a native FF context menu extension for bookmarks, to show their path. This is adding a
       "BSP2 Show path to bookmark item" specific submenu, to display the path to the bookmark item.
