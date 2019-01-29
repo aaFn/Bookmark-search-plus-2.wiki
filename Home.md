@@ -12,6 +12,22 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.52 Bugs & Improvements
+    - Corrected a rare bug where auto-scrolling was disabled when dragging around end of panel, in the case
+      of dragging from outside but not triggering an initial scroll at entry (because the bookmark pane
+      was already at its end scroll position).
+    - Improved the Linux implementation on "prevent initial auto-scrolling" by simulating continuous
+      dragover events.
+      A bug is also filed on Bugzilla to signal that FF is not following its specs on dragover under Linux
+        Cf. https://bugzilla.mozilla.org/show_bug.cgi?id=1523769
+    - Applied to the search result panel the same behavior of disabling auto-scrolling when dragging an
+      outside element over it.
+    - Changed handling of internal favicons like "folder" and "nofavicon", which for speed purpose were
+      using img HTML elements with no src= attributes and only a background image, and use now div HTML elements
+      instead (still with background images).
+      Indeed, starting with FF65, img HTML elements with no src= attribute start to show 2 box-shadow: inset
+      effects above the background image.
+        Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/83
 - 2.0.51 Bugs & Improvements
     - Shortened the submenu name added by BSP2 to FF native context menus to "BSP2 Path to bookmark item"
       (removed "Show").
