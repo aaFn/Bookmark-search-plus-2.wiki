@@ -12,6 +12,8 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.53 Bugs & Improvements
+    - Added support for drag and drop of the URL address text selected in the Location bar.
 - 2.0.52 Bugs & Improvements
     - Corrected a rare bug where auto-scrolling was disabled when dragging around end of panel, in the case
       of dragging from outside but not triggering an initial scroll at entry (because the bookmark pane
