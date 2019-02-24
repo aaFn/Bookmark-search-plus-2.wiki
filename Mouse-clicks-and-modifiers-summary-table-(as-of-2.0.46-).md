@@ -32,7 +32,7 @@ and which is now active since 2.0.42, modified in 2.0.46, when click on bookmark
   <tr>
     <td><b>None</b></td>
     <td align="center">select</td>
-    <td align="center">select + open in cur tab</td>
+    <td align="center">select + open in cur tab (*)</td>
     <td colspan="2" align="center">select + show</td>
     <td align="center">select + show</td>
     <td align="center">select + show + open in cur tab</td>
@@ -40,7 +40,7 @@ and which is now active since 2.0.42, modified in 2.0.46, when click on bookmark
   <tr>
     <td><b>Shift</b></td>
     <td align="center">select</td>
-    <td align="center">select + open in new window</td>
+    <td align="center">select + open in new window (*)</td>
     <td colspan="2" align="center">select</td>
     <td align="center">select</td>
     <td align="center">select + open in new window</td>
@@ -48,18 +48,20 @@ and which is now active since 2.0.42, modified in 2.0.46, when click on bookmark
   <tr>
     <td><b>Ctrl</b></td>
     <td align="center">select</td>
-    <td align="center">select + open in new tab</td>
+    <td align="center">select + open in new tab (*)</td>
     <td colspan="2" align="center">select</td>
     <td align="center">select</td>
     <td align="center">select + open in new tab</td>
   </tr>
   <tr>
     <td><b>Alt</b></td>
-    <td colspan="2" align="center">select + open in cur tab</td>
+    <td colspan="2" align="center">select + open in cur tab (*)</td>
     <td colspan="2" align="center">select + open in cur tab</td>
     <td colspan="2" align="center">select + open in cur tab</td>
   </tr>
 </table>
+
+<i>(*) If the object is a folder, that switches the Folder between open / closed instead</i>
 
 ### Middle click
 
