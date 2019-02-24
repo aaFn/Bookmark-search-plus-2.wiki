@@ -12,6 +12,24 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.54 Bugs & Improvements
+    - Improved on displaying multiple spaces in bookmark titles, by instructing HTML to preserve space
+      formatting and not collapse them into one space.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/88
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/89
+    - Refreshed the "nofavicon" and "nofavicontmp" icons with the latest icons used by FF now in the
+      native Bookmark sidebar.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/89
+    - Added a basic handling for specific "place:" bookmark items not emulated (yet ?) by BSP2, by showing
+      their URL as title instead of no title, so as to give the user some clue on what such items are, and
+      an easier way to report / describe them on GitHub. 
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/89
+    - Corrected a few locations inside the sidebar where right click was not closing a context menu open
+      on a bookmark item.
+    - Added a context menu on the magnifier glass (inside the search box), and on the blank parts of the body,
+      with an action to allow opening BSP2 in a full tab for very wide visiblity, since FF limits the size of
+      sidebars.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/71
 - 2.0.53 Bugs & Improvements
     - Added support for drag and drop of the URL address text selected in the Location bar.
 - 2.0.52 Bugs & Improvements
