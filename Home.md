@@ -12,6 +12,21 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.55 Bugs & Improvements
+    - Corrected the mouse pointer behavior on context menus when BSP2 is open in a tab, as it was sometimes
+      a text cursor.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/89
+    - Added handling for a very rare case where a search result would return a separator .. ignore it.
+    - Corrected a bug on dragging and dropping a tab whose URL was holding a port number, ending in a
+      code exception and no bookmark created.
+    - Added capability to drag from tabbed BSP2 to sidebar BSP2, and vice versa.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/89
+    - Added capability to drag from tabbed BSP2 to native Bookmark sidebar, and vice versa.
+      This got a limitation though, tracked in FF bug https://bugzilla.mozilla.org/show_bug.cgi?id=1531539,
+      that folders cannot be dragged towards the native sidebar, and that bookmark items and separators are
+      copied instead of being moved.
+      Reverse direction is working fine.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/89
 - 2.0.54 Bugs & Improvements
     - Improved on displaying multiple spaces in bookmark titles, by instructing HTML to preserve space
       formatting and not collapse them into one space.
