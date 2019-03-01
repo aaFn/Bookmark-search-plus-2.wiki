@@ -12,6 +12,13 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.56 Bugs & Improvements
+    - Corrected a regression introduced in 2.0.55 when dragging onto a folder.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/89
+    - Palliated for missing "leave" and "exit" events on drag and drop, which FF appears to forget
+      to send sometimes, and which was resulting in unwanted remaining insert highlight marks. Especially
+      under Linux.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/89
 - 2.0.55 Bugs & Improvements
     - Corrected the mouse pointer behavior on context menus when BSP2 is open in a tab, as it was sometimes
       a text cursor.
