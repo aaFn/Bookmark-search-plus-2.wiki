@@ -12,6 +12,15 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.57 Bugs & Improvements
+    - Improved insertion as first item of an open non empty folder, which demanded precise movements to
+      distinguish between 'folder next sibbling' and 'folder first item'. Now only first item is possible,
+      so as to avoid hassle to the user of distinguishing between the two.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/89
+    - Saturated a little more the hover color to make it more visible.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/89
+    - Forcing text color to black in the searchbox, in case an internal theme is overriding the sidebar page
+      default and setting it to white on white background ...
 - 2.0.56 Bugs & Improvements
     - Corrected a regression introduced in 2.0.55 when dragging onto a folder.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/89
