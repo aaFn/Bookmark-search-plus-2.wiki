@@ -12,6 +12,16 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.58 Improvements
+    - Improved visiblity of folder twisties by adjusting to Windows 10 Explorer colors.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/89
+    - Workaround for an FF66 bug in Linux on contextmenu events, where the target element of the
+      subsequent click event is changed to be always body !
+      This was resulting in the context menu to always disappear when release button 2, and to make
+      the default body menu to appear :-(
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/9
+    - Changed behavior of default menu, which is now only a context menu on the magnifier glass, in
+      preparation for https://github.com/aaFn/Bookmark-search-plus-2/issues/90
 - 2.0.57 Bugs & Improvements
     - Improved insertion as first item of an open non empty folder, which demanded precise movements to
       distinguish between 'folder next sibbling' and 'folder first item'. Now only first item is possible,
