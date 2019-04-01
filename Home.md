@@ -12,6 +12,12 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.59 Bugs & Improvements
+    - Improved handling of FF66 bug workaround on Linux for target element which is set to body.
+    - Improved handling of events to clear open context menus when right clicking inside search box
+      or inside the trace box.
+    - Corrected a bug on error logging when the error given by FF is undefined (!!), which was making
+      the background task to stop in exception.
 - 2.0.58 Improvements
     - Improved visiblity of folder twisties by adjusting to Windows 10 Explorer colors.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/89
