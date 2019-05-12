@@ -23,6 +23,9 @@ Please find here the release notes, TODO's and limitations I know of today.
         "TransactionInactiveError: A request was placed against a transaction which is currently not active, or which is finished"
       when reading "local storage " as FF is starting.
       When this happens, this is blocking BSP2 background task in error :-(
+    - Added some robustness on a few events when adding new bookmarks, to resist to some de-synchro
+      I am seeing appeared with FF 65/66 .. :-(
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/99
 - 2.0.59 Bugs & Improvements
     - Improved handling of FF66 bug workaround on Linux for target element which is set to body.
     - Improved handling of events to clear open context menus when right clicking inside search box
