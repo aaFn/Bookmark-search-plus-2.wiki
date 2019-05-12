@@ -12,6 +12,17 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.60 Bugs & Improvements
+    - Changed the name of the Reload bookmarks button in options page to something more meaningful
+      to all users.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/93
+    - Avoid favicon fetching when refreshing the Recently Bookmarked list items by getting the
+      original item favicon from the tree, when already existing.
+    - Added retries on read from local store at FF start time. It appears that on Linux, after FF changed
+      local storage from JSON files to Indexed DB's in FF 66, we can have failures
+        "TransactionInactiveError: A request was placed against a transaction which is currently not active, or which is finished"
+      when reading "local storage " as FF is starting.
+      When this happens, this is blocking BSP2 background task in error :-(
 - 2.0.59 Bugs & Improvements
     - Improved handling of FF66 bug workaround on Linux for target element which is set to body.
     - Improved handling of events to clear open context menus when right clicking inside search box
