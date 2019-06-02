@@ -12,6 +12,20 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.61 Bugs & Improvements
+    - Increased the number of retries for the Linux FF startup robustness feature from 3 to 10,
+      to get some margin, as 3 seems to be the minimum number I observe when the problem occurs.
+    - Fixed bad URL in bookmark when dragging and dropping the address from the address bar to the
+      bookmark tree, it was keeping the title in it from the drag info.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/101
+    - Added handling of "about:reader" URL bookmarks like normal (non protected) bookmarks.
+      However, it is not possible to open a tab from such a bookmark since FF is preventing that
+      by security, with the error: `Illegal URL: about:reader?url=http...`
+      So nothing happens when clicking on such a bookmark (apart from the error generated in the browser
+      console, interrupting the code execution and preventing the action).
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/104
+    - Accept dragging and dropping Reader type of tabs / addresses into the bookmarks tree.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/104
 - 2.0.60 Bugs & Improvements
     - Changed the name of the Reload bookmarks button in options page to something more meaningful
       to all users.
