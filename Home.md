@@ -12,6 +12,15 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.62 Bugs & Improvements
+    - Corrected a bug which caused an exception when dragging a bookmark to the last folder of the
+      tree, if that one was empty.
+    - Added popup display of a folder name when hovering over it in search result, like in main tree.
+    - Aligned folders with other bookmark items in search results to avoid giving the impression that
+      results after it are children of it.
+      Added a twistie at front of it to keep it visually distinguishable from normal bookmarks in
+      big result lists.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/84
 - 2.0.61 Bugs & Improvements
     - Increased the number of retries for the Linux FF startup robustness feature from 3 to 10,
       to get some margin, as 3 seems to be the minimum number I observe when the problem occurs.
