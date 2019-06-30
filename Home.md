@@ -35,7 +35,7 @@ Please find here the release notes, TODO's and limitations I know of today.
         in loss of work on their side afterwards when they reload from the internal DB, or want to work
         directly on the native Bookmark sidebar.
       - Drawback of the workaround is a slight chance to have de-synchronization on BSP2 side for users with
-        large numbers of bookmarks, if FF is closed before BSP2 had time to do its delayed save = to be
+        large numbers of bookmarks, if FF is closed before BSP2 had time to do its delayed save (10s) = to be
         resolved by pressing the "Reload all bookmarks from FF now" button in the Options page. 
 - 2.0.62 Bugs & Improvements
     - Corrected a bug which caused an exception when dragging a bookmark to the last folder of the
