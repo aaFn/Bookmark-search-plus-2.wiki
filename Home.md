@@ -13,8 +13,8 @@ Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
 - 2.0.63 Improvements
-    - Introduced a workaround delay on save to local storage when there is a slow save (> 2s), to maintain
-      UI responsiveness for users with large numbers of bookmarks (> 10000 ?).
+    - Introduced for users with large numbers of bookmarks (> 10000 ?) a workaround delay on save to local
+      storage when there is a slow save (> 2s), to maintain UI responsiveness.
         Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/103
       - As long as there are actions on BSP2 UI, the delay is restarted to continue being responsive.
         The delay is 10s .. so for big numbers of bookmarks users, please always allow 10s of inactivity
