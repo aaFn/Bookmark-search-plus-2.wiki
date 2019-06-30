@@ -30,7 +30,7 @@ Please find here the release notes, TODO's and limitations I know of today.
           https://www.reddit.com/r/firefox/comments/ar78wr/firefox_extensions_to_use_different_storage_type/egmdkul/
       - This new local storage format is in fact slowing down a lot Firefox when number of bookmarks are big,
         and this is making the UI quite unresponsive.
-      - I am also thinking it could be the source of Firefox occasionally "forgetting" tog save to its
+      - I am also thinking it could be the source of Firefox occasionally "forgetting" to save to its
         internal DB some changes on bookmarks for a few users with very large numbers of bookmarks, resulting
         in loss of work on their side afterwards when they reload from the internal DB, or want to work
         directly on the native Bookmark sidebar.
