@@ -17,8 +17,8 @@ Please find here the release notes, TODO's and limitations I know of today.
       UI responsiveness for users with large numbers of bookmarks (> 10000 ?).
         Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/103
       - As long as there are actions on BSP2 UI, the delay is restarted to continue being responsive.
-        The delay is 10s .. so for big numbers of bookmarks users, please always 10s evolve after your
-        last action on BSP2 before closing FF.
+        The delay is 10s .. so for big numbers of bookmarks users, please always allow 10s of inactivity
+        after your last action on BSP2 UI before closing FF.
       - As said above, this is a workaround, while waiting that FF improves on saves to local storage (this
         is already much better as of 67.0.4, crossing fingers this will continue to improve). 
       - Indeed, since FF 66, Indexed DB's are used for local storage instead of simple json text files,
