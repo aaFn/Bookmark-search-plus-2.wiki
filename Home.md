@@ -12,6 +12,31 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.63 Improvements
+    - Introduced a workaround delay on save to local storage when there is a slow save (> 2s), to maintain
+      UI responsiveness. Slow save is happens for users with large numbers of bookmarks (> 10000 ?).
+        Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/103
+      - As long as there are actions on BSP2 UI, the delay is restarted to continue being responsive.
+        The delay is 10s .. so for big numbers of bookmarks users, please always 10s evolve after your
+        last action on BSP2 before closing FF.
+      - As said above, this is a workaround, while waiting that FF improves on saves to local storage (this
+        is already much better as of 67.0.4, crossing fingers this will continue to improve). 
+      - Indeed, since FF 66, Indexed DB's are used for local storage instead of simple json text files,
+        as per:
+          https://www.mozilla.org/en-US/firefox/66.0/releasenotes/
+          https://blog.mozilla.org/addons/2019/02/15/extensions-in-firefox-66/
+          https://blog.mozilla.org/addons/2018/08/03/new-backend-for-storage-local-api/
+          https://bugzilla.mozilla.org/show_bug.cgi?id=1406181
+          https://www.reddit.com/r/firefox/comments/ar78wr/firefox_extensions_to_use_different_storage_type/egmdkul/
+      - This new local storage format is in fact slowing down a lot Firefox when number of bookmarks are big,
+        and this is making the UI quite unresponsive.
+      - I am also thinking it could be the source of Firefox occasionally "forgetting" tog save to its
+        internal DB some changes on bookmarks for a few users with very large numbers of bookmarks, resulting
+        in loss of work on their side afterwards when they reload from the internal DB, or want to work
+        directly on the native Bookmark sidebar.
+      - Drawback of the workaround is a slight chance to have de-synchronization on BSP2 side for users with
+        large numbers of bookmarks, if FF is closed before BSP2 had time to do its delayed save = to be
+        resolved by pressing the "Reload all bookmarks from FF now" button in the Options page. 
 - 2.0.62 Bugs & Improvements
     - Corrected a bug which caused an exception when dragging a bookmark to the last folder of the
       tree, if that one was empty.
