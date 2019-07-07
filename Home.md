@@ -12,6 +12,14 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.64 Improvements
+    - In case of slow save (see 2.0.63), set a maximum duration of 5 minutes on delayed saves.
+      This is to make sure that we are not losing too many changes in case Firefox is closed while having
+      a continued flow of bookmark changes delaying save.
+      Typically occurs when fetching large bunches of favicons, like when BSP2 gets installed = this is
+      to make sure we're not endlessly forgetting favicons, when fetching all of them is longer than the
+      FF browser session and user exits it before full favicon fetching completion ..
+      Again can only occur for very large numbers of bookmarks, so this is a very specific case.
 - 2.0.63 Improvements
     - Introduced for users with large numbers of bookmarks (> 10000 ?) a workaround delay on save to local
       storage when there is a slow save (> 2s), to maintain UI responsiveness.
