@@ -25,9 +25,11 @@ Please find here the release notes, TODO's and limitations I know of today.
       folder) and to change the **match method** (words, regex).
         - The magnifier glass becomes an active button
         - Its filling, image and color changes depending on the selected search combination
-        - The "Open BSP2 in a tab" hidden menu becomes now directly accessible
+        - Default is (both, all, words), and corresponds to the traditional mode, which is also the native
+          Bookmark Sidebar behavior.
         - Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/90
         - Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/28
+    - The "Open BSP2 in a tab" hidden menu becomes now directly accessible through that button.
 - 2.0.64 Improvements
     - In case of slow save (see 2.0.63), set a maximum duration of 5 minutes on delayed saves.
       This is to make sure that we are not losing too many changes in case Firefox is closed while having
