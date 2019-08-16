@@ -21,7 +21,7 @@ Please find here the release notes, TODO's and limitations I know of today.
     - Added new option "Reverse folder hierarchy in paths", effective in BSP2 Property popups, and in the
       native Bookmark sidebar, Bookmark Library and Toolbar bookmark context submenus.
         Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/96
-    - Implemented complex searching, allowing to select on **field** (both, title, url), on **scope** (all, current
+    - Added complex searching, allowing to select on **field** (both, title, url), on **scope** (all, current
       folder) and to change the **match method** (words, regex).
         - The magnifier glass becomes an active button
         - Its filling, image and color changes depending on the selected search combination
