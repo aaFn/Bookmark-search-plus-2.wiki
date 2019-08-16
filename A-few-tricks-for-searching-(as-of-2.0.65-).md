@@ -1,6 +1,6 @@
 BSP2 2.0.65 introduces new power search capabilities, as per [#90](https://github.com/aaFn/Bookmark-search-plus-2/issues/90) and [#28](https://github.com/aaFn/Bookmark-search-plus-2/issues/28).
 
-From that version, the magnifier glass in the search box becomes a button. Clicking on it allows to change the:
+From that version, the magnifier glass in the search box becomes an active button. Its filling, image and color changes depending on the selected search combination. Clicking on the button allows to select the:
 * **Search field**: _both_, _title only_ or _URL only_.
   * When "both", it is sufficient that one of them matches to be selected.
 * **Search scope**: _all_ or _inside current folder_.
