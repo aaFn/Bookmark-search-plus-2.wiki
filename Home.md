@@ -8,7 +8,7 @@ Mouse clicks and modifiers summary table (as of 2.0.46+)
 --------------------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-summary-table-(as-of-2.0.46-)
 
-A few tricks for searching (as of 2.0.65+)
+Notes about advanced searching (as of 2.0.65+)
 ------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/A-few-tricks-for-searching-(as-of-2.0.65-)
 
