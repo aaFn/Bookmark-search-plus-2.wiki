@@ -10,11 +10,24 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 
 A few tricks for searching (as of 2.0.65+)
 ------------------------------------------
-
+https://github.com/aaFn/Bookmark-search-plus-2/wiki/A-few-tricks-for-searching-(as-of-2.0.65-)
 
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.65 Improvements
+    - Removed the version number form the Sidebar title, this is superfuous now, as it is shown by hovering
+      on the magnigying glass, and on the Star icon in the toolbar, and anyway not really the place for it.
+    - Added new option "Reverse folder hierarchy in paths", effective in BSP2 Property popups, and in the
+      native Bookmark sidebar, Bookmark Library and Toolbar bookmark context submenus.
+        Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/96
+    - Implemented complex searching, allowing to select on **field** (both, title, url), on **scope** (all, current
+      folder) and to change the **match method** (words, regex).
+        - The magnifier glass becomes an active button
+        - Its filling, image and color changes depending on the selected search combination
+        - The "Open BSP2 in a tab" hidden menu becomes now directly accessible
+        - Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/90
+        - Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/28
 - 2.0.64 Improvements
     - In case of slow save (see 2.0.63), set a maximum duration of 5 minutes on delayed saves.
       This is to make sure that we are not losing too many changes in case Firefox is closed while having
