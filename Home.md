@@ -10,7 +10,7 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-s
 
 Advanced searching documentation  (as of 2.0.65+)
 ------------------------------------------
-https://github.com/aaFn/Bookmark-search-plus-2/wiki/A-few-tricks-for-searching-(as-of-2.0.65-)
+https://github.com/aaFn/Bookmark-search-plus-2/wiki/Advanced-searching-documentation-(as-of-2.0.65-)
 
 Release notes:
 --------------
