@@ -15,6 +15,10 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Advanced-searching-documenta
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.66 Improvements
+    - Remember last highlighted bookmark across sidebar sessions, and across FF sessions, if it still exists.
+      Else go at top of the tree.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/82
 - 2.0.65 Improvements
     - Removed the version number form the Sidebar title, this is superfuous now, as it is shown by hovering
       on the magnigying glass, and on the Star icon in the toolbar, and anyway not really the place for it.
