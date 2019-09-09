@@ -15,6 +15,10 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Advanced-searching-documenta
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.67 Bugs
+    - Corrected a bug where folder state was not saved immediately after a result search, when the option
+      `After "Show Bookmark", leave bookmark tree open by default when closing search pane` is set.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/82 
 - 2.0.66 Improvements
     - Remember last highlighted bookmark across sidebar sessions, and across FF sessions, if it still exists.
       Else go at top of the tree.
