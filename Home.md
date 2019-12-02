@@ -15,6 +15,15 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Advanced-searching-documenta
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.68 Improvements
+    - Added suppport for FF themes on text and background colors of BSP2. Activate by a special option
+      to read and follow current FF theme.
+    - Added option to override text and background colors in the BSP2 sidebar (disabled by the match
+      FF theme option).
+      To get colors of a theme and edit them later, first set the "Override" option but without touching
+      any value, then set the "Match active theme" option, and unset it .. the text and background input
+      color pickers will contain the theme values and keep them for modification.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/100
 - 2.0.67 Bugs
     - Corrected a bug where folder state was not saved immediately after a result search, when the option
       `After "Show Bookmark", leave bookmark tree open by default when closing search pane` is set.
