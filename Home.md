@@ -946,3 +946,4 @@ LIMitations / TODO's:
       So I am disabling it under FF56 .. Please remove it from the toolbar manually when using FF56,
       it is useless in that version (but there is no way in code to make it appear conditionnally
       to the FF version .. it is there for all or not there for all .. :-( ).
+    - There is no support for adapting to active theme colors in FF56, so the option is disabled.
