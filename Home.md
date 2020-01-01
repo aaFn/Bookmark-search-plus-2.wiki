@@ -15,6 +15,22 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Advanced-searching-documenta
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.69 Bugs & Improvements
+    - Improved compability with browsers before FF62.
+    - Cleaner event handling on mouse button actions.
+    - Aligned order of possible actions in context menus between different objects, to follow a consitent
+      order (keeping default action first though, when there is one).
+    - Added "Properties.." context menu action to items in search result pane.
+    - Now using FF integrated context menus when in FF version 64 or upper, instead of BSP2 built-in
+      emulated menus. This also allows integration / collaboration with other add-ons as described in
+      https://piro.sakura.ne.jp/latest/blosxom/mozilla/xul/2018-10-14_override-context-on-fx64.htm
+      Limitation: it is not possible for now to highlight default actions in bold in such a mode, so they
+      are shown between "<" and ">".
+    - Added a new context menu action "Open all in tabs", which is opening all direct children in new tabs
+      as per native FF bookmark sidebar.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/70
+    - Corrected a regression where BSP2 version bubble was not showing while hovering mouse over the magnifying
+      glass button, when running on FF version 66 and below.
 - 2.0.68 Improvements
     - Added suppport for FF themes on text and background colors of BSP2. Activate by a special option
       to read and follow current FF theme.
@@ -897,13 +913,6 @@ LIMitations / TODO's:
    This is a rare case, but it happens.
    For examble: https://sol-resine.ooreka.fr/comprendre/resine-sol-garage
  
-- TODO: Add section to show the current tab as a "simili bookmark", allowing:
-    - local (inside sidebar, more practical) drag & drop for bookmark creation,
-    - on double click or right click menu, expands as a tabs panel for switching very quickly when we
-      have large number of open tabs (similar to "Tab Sidebar" and "Vertical Tabs Reloaded" add-ons),
-    - double click back or right click menu on it to restore the Bookmarks view,
-    - and most of all to search on them (not available in the two mentioned add-ons).
-
 - TODO: Be able to select and manipulate multiple bookmark items with Shift+arrow-up/down,
   Shift-hold+click and Ctrl-hold+click.
 
@@ -934,6 +943,10 @@ LIMitations / TODO's:
 
 - LIM: No way to synchronize the folders open state with the native FF bookmarks sidebar,
   or with the "All bookmarks" window, as this is not exposed by the Web Extension API's.
+
+- LIM: In FF integrated contect menu mode (FF >= 64), it is not possible for now to highlight
+  default actions in bold. In such a mode, so they are chown betwen "<" and ">".
+  Note that the native FF bookmark sidebar does not highlight default actions (anymore ?).
 
 - LIM: The add-on works with FF56, however:
     - Separators are not perfectly managed with the add-on because of FF56 limitations.
