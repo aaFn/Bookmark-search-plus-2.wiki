@@ -34,10 +34,10 @@ Please find here the release notes, TODO's and limitations I know of today.
     - Avoid recreating FF context menu entries on a reload, to avoid "already existing" error messages on browser
       console.
     - Added a bit more robustness on corrupted saves.
-    - Added an Advanced submenu in the context menu
+    - Added an Advanced submenu in the context menu, for FF versions >= 64 only.
     - Moved "Refresh favicon" action for Bookmarks into the Advanced submenu
     - Added "Collapse all in branch" and "Expand all in branch" actions for Folders into the Advanced submenu, also
-      activable by shift-left and shift-right shortcuts on keyboard.
+      activable by shift-left and shift-right shortcuts on keyboard, for FF64 and higher.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/31
 - 2.0.70 Improvements
     - Added key shortcuts in integrated context menus (FF >= 64), mimicking as much as possible native
