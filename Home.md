@@ -15,6 +15,48 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Advanced-searching-documenta
 Release notes:
 --------------
 Please find here the release notes, TODO's and limitations I know of today.
+- 2.0.71 Improvements
+    - Detect a number cases of de-synchronization between BSP2 and FF (by receiving a notification from FF,
+      or by getting a search result, on a bookmark which cannot be retrieved in BSP2 cache), and if so provoke
+      an automatic reload of bookmarks through FF API to re-synchronize.
+      When this happens, a message will be displayed in all active BSP2 sidebars to ask for waiting end of reload,
+      and then they are all refreshed.
+      Note that not all cases can be detected through this (e.g. cases where FF does not save BSP2 changes cannot be
+      detected through that mechanism), but there is so far no mean to detect all cases anyway.
+    - Added recording an history of bookmark actions, received from FF or made by BSP2, plus a few other actions (BSP2
+      start and Reload from FF API), to introduce support for undo and redo (Ctrl-Z and Ctrl-Y) later on with a non
+      empty history.
+      The history is trimmed to a 30 days length in past, at FF restart or at BSP2 restart (i.e. actions older than
+      30 days are forgotten).
+      This will also serve later for a more elaborated history panel to be able to restore the bookmark state at any
+      point in past time, or to replay past sequences in case they were missed by FF.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/75  
+    - Avoid recreating FF context menu entries on a reload, to avoid "already existing" error messages on browser
+      console.
+    - Added a bit more robustness on corrupted saves.
+    - Added an Advanced submenu in the context menu
+    - Moved "Refresh favicon" action for Bookmarks into the Advanced submenu
+    - Added "Collapse all in branch" and "Expand all in branch" actions for Folders into the Advanced submenu, also
+      activable by shift-left and shift-right shortcuts on keyboard.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/31
+- 2.0.70 Improvements
+    - Added key shortcuts in integrated context menus (FF >= 64), mimicking as much as possible native
+      FF bookmark sidebar context menus key shortcuts, but resolving an ambiguity error on P which means both
+      "Paste" and "Open in a new private window" actions in the native context menu.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/46
+    - Better handle zooming in Bookmark property window to edit Title & URL. When zoom was different from
+      the normal 100% (for example modified by Ctrl + mouse wheel), the property window was shifting in position
+      across its open / close cycles, and if remember sizes option was set, its size was also changing.
+      This because coordinates for save were obtained in CSS pixels, while they are used as physical pixels
+      when updating window position and size, and when zoom is not 1.0, there is a difference between the two.
+      Note: there is no way to reset the browser zoom value in FF by Javascript or CSS, so I will leave a trace
+      of the zoom value in the browser console (Ctrl+Shit+J and check "Show Content Messages" option) so that
+      users can adjust manually if they want.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/123
+    - Disable Ctrl+mouse wheel zooming out and in in the sidebar and in the properties window, to avoid any
+      accident. Now, only browser global settings or external wanted means (e.g. another add-on for that purpose)
+      can act on the property window aspect.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/123
 - 2.0.69 Bugs & Improvements
     - Improved compability with browsers before FF62.
     - Cleaner event handling on mouse button actions.
