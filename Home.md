@@ -14,7 +14,18 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Advanced-searching-documenta
 
 Release notes:
 --------------
-Please find here the release notes, TODO's and limitations I know of today.
+Please find here the release notes, TODO's and some limitations I know of today.
+- 2.0.72 Improvements
+    - Now handle multiple favicon links in HTML pages for more robustness, picking the closest to 16x16, and
+      then increasingly trying the other bigger ones if fetch error, until getting a good one.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/124
+    - Fall back on the default <root>/favicon.ico method when all other links fetching fail, again for
+      more robustness in fetching favicons.
+    - Handle decoding of HTML entities (&xxx; or &#nnn; sequences) for retrieving favicon links.
+        https://developer.mozilla.org/en-US/docs/Glossary/Entity
+    - Detect HTML responses on favicon fetching which answer a 200 return code with HTML to say no object
+      or page at this URL, to then try the next favicon link in the candidate list.
+    - Also catch rel=icon links, without " or '.
 - 2.0.71 Improvements
     - Detect a number cases of de-synchronization between BSP2 and FF (by receiving a notification from FF,
       or by getting a search result, on a bookmark which cannot be retrieved in BSP2 cache), and if so provoke
@@ -95,15 +106,15 @@ Please find here the release notes, TODO's and limitations I know of today.
       on the magnigying glass, and on the Star icon in the toolbar, and anyway not really the place for it.
     - Added new option "Reverse folder hierarchy in paths", effective in BSP2 Property popups, and in the
       native Bookmark sidebar, Bookmark Library and Toolbar bookmark context submenus.
-        Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/96
-    - Added complex searching, allowing to select on **field** (both, title, url), on **scope** (all, current
-      folder) and to change the **match method** (words, regex).
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/96
+    - Added complex searching, allowing to select on field (both, title, url), on scope (all, current
+      folder) and to change the match method (words, regex).
         - The magnifier glass becomes an active button
         - Its filling, image and color changes depending on the selected search combination
         - Default is (both, all, words), and corresponds to the traditional mode, which is also the native
           Bookmark Sidebar behavior.
-        - Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/90
-        - Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/28
+        - https://github.com/aaFn/Bookmark-search-plus-2/issues/90
+        - https://github.com/aaFn/Bookmark-search-plus-2/issues/28
     - The "Open BSP2 in a tab" hidden menu becomes now directly accessible through that button.
 - 2.0.64 Improvements
     - In case of slow save (see 2.0.63), set a maximum duration of 5 minutes on delayed saves.
@@ -116,7 +127,7 @@ Please find here the release notes, TODO's and limitations I know of today.
 - 2.0.63 Improvements
     - Introduced for users with large numbers of bookmarks (> 10000 ?) a workaround delay on save to local
       storage when there is a slow save (> 2s), to maintain UI responsiveness.
-        Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/103
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/103
       - As long as there are actions on BSP2 UI, the delay is restarted to continue being responsive.
         The delay is 10s .. so for big numbers of bookmarks users, please always allow 10s of inactivity
         after your last action on BSP2 UI before closing FF.
@@ -275,7 +286,7 @@ Please find here the release notes, TODO's and limitations I know of today.
       and I might end up disabling that improvement on Linux if I do not find a work around ... :-(
     - Also prevent Search result pane scrolling when dragging an element out of it. 
 - 2.0.50 Bugs & Improvements
-    - Added a native FF context menu extension for bookmarks, to show their path. This is adding a
+    - Added a native FF context menu extension for FF bookmarks, to show their path. This is adding a
       "BSP2 Show path to bookmark item" specific submenu, to display the path to the bookmark item.
       For now, this works only on bookmarks toolbar or menu. This doesn't currently work for bookmark sidebar and
       library window items ... cf. API limitation on "bookmark" type
@@ -446,7 +457,7 @@ Please find here the release notes, TODO's and limitations I know of today.
       "Most Visited" special folder in the native Bookmark sidebar if present, by using the same list as
       new page top sites.
       This requires a new permission :-( = topSites permission is onw required.
-    - Realized TODO: added using browser.bookmarks.getRecent() to fill the Recently Bookmarked special
+    - Realized TODO: added using browser.bookmarks.getRecent() to fill the "Recently Bookmarked" special
       bookmark for those who have it. It was so far just a special icon / bookmark item without any href
       or item.
       It is now a folder with up to 10 items inside, and is fully aligned with the "Recently Bookmarked"
@@ -954,6 +965,7 @@ LIMitations / TODO's:
    when there are such rel= links inside comments <!-- -->, as it takes them for real).
    This is a rare case, but it happens.
    For examble: https://sol-resine.ooreka.fr/comprendre/resine-sol-garage
+   or https://www.netgear.com/support/product/dg834gv3.aspx
  
 - TODO: Be able to select and manipulate multiple bookmark items with Shift+arrow-up/down,
   Shift-hold+click and Ctrl-hold+click.
