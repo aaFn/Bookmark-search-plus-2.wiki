@@ -21,8 +21,6 @@ Please find here the release notes, TODO's and some limitations I know of today.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/124
     - Fall back on the default <root>/favicon.ico method when all other links fetching fail, again for
       more robustness in fetching favicons.
-    - Handle decoding of HTML entities (&xxx; or &#nnn; sequences) for retrieving favicon links.
-        https://developer.mozilla.org/en-US/docs/Glossary/Entity
     - Detect HTML responses on favicon fetching which answer a 200 return code with HTML to say no object
       or page at this URL, to then try the next favicon link in the candidate list.
     - Also catch rel=icon links, without " or '.
