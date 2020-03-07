@@ -15,6 +15,22 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Advanced-searching-documenta
 Release notes:
 --------------
 Please find here the release notes, TODO's and some limitations I know of today.
+- 2.0.73 Bugs & Improvements
+    - Added option to show path instead of (title + url) in the tooltip bubble which appears when hovering above
+      a search result. When the option changes while a search result is active, the search result will be
+      refreshed accordingly. Same when a bookmark is moved while a search result is open and the option is set.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/129
+    - Corrected a regression on non native FF menus introduced with 2.0.69 where clicking outside the menu was
+      not sometimes closing it. Also improved the behavior so that now the menu is closing earlier, on mousedown
+      rather than after the click, for more reactiveness.
+    - Changed behavior in advanced mode when clicking on the active part of a bookmark result (favison or text),
+      to only do the action of opening in tab, and not anymore also showing the bookmark. Now, only show when
+      clicking the non active part (left and right of the bookmark item) of the result.
+      Things unchanged for folder results, clicking anywhere on them shows them in the bookmark pane.
+        https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-summary-table-(as-of-2.0.73)
+    - Added context menu item on BSP2 Browser Action button in the toolbar, to open BSP2 in a tab besides the
+      current active one, as demanded by blankon
+        https://addons.mozilla.org/en-US/firefox/addon/bookmark-search-plus-2/reviews/1491980/
 - 2.0.72 Improvements
     - Now handle multiple favicon links in HTML pages for more robustness, picking the closest to 16x16, and
       then increasingly trying the other bigger ones if fetch error, until getting a good one.
