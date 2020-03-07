@@ -35,7 +35,7 @@ and which is now active since 2.0.42, modified in 2.0.46, when click on bookmark
     <td align="center">select + open in cur tab (*)</td>
     <td colspan="2" align="center">select + show</td>
     <td align="center">select + show</td>
-    <td align="center">select + show + open in cur tab</td>
+    <td align="center">select + open in cur tab</td>
   </tr>
   <tr>
     <td><b>Shift</b></td>
