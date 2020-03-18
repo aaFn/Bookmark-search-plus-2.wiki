@@ -8,13 +8,34 @@ Mouse clicks and modifiers summary table (as of 2.0.73+)
 --------------------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-summary-table-(as-of-2.0.73)
 
-Advanced searching documentation  (as of 2.0.65+)
+Advanced searching documentation (as of 2.0.65+)
 ------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Advanced-searching-documentation-(as-of-2.0.65-)
+
+Library of alternate folder icons (as of 2.0.74+)
+------------------------------------------
+https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
 
 Release notes:
 --------------
 Please find here the release notes, TODO's and some limitations I know of today.
+- 2.0.74 Improvements
+    - Added extension short_name = "BSP2" in manifest file, to appear in FF places where normal name is too
+      long and would be truncated.
+    - Changed the hover on search result bookmark items and folders, so that it always shows the default cursor
+      in Simple click mode, and that is shows a pointer cursor in Advanced click mode for bookmark items on the
+      active part (= favicon and text), for better differenciation of when things are active and when not.
+        https://addons.mozilla.org/en-US/firefox/addon/bookmark-search-plus-2/reviews/1503177/
+    - Added context menu item on BSP2 Browser Action button in the toolbar, to open BSP2 options as asked by
+      they86
+        https://addons.mozilla.org/en-US/firefox/addon/bookmark-search-plus-2/reviews/1503177/
+    - Refresh search results when the "Reverse folder hierarchy in paths" option is changing, and the
+      ".. show path to bookmark item .." option is set, for real time rendering of the option change.
+    - Added capability to change the normal folder icon in the option page, dynamically, by picking and loading
+      an image from user local directory.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/112
+      A library of alternate icons is here https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
+      (use a Pull request to add more to it)
 - 2.0.73 Bugs & Improvements
     - Added option to show path instead of (title + url) in the tooltip bubble which appears when hovering above
       a search result. When the option changes while a search result is active, the search result will be
