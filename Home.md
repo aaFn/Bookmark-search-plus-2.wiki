@@ -19,6 +19,13 @@ https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
 Release notes:
 --------------
 Please find here the release notes, TODO's and some limitations I know of today.
+- 2.0.75 Bugs & Improvements
+    - Complemented drag & drop operations with full plain text (with indentation) and HTML representations,
+      including folder title and recursive content, and separators.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/131
+    - Corrected a bug where dragging a result to an external window could leave the non droppable zone
+      active on the object being dragged (or on the zone covered by it when a folder), preventing to drop
+      something on it later, until another drag & drop operation from the result or bookmark pane is started.
 - 2.0.74 Improvements
     - Added extension short_name = "BSP2" in manifest file, to appear in FF places where normal name is too
       long and would be truncated.
