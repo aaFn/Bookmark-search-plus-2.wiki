@@ -21,7 +21,7 @@ Release notes:
 Please find here the release notes, TODO's and some limitations I know of today.
 - 2.0.76 Bugs & Improvements
     - Added a Bookmark history window to examine the history of all recorded bookmark actions, as well as
-      some meta actions (like BSP2 start, or reload). The winddow is refreshed real time when there are updates
+      some meta actions (like BSP2 start, or reload). The window is refreshed real time when there are updates
       and it is open. It also shows the undo/redo cursor position in the history stack, as well as undo/redo
       operations triggered by BSP2 (undo/redo in the native bookmark sidebar cannot be identified as such by
       BSP2, which only sees them as normal operations).
