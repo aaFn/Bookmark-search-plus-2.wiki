@@ -24,7 +24,7 @@ Please find here the release notes, TODO's and some limitations I know of today.
       some meta actions (like BSP2 start, or reload). The winddow is refreshed real time when there are updates
       and it is open. It also shows the undo/redo cursor position in the history stack, as well as undo/redo
       operations triggered by BSP2 (undo/redo in the native bookmark sidebar cannot be identified as such by
-      BSP2, which only sees them as normal opertions).
+      BSP2, which only sees them as normal operations).
       The window also shows details for each history record, and has a bunch of action buttons, not yet active,
       so it is only for browsing then. No undo/redo operation available either for now.
       The window can be open from the context menu on the BSP2 icon in the toolbar, or from the magnifying glass
