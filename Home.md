@@ -19,6 +19,47 @@ https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
 Release notes:
 --------------
 Please find here the release notes, TODO's and some limitations I know of today.
+- 2.0.76 Bugs & Improvements
+    - Added a Bookmark history window to examine the history of all recorded bookmark actions, as well as
+      some meta actions (like BSP2 start, or reload). The winddow is refreshed real time when there are updates
+      and it is open. It also shows the undo/redo cursor position in the history stack, as well as undo/redo
+      operations triggered by BSP2 (undo/redo in the native bookmark sidebar cannot be identified as such by
+      BSP2, which only sees them as normal opertions).
+      The window also shows details for each history record, and has a bunch of action buttons, not yet active,
+      so it is only for browsing then. No undo/redo operation available either for now.
+      The window can be open from the context menu on the BSP2 icon in the toolbar, or from the magnifying glass
+      search button menu in the sidebar.   
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/75
+    - Added Favicon in hstory of bookmark actions, for being able to show them in history window.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/75
+    - Improved a bit robustness on de-synchronization detection.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/135
+    - Corrected a bug where a search would list the Mobile special folder and trigger a spurious reload when
+      it is empty. Probably due to a recent undocumented change in the Bookmark search API response.
+    - Corrected a bug where a search would list the Tags special folder, triggering a spurious reload. Probably
+      due to a recent undocumented change in the Bookmark search API response.
+    - Corrected a bug where right clicking on the History, Downloads, Tags or All bookmarks special folders in
+      the Bookmarks library was triggering a spurious reload.
+    - Added indication on BSP2 icon in toolbar that a tab is recognized to be on a bookmarked URL, by a
+      blue contour of the yellow star.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/137
+    - Added contextual submenu on BSP2 icon in toolbar, active only on a tab with a bookmarked URL, to
+      show in the sidebar the corresponding bookmark (opening BSP2 if it was closed).
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/137
+    - Reverted the show bookmark to non "smooth" move, as "smooth" appears to confuse the position to scroll
+      to, and sometimes then does not show the real position of the row, but shifts by what seems to be a delta
+      to old position. Less nice, but at least, it works all the time !
+        https://bugzilla.mozilla.org/show_bug.cgi?id=1139745
+    - Added function to auto open the Properties window when Alt key is pressed on dropping a drag for creating
+      a new bookmark, as accelerator. Note that as consequence, if "Cancel" is pressed on the Property window,
+      the bookmark creation is cancelled => "Ok" must be pressed to keep the bookmark, even if editing nothing.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/136
+    - Added a link to the alternate folder icons repo in GitHub in the options page.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/138
+    - Removed trace of the zoom value (devicePixelRatio) in the Browser console in Property window.
+    - Removed protection from "about:" bookmarks which was set at very early versions of BSP2, this is of
+      no use now, and was annoying because cannot mdrag & drop / move such bookmarks.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/140
 - 2.0.75 Bugs & Improvements
     - Complemented drag & drop operations with full plain text (with indentation) and HTML representations,
       including folder title and recursive content, and separators.
