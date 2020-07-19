@@ -11,7 +11,7 @@ From that version, the magnifier glass in the search box becomes an active butto
   * When "all", the search is applied on the full list of items
     * Note that this can have a different result from starting from the Root, as it was observed that some bookmarks or folders can be attached to nowhere when the FF bookmark DB has some corruption, and in such cases only "all" can find them.
 * **Search match method**: _words_ or _use regex_.
-  * With "words" (= default FF method), all specified words, separated by blanks, must macth, in any order. So order of words does not have any significance.
+  * With "words" (= default FF method), all specified words, separated by blanks, must match, in any order. So order of words does not have any significance.
   * With "use regex", [Regular Expressions](https://www.regular-expressions.info/quickstart.html) are used to find matches.
     * It is not the purpose here to give a course on using Regex ... see the link above or this one in [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions)
     * Warning: the implementation comes for Javascript included inside FF, and it appears not all is working. For example, the look behind feature `(?<...)` doesn't appear to work. However, the look ahead `(?...)` does work.
