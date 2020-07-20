@@ -19,6 +19,16 @@ https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
 Release notes:
 --------------
 Please find here the release notes, TODO's, and some limitations I know of today.
+- 2.0.79 Improvements
+    - Shortened the BSP2 menu label which shows path of a bookmark in native FF interfaces (and other compatible
+      add-ons).
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/148
+    - Corrected a regression where the BSP2 context menu was not showing properly when open in a tab.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/151
+    - Improved search box behavior by refreshing any already active search when changing the filter menu options
+      instead of clearing the search.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/151
+    - Some code cleanup
 - 2.0.78 Bugs
     - Corrected a bug where all previous active records in bookmark history become inactive, on first bookmark
       action appended after a trim in history where 1 or more past records were removed.
