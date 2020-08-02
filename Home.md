@@ -33,7 +33,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
     - Added a button at front of the filter button for resetting filters to default (= none). Modified the
       filter button to show the active filters / match methods on hover instead of BSP2 version.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/151
-    - Corrected a regression where context menu actions where not executed when BSP2 was open in a tab.
+    - Corrected a regression where context menu actions were not executed when BSP2 was open in a tab.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/151
 - 2.0.79 Bugs & Improvements
     - Shortened the BSP2 menu label which shows path of a bookmark in native FF interfaces (and other compatible
