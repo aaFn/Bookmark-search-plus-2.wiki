@@ -19,7 +19,23 @@ https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
 Release notes:
 --------------
 Please find here the release notes, TODO's, and some limitations I know of today.
-- 2.0.79 Improvements
+- 2.0.80 Bugs & Improvements
+    - Some more code clean up.
+    - Worked around an inconsistency in FF API related to system DPI settings / zoom factor, impacting
+      window.devicePixelRatio, but not window.screenX and screenY, so leading to bookmark property window
+      shifting from one open to another when the system scale ratio was different from 1.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/151
+    - Aligned Name/title and Location/URL between bookmark properties and filters
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/151
+    - Added options to the filter menu to show folders only or bookmarks only in the search result, or to
+      show all as default.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/151
+    - Added a button at front of the filter button for resetting filters to default (= none). Modified the
+      filter button to show the active filters / match methods on hover instead of BSP2 version.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/151
+    - Corrected a regression where context menu actions where not executed when BSP2 was open in a tab.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/151
+- 2.0.79 Bugs & Improvements
     - Shortened the BSP2 menu label which shows path of a bookmark in native FF interfaces (and other compatible
       add-ons).
         https://github.com/aaFn/Bookmark-search-plus-2/issues/148
