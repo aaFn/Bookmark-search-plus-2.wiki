@@ -19,6 +19,18 @@ https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
 Release notes:
 --------------
 Please find here the release notes, TODO's, and some limitations I know of today.
+- 2.0.81 Bugs and Improvements
+    - Added partial protection against adverse bookmark property window positioning effects induced by
+      privacy.resistFingerprinting = true. This FF mode, activated by a minority of users, does not allow the
+      add-on to get the real screen size, and does not say it is active :-(. The improvement is limited to some
+      special cases presumably only happening in that mode, to not impact the majority of users.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/148
+    - Modified the new "Reset filters" button to make it sharper and clearer, and to be disabled when no filter
+      is applied => it is now enabled only when there is/are some filter(s) active.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/151
+    - Corrected a bug where the FF dynamic behavior on scrollbar colors, introduced with FF 72, was not applying.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/153
+        https://www.ghacks.net/2019/11/11/firefox-72-dynamic-scrollbars-based-on-page-color/
 - 2.0.80 Bugs & Improvements
     - Some more code clean up.
     - Worked around an inconsistency in FF API related to system DPI settings / zoom factor, impacting
