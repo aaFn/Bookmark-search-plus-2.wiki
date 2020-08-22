@@ -19,6 +19,14 @@ https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
 Release notes:
 --------------
 Please find here the release notes, TODO's, and some limitations I know of today.
+- 2.0.82 Improvements
+    - Added display of a default PDF favicon when a bookmarked URL returns no favicon, and the URL ends in ".pdf"
+      in lowercase.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/126
+    - Added option to close all other open folders at same level (under same parent) when opening a folder, to
+      keep only one folder open at a time for clarity.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/128 
+        and https://addons.mozilla.org/en-US/firefox/addon/bookmark-search-plus-2/reviews/1474439/
 - 2.0.81 Bugs and Improvements
     - Added partial protection against adverse bookmark property window positioning effects induced by
       privacy.resistFingerprinting = true. This FF mode, activated by a minority of users, does not allow the
