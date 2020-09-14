@@ -19,6 +19,18 @@ https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
 Release notes:
 --------------
 Please find here the release notes, TODO's, and some limitations I know of today.
+- 2.0.83 Bugs and Improvements
+    - Corrected a bug where hitting the "Enter" key inside the search box when no result table was displayed
+      was generating an exception.
+    - Added an option to only wait for "Enter" key (or "Enter" icon click) inside the search box to launch
+      search, instead of also triggering search after 0.5s of key typing inactivity (native FF Bookmark sidebar
+      behavior). This is for people who prefer something less interactive, and who can then type at their own
+      rhythm.
+         https://github.com/aaFn/Bookmark-search-plus-2/issues/157
+    - Show a "Enter" icon in the button at end of search box when changing its content, to launch search (same
+      effect as pressing "Enter" key).
+         https://github.com/aaFn/Bookmark-search-plus-2/issues/157
+    - Reduced delay for updating search results on events like search filters change, or bookmark item changes. 
 - 2.0.82 Improvements
     - Added display of a default PDF favicon when a bookmarked URL returns no favicon, and the URL ends in ".pdf"
       in lowercase.
