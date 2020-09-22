@@ -3,7 +3,7 @@ The reason for the permissions is very simple for each, and most come from limit
 
 Reference for general explanation on permissions is here, from Mozilla -> https://support.mozilla.org/en-US/kb/permission-request-messages-firefox-extensions
 
-- **Access your data for all websites** -> This is because FF does not give to add-ons the access to the favicons it stores internally (the little pictures besides each bookmark), so BSP2 has to get them directly from the websites you have bookmarked. Which requires that permission.
+- **Access your data for all websites** -> This is because FF does not give to add-ons the access to the favicons it stores internally (the little pictures besides each bookmark), so BSP2 has to get them directly from the websites you have bookmarked. Which requires that permission. As a matter of fact, BSP2 would go well with a less demanding authorization, like **"Access any URL"**, which is really only what BSP2 needs, but it doesn't exist in standalone, and can only be obtained through "Access your data for all websites" 😞.
 Note as explained on the main add-on page, and in the privacy policy below, that BSP2 in its desire to be extremely respectful for data privacy does not go to the Google service for getting Favicons as some other FF bookmark add-ons are doing .. so it is not leaking anything about you to the Internet or "services" out there.
 
 - **Read and modify bookmarks** -> I guess this one is obvious, BSP2 purpose is to manage bookmarks :-)
