@@ -19,6 +19,8 @@ https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
 Release notes:
 --------------
 Please find here the release notes, TODO's, and some limitations I know of today.
+- 2.0.86 Bugs
+    - Corrected a 2.0.84 regression where opening BSP2 in a tab was failing.
 - 2.0.85 Bugs and Improvements
     - Added robustness and improved behavior to fully support a complete bookmark restore initiated from FF Bookmark Library
       ("Import and Backup" menu, then "Restore"). This all should go smoothly now, or let me know.
