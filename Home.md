@@ -4,15 +4,15 @@ Explanation of Firefox  permissions demanded by BSP2:
 -----------------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions-and-Privacy-policy
 
-Mouse clicks and modifiers summary table (as of 2.0.76+)
+Mouse clicks and modifiers summary table (as of 2.0.87)
 --------------------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-summary-table-(as-of-2.0.76)
 
-Advanced searching documentation (as of 2.0.65+)
+Advanced searching documentation (as of 2.0.65)
 ------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Advanced-searching-documentation-(as-of-2.0.65-)
 
-Library of alternate folder icons (as of 2.0.74+)
+Library of alternate folder icons (as of 2.0.74)
 ------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
 
