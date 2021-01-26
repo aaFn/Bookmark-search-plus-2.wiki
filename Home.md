@@ -6,11 +6,11 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions-and-Privacy-poli
 
 Mouse clicks and modifiers summary table (as of 2.0.87)
 --------------------------------------------------------
-https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-summary-table-(as-of-2.0.76)
+https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-summary-table-(as-of-2.0.87)
 
 Advanced searching documentation (as of 2.0.65)
 ------------------------------------------
-https://github.com/aaFn/Bookmark-search-plus-2/wiki/Advanced-searching-documentation-(as-of-2.0.65-)
+https://github.com/aaFn/Bookmark-search-plus-2/wiki/Advanced-searching-documentation-(as-of-2.0.65)
 
 Library of alternate folder icons (as of 2.0.74)
 ------------------------------------------
