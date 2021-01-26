@@ -32,10 +32,10 @@ and which is now active since 2.0.42, modified in 2.0.46 and then in 2.0.73 and 
   <tr>
     <td><b>None</b></td>
     <td align="center">select</td>
-    <td align="center">select + open in cur tab (*)</td>
+    <td align="center">select + open in cur tab (*) (**)</td>
     <td colspan="2" align="center">select + show</td>
     <td align="center">select + show</td>
-    <td align="center">select + open in cur tab</td>
+    <td align="center">select + open in cur tab (**)</td>
   </tr>
   <tr>
     <td><b>Shift</b></td>
@@ -61,7 +61,9 @@ and which is now active since 2.0.42, modified in 2.0.46 and then in 2.0.73 and 
   </tr>
 </table>
 
-<i>(*) If the object is a folder, that switches the Folder between open / closed instead</i>
+<i>(*) If the object is a folder, it switches between open / closed instead</i>
+
+<i>(**) If BSP2 is running in a tab, "open in cur tab" is not acted, except when forced with Alt, to avoid losing the BSP2 page (since 2.0.87)</i>
 
 ### Middle click
 
