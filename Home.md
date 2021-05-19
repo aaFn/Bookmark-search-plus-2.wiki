@@ -19,6 +19,9 @@ https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
 Release notes:
 --------------
 Please find here the release notes, TODO's, and some limitations I know of today.
+- 2.0.92 Bugs
+    - Corrected a regression introduced in 2.0.91 when slightly accelerating display of folders.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/187
 - 2.0.91 Bugs & Improvements
     - Corrected a regression appearing at start of BSP2 in private windows, causing BSP2 not to load properly.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/186
