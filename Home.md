@@ -19,6 +19,9 @@ https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
 Release notes:
 --------------
 Please find here the release notes, TODO's, and some limitations I know of today.
+- 2.0.94 Improvements
+    - Made round bullets darker in the search result pane, for better visibility of folders.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/84
 - 2.0.93 Bugs & Improvements
     - Adjusted behavior to handle the MacOS Cmd key like Windows/Linux Ctrl key (and conversely handle MacOS
       Control/Ctrl key like the Windows/Linux Meta key).
