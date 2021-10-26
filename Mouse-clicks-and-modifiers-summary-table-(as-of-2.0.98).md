@@ -188,3 +188,32 @@ and which is now active since 2.0.42, modified in 2.0.46 and then in 2.0.73 and 
 </table>
 
 <i>(*) Since 2.0.76</i>
+
+### On Context menu actions
+
+<table>
+  <tr>
+    <th rowspan="2"><i>Key modifier</i></th>
+    <th colspan="2"><i>Bookmark pane context menu</i></th>
+  </tr>
+  <tr>
+    <th><i>Bookmark Tab Here</i></th>
+  </tr>
+  <tr>
+    <td><b>None</b></td>
+    <td rowspan="2" align="center">Create bookmark</td>
+  </tr>
+  <tr>
+    <td><b>Shift</b></td>
+  </tr>
+  <tr>
+    <td><b>Ctrl</b></td>
+    <td align="center">Create bookmark + open Property window for edit (*)</td>
+  </tr>
+  <tr>
+    <td><b>Alt</b></td>
+    <td align="center">n/a (close context menu)</td>
+  </tr>
+</table>
+
+<i>(*) Since 2.0.98</i>
