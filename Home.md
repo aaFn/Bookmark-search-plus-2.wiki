@@ -16,6 +16,10 @@ Library of alternate folder icons (as of 2.0.74)
 ------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
 
+Documentation of main ids and attributes
+------------------------------------------
+https://github.com/aaFn/Bookmark-search-plus-2/wiki/Documentation-of-main-ids-and-attributes
+
 Release notes:
 --------------
 Please find here the release notes, TODO's, and some limitations I know of today.
