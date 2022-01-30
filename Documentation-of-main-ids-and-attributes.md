@@ -2,6 +2,8 @@ For those qho want to customize further with their own CSS in userChrome.css and
 
 See also [#112](https://github.com/aaFn/Bookmark-search-plus-2/issues/112), https://github.com/Aris-t2/CustomCSSforFx/issues/109#issuecomment-402849175, and https://github.com/Aris-t2/CustomCSSforFx for more.
 
+**Contribution:** if you want to contribute or correct things, you will have to open an issue. Indeed, GitHub unfortunately does not allow pull requests on the Wiki 😢 
+
 # Ids
 ## .nofavicon
 HTML class of the nofavicon favicon
