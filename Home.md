@@ -20,6 +20,10 @@ Documentation of main ids and attributes
 ------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Documentation-of-main-ids-and-attributes
 
+Limitations & ToDo's
+------------------------------------------
+https://github.com/aaFn/Bookmark-search-plus-2/wiki/Limitations-&-ToDo's
+
 Release notes:
 --------------
 Please find here the release notes, TODO's, and some limitations I know of today.
