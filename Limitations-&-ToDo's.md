@@ -6,14 +6,15 @@ LIMitations / TODO's:
 - TODO: I have no Mac nor Open/FreeBSD, so cannot verify how this is behaving under them, and if
   there are also variations / different bugs there. I am hoping that since these are all
   BSD UNIX, this is similar or not far from Linux. Have to rely solely on user feedback
-  for that piece.
+  for those operating systems.
 
 - TODO: Android (and Chrome OS also?). Are mobile users going to have that many bookmarks and
   install + make use of that extension? Again, will wait for user feedback.
 
-- TODO: Ignore favicon links when they are in comments when retrieving favicons from a page
-  (since I am using a quick parser of my own, it is not semantical, and therefore it is misled
-   when there are such `rel=` links inside comments `<!--` `-->`, as it takes them for real).  
+- TODO: Ignore favicon links when they are in comments when retrieving favicons from a page.  
+  (Since I am using a quick parser of my own, it is not semantical, and therefore it is misled
+   when there are such `rel=` links inside comments `<!--` `-->`, as it doesn't understand
+   those links are commented out).  
    This is a rare case, but it happens.  
    For example: https://sol-resine.ooreka.fr/comprendre/resine-sol-garage  
    and https://www.netgear.com/support/product/dg834gv3.aspx
