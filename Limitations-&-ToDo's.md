@@ -8,15 +8,15 @@ LIMitations / TODO's:
   BSD UNIX, this is similar or not far from Linux. Have to rely solely on user feedback
   for that piece.
 
-- TODO: Android (and Chrome OS also ?). Are mobile users going to have that many bookmarks and
-  install + make use of that extension ? Again, will wait for user feedback.
+- TODO: Android (and Chrome OS also?). Are mobile users going to have that many bookmarks and
+  install + make use of that extension? Again, will wait for user feedback.
 
 - TODO: Ignore favicon links when they are in comments when retrieving favicons from a page
   (since I am using a quick parser of my own, it is not semantical, and therefore it is misled
-   when there are such rel= links inside comments <!-- -->, as it takes them for real).
-   This is a rare case, but it happens.
-   For example: https://sol-resine.ooreka.fr/comprendre/resine-sol-garage
-   or https://www.netgear.com/support/product/dg834gv3.aspx
+   when there are such `rel=` links inside comments `<!--` `-->`, as it takes them for real).  
+   This is a rare case, but it happens.  
+   For example: https://sol-resine.ooreka.fr/comprendre/resine-sol-garage  
+   and https://www.netgear.com/support/product/dg834gv3.aspx
  
 - TODO: Be able to select and manipulate multiple bookmark items with Shift+arrow-up/down,
   Shift-hold+click and Ctrl-hold+click.
@@ -50,7 +50,7 @@ LIMitations / TODO's:
   or with the "All bookmarks" window, as this is not exposed by the Web Extension API's.
 
 - LIM: In FF integrated context menu mode (FF >= 64), it is not possible for now to highlight
-  default actions in bold. In such a mode, so they are chown betwen "<" and ">".
+  default actions in bold. In such a mode, so they are shown between "<" and ">".
   Note that the native FF bookmark sidebar does not highlight default actions (anymore ?).
 
 - LIM: The add-on works with FF56, however:
@@ -62,6 +62,6 @@ LIMitations / TODO's:
     - Also, the button is doing nothing, because the API function of opening/closing the sidebar
       is only available with FF57 and higher.
       So I am disabling it under FF56. Please remove it from the toolbar manually when using FF56,
-      it is useless in that version (but there is no way in code to make it appear conditionally
-      to the FF version. It is there for all or not there for all :-( ).
+      as it is useless in that version (but there is no way in code to make it appear as a condition
+      to the FF version. It is there for all, or not there for all :-( ).
     - There is no support for adapting to active theme colors in FF56, so the option is disabled.
