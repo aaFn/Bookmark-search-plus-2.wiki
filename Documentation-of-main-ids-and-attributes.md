@@ -1,12 +1,12 @@
-For those qho want to customize further with their own CSS in userChrome.css and `!important` rules, here is a growing documentation of main ids and tricks, sorted by category (ids and howtos for now).
+For those who want to customize further with their own CSS in userChrome.css with `!important` rules, here is a growing documentation of main ids and tricks, sorted by category (ids and howtos for now).
 
 See also [#112](https://github.com/aaFn/Bookmark-search-plus-2/issues/112), https://github.com/Aris-t2/CustomCSSforFx/issues/109#issuecomment-402849175, and https://github.com/Aris-t2/CustomCSSforFx for more.
 
-**Contribution:** if you want to contribute or correct things, you will have to open an issue. Indeed, GitHub unfortunately does not allow pull requests on the Wiki 😢 
+**Contribution:** if you want to contribute or correct things, this wiki is now editable.
 
 # Ids
 ## .nofavicon
-HTML class of the nofavicon favicon
+HTML class of the nofavicon favicon  
 E.g. for changing its image:
 ```css
 .nofavicon {
@@ -15,7 +15,7 @@ E.g. for changing its image:
 ```
 
 ## #mglass
-HTML id of the magnifying glass button
+HTML id of the magnifying glass button  
 E.g. for changing its image:
 ```css
 #mglass {
@@ -24,7 +24,7 @@ E.g. for changing its image:
 ```
 
 ## .twistiena
-HTML class of the twistie for an empty folder
+HTML class of the twistie for an empty folder  
 E.g. for changing its image:
 ```css
 .twistiena {
@@ -33,7 +33,7 @@ E.g. for changing its image:
 ```
 
 ## .twistieac
-HTML class of the twistie for a non empty folder which is closed
+HTML class of the twistie for a non empty folder which is closed  
 E.g. for changing its image:
 ```css
 .twistieac {
@@ -46,7 +46,7 @@ E.g. for changing its image:
 ```
 
 ## .twistieao
-HTML class of the twistie for a non empty folder which is open
+HTML class of the twistie for a non empty folder which is open  
 E.g. for changing its image:
 ```css
 .twistieao {
@@ -59,7 +59,7 @@ E.g. for changing its image:
 ```
 
 ## .rtwistieac
-HTML class of the indicator at front of a folder in search window
+HTML class of the indicator at front of a folder in search window  
 E.g. for changing its image:
 ```css
 .rtwistieac {
@@ -69,7 +69,7 @@ E.g. for changing its image:
 
 
 # Howtos
-## Override minimum and maximum size of Firedox sidebar; to give more (or less) room to BSP2
+## Override minimum and maximum size of Firefox sidebar; to give more (or less) room to BSP2  
 Thanks to @Gitoffthelawn in https://github.com/aaFn/Bookmark-search-plus-2/issues/170#issuecomment-1022911448
 
 ```css
