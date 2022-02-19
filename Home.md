@@ -1,4 +1,4 @@
-Welcome to the Bookmark-search-plus-2 wiki !
+# Welcome to the Bookmark-search-plus-2 wiki!
 
 Explanation of Firefox  permissions demanded by BSP2:
 -----------------------------------------------------
