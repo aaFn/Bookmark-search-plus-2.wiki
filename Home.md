@@ -1,6 +1,6 @@
-# Welcome to the Bookmark-search-plus-2 wiki!
+# Welcome to the Bookmark-search-plus-2 Wiki!
 
-Explanation of Firefox  permissions required by BSP2
+Explanation of Firefox permissions required by BSP2
 -----------------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions-and-Privacy-policy
 
@@ -20,13 +20,13 @@ Documentation of main ids and attributes
 ------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Documentation-of-main-ids-and-attributes
 
-Limitations & ToDo's
+Limitations & TODOs
 ------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Limitations-&-ToDo's
 
 Release notes:
 --------------
-Please find here the release notes, TODO's, and some limitations I know of today.
+Please find here the release notes, TODOs, and some limitations I know of today.
 - 2.0.101 Bugs & Improvements
     - Removed recent default FF style on the search text input which was showing a 2px outline on the input when typing
       text inside it, making it prominent compared to other items in the search box, and to the search box itself.
@@ -42,10 +42,10 @@ Please find here the release notes, TODO's, and some limitations I know of today
       favicon updates, and corrected a bug where a bookmark with non resolvable favicon URL would inherit the favicon
       of previous URL in a tab, when changing URL of that tab to the one of the non resolvable bookmark.
     - Improved robustness on favicon fetching in case of page redirects responses.
-    - Tuned fetch() parameters to increase favicon fetch success rates (removed some cases of Network TypeError
-      related to cors value).
+    - Tuned fetch() parameters to increase favicon fetch success rates (removed some cases of `Network TypeError`
+      related to CORS value).
     - Added a start of (basic) HTML entities interpretation in favicon URLs to get a little more success on favicon
-      fetching (e.g. &amp; is & .. cf. https://developer.mozilla.org/en-US/docs/Glossary/Entity). 
+      fetching (e.g. &amp; is & .. cf. https://developer.mozilla.org/docs/Glossary/Entity). 
     - Corrected a bug on favicon fetching where a fetch() timeout was not cancelled, and was randomly aborting a
       subsequent background fetch.
     - Corrected a bug where diacritic input keys for "type-to-find" were ignored.
@@ -98,7 +98,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
         https://github.com/aaFn/Bookmark-search-plus-2/issues/84
     - Improve key search by being both case and diacritics insensitive.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/199
-    - Corrected a bug where image was replaced twice on favicon refresh happening on a nofavicon bookmark, resulting
+    - Corrected a bug where image was replaced twice on favicon refresh happening on a no-favicon bookmark, resulting
       in an error message on the browser console.
 - 2.0.96 Bugs
     - Corrected a bug introduced in 2.0.95 when deleting a node while BSP2 trash folder is invisible, which resulted in a
@@ -116,10 +116,10 @@ Please find here the release notes, TODO's, and some limitations I know of today
     - Made round bullets darker in the search result pane, for better visibility of folders.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/84
 - 2.0.93 Bugs & Improvements
-    - Adjusted behavior to handle the MacOS Cmd key like Windows/Linux Ctrl key (and conversely handle MacOS
+    - Adjusted behavior to handle the macOS `Cmd` key like Windows/Linux Ctrl key (and conversely handle macOS
       Control/Ctrl key like the Windows/Linux Meta key).
         https://github.com/aaFn/Bookmark-search-plus-2/issues/191
-    - Replaced browser.extension.getURL() calls to browser.runtime.getURL(), as they are deprecated with FF 90+
+    - Replaced `browser.extension.getURL()` calls to `browser.runtime.getURL()`, as they are deprecated with FF 90+
     - Made "Match active FF theme colors" option default to true on new installs of BSP2
         https://github.com/aaFn/Bookmark-search-plus-2/issues/190
     - On delete of a bookmark by keyboard, select the next one (or the previous one if none), to no lose keyboard focus.
@@ -152,7 +152,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
       Renamed option "Inside current folder" to 'Current folder tree", to highlight this is recursive in sub folders.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/179
     - Corrected a bug where an empty list of Child ids or an empty text would result in a reduced height field displayed
-      in the Bookmark Hitory window.
+      in the Bookmarks History window.
     - Adjusted behavior to close the search pane only when there is a show action, for the "After "Show bookmark", close
       search pane." option, and not when the action does not do any show (e.g. "Open in New Tab").
         https://github.com/aaFn/Bookmark-search-plus-2/issues/181#issuecomment-808581984
@@ -176,7 +176,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
     - Countered change introduced in FF86, which is setting passive option by default to true for wheel events, preventing to
       disable Ctrl+mouse wheel zooming out and in .. Change introduced by FF with no warning :-(.
       Now always forcing passive to false on such events
-        https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener
+        https://developer.mozilla.org/docs/Web/API/EventTarget/addEventListener
     - Corrected an exception generated when switching to, or when showing BSP2 toolbar icon context menu for, a tab with "blob:"
       type of URL.
     - Adjusted error logging, because the message error interface changed attribute fileName to filename in some places
@@ -185,8 +185,8 @@ Please find here the release notes, TODO's, and some limitations I know of today
       where it never returns a value.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/184
 - 2.0.89 Improvements
-    - When showing a row from a search result, unhide also all chidren of already open sub-folders on the path to that row : their
-      content is meant to be seen, for consistency with their twistie open state. So far, content of sibbling folders which were open
+    - When showing a row from a search result, unhide also all children of already open sub-folders on the path to that row : their
+      content is meant to be seen, for consistency with their twistie open state. So far, content of sibling folders which were open
       was not unhidden by the show action, forcing to click twice on twistie to close and open again to really see content.
     - When showing bookmark from toolbar star icon, or when going to parent, add action "Open parent folder(s)" in the context
       menu if the target was hidden, like with normal show bookmark action.
@@ -199,7 +199,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
 - 2.0.87 Bugs & Improvements
     - Corrected an exception on undefined variable in code on drag & drop event handling (no visible effect, but cleaner code).
     - Do not execute action of opening bookmarks in current tab when BSP2 is in tab mode, to avoid inadvertently losing focus
-      on BSP2 (except if explicitely demanded through the context menu, or by key modifiers like Alt).
+      on BSP2 (except if explicitly demanded through the context menu, or by key modifiers like Alt).
         https://github.com/aaFn/Bookmark-search-plus-2/issues/171
     - Made the Bookmark History retention duration configurable in days on the BSP2 options page (default = 30).
         https://github.com/aaFn/Bookmark-search-plus-2/issues/168
@@ -216,8 +216,8 @@ Please find here the release notes, TODO's, and some limitations I know of today
 - 2.0.85 Bugs and Improvements
 - 2.0.85 Bugs and Improvements
     - Added robustness and improved behavior to fully support a complete bookmark restore initiated from FF Bookmark Library
-      ("Import and Backup" menu, then "Restore"). Workaround since FF does not support bookmarks.onImportBegan and
-      onImportEnded (but Chrome does).
+      ("Import and Backup" menu, then "Restore"). Workaround since FF does not support `bookmarks.onImportBegan` and
+      `onImportEnded` (but Chrome does).
       This all should go smoothly now, or let me know.
     - Corrected a 2.0.84 regression of not being able to drag and drop the address bar into the bookmark tree, due to
       drop effect visual feedback changing from "copy" to "move".
@@ -230,10 +230,10 @@ Please find here the release notes, TODO's, and some limitations I know of today
         https://github.com/aaFn/Bookmark-search-plus-2/issues/29
         https://github.com/aaFn/Bookmark-search-plus-2/issues/163
     - Set bookmark selection on mouse down event instead of waiting for click, auxclick, contextmenu mouse-up events,
-      to align curent selection with row dragged information (no such event fired when dragging, can lead to
+      to align current selection with row dragged information (no such event fired when dragging, can lead to
       trouble, in particular when going to multi-bookmark selection).
     - Corrected a bug where middle button click on a search result was not selecting the item.
-    - Added Ctrl-C, Ctrl-X and Ctrl-V keyboard shortcuts for Copy, Cut and Paste.
+    - Added `Ctrl-C`, `Ctrl-X` and `Ctrl-V` keyboard shortcuts for Copy, Cut and Paste.
     - Corrected a bug where cut on a search result row was not dimming the corresponding row in the bookmark
       tree, and was improperly setting the no-paste protection zone when cutting a folder.
     - Aligned no-paste/no-drop protection zone for single bookmarks and separators to the same logic as folders
@@ -248,54 +248,54 @@ Please find here the release notes, TODO's, and some limitations I know of today
     - Added support for tab dragging from one FF window to a BSP2 sidebar running in another FF window. 
     - Better support for any tab dragging into BSP2 bookmarks pane, even those with special "about:...." URLs.
     - Workaround for introducing back multi-tabs drag support, not supported anymore by FF API since version 71 :-(.
-    - Added support for multiple URL shortcut drags from Windows, Linux and MacOS desktops and file managers to BSP2,
-      and mono-bookmark drag from BSP2 to Windows, Linux and MacOS desktops and file managers.
+    - Added support for multiple URL shortcut drags from Windows, Linux and macOS desktops and file managers to BSP2,
+      and mono-bookmark drag from BSP2 to Windows, Linux and macOS desktops and file managers.  
         https://github.com/aaFn/Bookmark-search-plus-2/issues/163
-    - Do not fetch favicon when switching to a tab which has an internal icon chrome://global/skin/icons/,
+    - Do not fetch favicon when switching to a tab which has an internal icon `chrome://global/skin/icons/`,
       as this is generating a security exception. 
     - Corrected a bug where "Refresh favicon" menu item was still active in FF native context menu when favicon
       fetching  was disabled.
-    - Do not refresh favicon on "file:" type of URLs.
+    - Do not refresh favicon on `file:` type of URLs.
     - Corrected a bug where the option to not include cookies on favicon fetching was not respected on manual favicon
       refresh from context menu.
-    - Set transparency on the "no favicon" background, so that it doesn't look weird on colored backgrounds.
+    - Set transparency on the "no favicon" background, so that it doesn't look weird on colored backgrounds.  
         https://github.com/aaFn/Bookmark-search-plus-2/issues/165
-    - Added option to change the "No favicon" icon to a custom one.
+    - Added option to change the "No favicon" icon to a custom one.  
         https://github.com/aaFn/Bookmark-search-plus-2/issues/165
     - Corrected a bug where the "Use alternate folder icon" checkbox was enabled although no image was loaded as
       as alternate folder icon.
-    - Adjusted slightly the "Advanced click" option description for hopefully a more explicit one.
+    - Adjusted slightly the "Advanced click" option description for hopefully a more explicit one.  
         https://github.com/aaFn/Bookmark-search-plus-2/issues/162
     - Disabled F2 key on std bookmarks, a leftover of a try for in-place edit, not working well.
     - Now open BSP2 bookmark property popup, when in the context menu of a native FF bookmark (sidebar,
       history, toolbar ..) and clicking on the path of the bookmark item, inside the submenu of BSP2 added
       "Bookmark path" action. This is to overcome submenu size limits when path it too long, as well as to have a
-      rapid access to BSP2 properties window.
+      rapid access to BSP2 properties window.  
         https://github.com/aaFn/Bookmark-search-plus-2/issues/160
     - Code cleaning and optimizations.
 - 2.0.83 Bugs and Improvements
-    - Corrected a bug where hitting the "Enter" key inside the search box when no result table was displayed
+    - Corrected a bug where hitting the `Enter` key inside the search box when no result table was displayed
       was generating an exception.
-    - Added an option to only wait for "Enter" key (or "Enter" icon click) inside the search box to launch
+    - Added an option to only wait for `Enter` key (or `Enter` icon click) inside the search box to launch
       search, instead of also triggering search after 0.5s of key typing inactivity (native FF Bookmark sidebar
       behavior). This is for people who prefer something less interactive, and who can then type at their own
-      rhythm.
+      rhythm.  
          https://github.com/aaFn/Bookmark-search-plus-2/issues/157
     - Show a "Enter" icon in the button at end of search box when changing its content, to launch search (same
-      effect as pressing "Enter" key).
+      effect as pressing "Enter" key).  
          https://github.com/aaFn/Bookmark-search-plus-2/issues/157
     - Reduced delay for updating search results on events like search filters change, or bookmark item changes. 
 - 2.0.82 Improvements
-    - Added display of a default PDF favicon when a bookmarked URL returns no favicon, and the URL ends in ".pdf"
-      in lowercase.
+    - Added display of a default PDF favicon when a bookmarked URL returns no favicon, and the URL ends in `.pdf`
+      in lowercase.  
         https://github.com/aaFn/Bookmark-search-plus-2/issues/126
     - Added option to close all other open folders at same level (under same parent) when opening a folder, to
       keep only one folder open at a time for clarity.
-        https://github.com/aaFn/Bookmark-search-plus-2/issues/128 
-        and https://addons.mozilla.org/en-US/firefox/addon/bookmark-search-plus-2/reviews/1474439/
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/128  
+        and https://addons.mozilla.org/firefox/addon/bookmark-search-plus-2/reviews/1474439/
 - 2.0.81 Bugs and Improvements
     - Added partial protection against adverse bookmark property window positioning effects induced by
-      privacy.resistFingerprinting = true. This FF mode, activated by a minority of users, does not allow the
+      `privacy.resistFingerprinting` = `true`. This FF mode, activated by a minority of users, does not allow the
       add-on to get the real screen size, and does not say it is active :-(. The improvement is limited to some
       special cases presumably only happening in that mode, to not impact the majority of users.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/148
@@ -308,27 +308,27 @@ Please find here the release notes, TODO's, and some limitations I know of today
 - 2.0.80 Bugs & Improvements
     - Some more code clean up.
     - Worked around an inconsistency in FF API related to system DPI settings / zoom factor, impacting
-      window.devicePixelRatio, but not window.screenX and screenY, so leading to bookmark property window
-      shifting from one open to another when the system scale ratio was different from 1.
+      `window.devicePixelRatio`, but not `window.screenX` and `window.screenY`, so leading to bookmark property window
+      shifting from one open to another when the system scale ratio was different from 1.  
         https://github.com/aaFn/Bookmark-search-plus-2/issues/151
-    - Aligned Name/title and Location/URL between bookmark properties and filters
+    - Aligned Name/title and Location/URL between bookmark properties and filters.  
         https://github.com/aaFn/Bookmark-search-plus-2/issues/151
     - Added options to the filter menu to show folders only or bookmarks only in the search result, or to
-      show all as default.
+      show all as default.  
         https://github.com/aaFn/Bookmark-search-plus-2/issues/151
     - Added a button at front of the filter button for resetting filters to default (= none). Modified the
-      filter button to show the active filters / match methods on hover instead of BSP2 version.
+      filter button to show the active filters / match methods on hover instead of BSP2 version.  
         https://github.com/aaFn/Bookmark-search-plus-2/issues/151
-    - Corrected a regression where context menu actions were not executed when BSP2 was open in a tab.
+    - Corrected a regression where context menu actions were not executed when BSP2 was open in a tab.  
         https://github.com/aaFn/Bookmark-search-plus-2/issues/151
 - 2.0.79 Bugs & Improvements
     - Shortened the BSP2 menu label which shows path of a bookmark in native FF interfaces (and other compatible
-      add-ons).
+      add-ons).  
         https://github.com/aaFn/Bookmark-search-plus-2/issues/148
-    - Corrected a regression where the BSP2 context menu was not showing properly when open in a tab.
+    - Corrected a regression where the BSP2 context menu was not showing properly when open in a tab.  
         https://github.com/aaFn/Bookmark-search-plus-2/issues/151
     - Improved search box behavior by refreshing any already active search when changing the filter menu options
-      instead of clearing the search.
+      instead of clearing the search.  
         https://github.com/aaFn/Bookmark-search-plus-2/issues/151
     - Some code cleanup
 - 2.0.78 Bugs
@@ -341,7 +341,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
     - Made the blue contour a bit thicker on the BSP2 star icon in the toolbar, to better see when the current
       tab is on a bookmarked URL.
     - Corrected a bug where tabs without a favicon, when "pause favicon" or "no favicon" fetching option was set,
-      were prevented to activate properly the blue contour on the BSP2 icon in the toolabr.
+      were prevented to activate properly the blue contour on the BSP2 icon in the toolbar.
     - Slight extra perf optimization as I discovered that for..of and for..in loops have a very costly impact
       on perfs (up to a factor of 8 per my own measurements on arrays of 10 items average size, but by a factor
       of 80 for an array of 1000000 items). From now, I will stop using that on arrays, and I converted existing
@@ -360,7 +360,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
       The window can be open from the context menu on the BSP2 icon in the toolbar, or from the magnifying glass
       search button menu in the sidebar.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/75
-    - Added Favicon in hstory of bookmark actions, for being able to show them in history window.
+    - Added favicon in history of bookmark actions, for being able to show them in history window.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/75
     - Improved a bit robustness on de-synchronization detection.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/135
@@ -402,11 +402,11 @@ Please find here the release notes, TODO's, and some limitations I know of today
       long and would be truncated.
     - Changed the hover on search result bookmark items and folders, so that it always shows the default cursor
       in Simple click mode, and that is shows a pointer cursor in Advanced click mode for bookmark items on the
-      active part (= favicon and text), for better differenciation of when things are active and when not.
-        https://addons.mozilla.org/en-US/firefox/addon/bookmark-search-plus-2/reviews/1503177/
+      active part (= favicon and text), for better differentiation of when things are active and when not.
+        https://addons.mozilla.org/firefox/addon/bookmark-search-plus-2/reviews/1503177/
     - Added context menu item on BSP2 Browser Action button in the toolbar, to open BSP2 options as asked by
       they86
-        https://addons.mozilla.org/en-US/firefox/addon/bookmark-search-plus-2/reviews/1503177/
+        https://addons.mozilla.org/firefox/addon/bookmark-search-plus-2/reviews/1503177/
     - Refresh search results when the "Reverse folder hierarchy in paths" option is changing, and the
       ".. show path to bookmark item .." option is set, for real time rendering of the option change.
     - Added capability to change the normal folder icon in the option page, dynamically, by picking and loading
@@ -422,14 +422,14 @@ Please find here the release notes, TODO's, and some limitations I know of today
     - Corrected a regression on non native FF menus introduced with 2.0.69 where clicking outside the menu was
       not sometimes closing it. Also improved the behavior so that now the menu is closing earlier, on mousedown
       rather than after the click, for more reactiveness.
-    - Changed behavior in advanced mode when clicking on the active part of a bookmark result (favison or text),
+    - Changed behavior in advanced mode when clicking on the active part of a bookmark result (favicon or text),
       to only do the action of opening in tab, and not anymore also showing the bookmark. Now, only show when
       clicking the non active part (left and right of the bookmark item) of the result.
       Things unchanged for folder results, clicking anywhere on them shows them in the bookmark pane.
         https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-summary-table-(as-of-2.0.73)
     - Added context menu item on BSP2 Browser Action button in the toolbar, to open BSP2 in a tab besides the
       current active one, as demanded by blankon
-        https://addons.mozilla.org/en-US/firefox/addon/bookmark-search-plus-2/reviews/1491980/
+        https://addons.mozilla.org/firefox/addon/bookmark-search-plus-2/reviews/1491980/
 - 2.0.72 Improvements
     - Now handle multiple favicon links in HTML pages for more robustness, picking the closest to 16x16, and
       then increasingly trying the other bigger ones if fetch error, until getting a good one.
@@ -448,7 +448,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
       Note that not all cases can be detected through this (e.g. cases where FF does not save BSP2 changes cannot be
       detected through that mechanism), but there is so far no mean to detect all cases anyway.
     - Added recording an history of bookmark actions, received from FF or made by BSP2, plus a few other actions (BSP2
-      start and Reload from FF API), to introduce support for undo and redo (Ctrl-Z and Ctrl-Y) later on with a non
+      start and Reload from FF API), to introduce support for undo and redo (`Ctrl-Z` and `Ctrl-Y`) later on with a non
       empty history.
       The history is trimmed to a 30 days length in past, at FF restart or at BSP2 restart (i.e. actions older than
       30 days are forgotten).
@@ -546,9 +546,9 @@ Please find here the release notes, TODO's, and some limitations I know of today
         after your last action on BSP2 UI before closing FF.
       - As said above, this is a workaround, while waiting that FF improves on saves to local storage (this
         is already much better as of 67.0.4, crossing fingers this will continue to improve). 
-      - Indeed, since FF 66, Indexed DB's are used for local storage instead of simple json text files,
+      - Indeed, since FF 66, Indexed DBs are used for local storage instead of simple JSON text files,
         as per:
-          https://www.mozilla.org/en-US/firefox/66.0/releasenotes/
+          https://www.mozilla.org/firefox/66.0/releasenotes/
           https://blog.mozilla.org/addons/2019/02/15/extensions-in-firefox-66/
           https://blog.mozilla.org/addons/2018/08/03/new-backend-for-storage-local-api/
           https://bugzilla.mozilla.org/show_bug.cgi?id=1406181
@@ -558,7 +558,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
       - I am also thinking it could be the source of Firefox occasionally "forgetting" to save to its
         internal DB some changes on bookmarks for a few users with very large numbers of bookmarks, resulting
         in loss of work on their side afterwards when they reload from the internal DB, or want to work
-        directly on the native Bookmark sidebar.
+        directly on the native Bookmarks sidebar.
       - Drawback of the workaround is a slight chance to have de-synchronization on BSP2 side for users with
         large numbers of bookmarks, if FF is closed before BSP2 had time to do its delayed save (10s) = to be
         resolved by pressing the "Reload all bookmarks from FF now" button in the Options page. 
@@ -592,7 +592,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
     - Avoid favicon fetching when refreshing the Recently Bookmarked list items by getting the
       original item favicon from the tree, when already existing.
     - Added retries on read from local store at FF start time. It appears that on Linux, after FF changed
-      local storage from JSON files to Indexed DB's in FF 66, we can have failures
+      local storage from JSON files to Indexed DBs in FF 66, we can have failures
         "TransactionInactiveError: A request was placed against a transaction which is currently not active, or which is finished"
       when reading "local storage " as FF is starting.
       When this happens, this is blocking BSP2 background task in error :-(
@@ -677,9 +677,9 @@ Please find here the release notes, TODO's, and some limitations I know of today
     - Applied to the search result panel the same behavior of disabling auto-scrolling when dragging an
       outside element over it.
     - Changed handling of internal favicons like "folder" and "nofavicon", which for speed purpose were
-      using img HTML elements with no src= attributes and only a background image, and use now div HTML elements
+      using `img` HTML elements with no `src=` attributes and only a background image, and use now div HTML elements
       instead (still with background images).
-      Indeed, starting with FF65, img HTML elements with no src= attribute start to show 2 box-shadow: inset
+      Indeed, starting with FF65, `img` HTML elements with no `src=` attribute start to show 2 box-shadow: inset
       effects above the background image.
         Cf. https://github.com/aaFn/Bookmark-search-plus-2/issues/83
 - 2.0.51 Bugs & Improvements
@@ -695,7 +695,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
       until we go further inside the bookmarks, to enable auto-scroll to happen while remaining inside.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/77
       Note that on Linux, I do not appear to get continuous dragover events (every 350 ms as per spec
-      https://developer.mozilla.org/en-US/docs/Web/Events), so this is creating an odd effect some times,
+      https://developer.mozilla.org/docs/Web/Events), so this is creating an odd effect some times,
       and I might end up disabling that improvement on Linux if I do not find a work around ... :-(
     - Also prevent Search result pane scrolling when dragging an element out of it. 
 - 2.0.50 Bugs & Improvements
@@ -703,7 +703,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
       "BSP2 Show path to bookmark item" specific submenu, to display the path to the bookmark item.
       For now, this works only on bookmarks toolbar or menu. This doesn't currently work for bookmark sidebar and
       library window items ... cf. API limitation on "bookmark" type
-        -> https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/menus/ContextType
+        -> https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/menus/ContextType
       Let's hope it will be enabled by FF also on the bookmark sidebar and library window one day !
       **This is requiring a new "menus" permission**, which I updated here
         -> https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions-and-Privacy-policy
@@ -809,17 +809,17 @@ Please find here the release notes, TODO's, and some limitations I know of today
       favicon fetching.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/64
     - Improved the Most visited special folder handling in FF63 and upper to take advantage of FF API
-      topSites.get() now proposing the "includeFavicon" option. This returns the favicon of each item as a
+      `topSites.get()` now proposing the "includeFavicon" option. This returns the favicon of each item as a
       "data:" URI, avoiding favicon fetching.
       Also using the "limit" option to limit to 10 items instead of trunking the resulting array, for call
       efficiency.
-        https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/topSites/get
-    - Improved to use browser.runtime.getBrowserInfo() instead of Navigator.BuildID to retrieve browser
-      version for adapting to functions varying by version. Indeed, with FF64, Navigator.BuildID is returning
+        https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/topSites/get
+    - Improved to use `browser.runtime.getBrowserInfo()` instead of `Navigator.BuildID` to retrieve browser
+      version for adapting to functions varying by version. Indeed, with FF64, `Navigator.BuildID` is returning
       a fixed value and cannot be used anymore ...
         https://bugzilla.mozilla.org/show_bug.cgi?id=583181
     - Corrected a bug of not catching an error on favicon fetching for an undocumented case where
-      Response.blob() ends in error, in some cases of favicon getUri() retrieval. This was interrupting
+      Response.blob() ends in error, in some cases of favicon `getUri()` retrieval. This was interrupting
       the favicon fetching process with no hope of getting the next favicons. 
 - 2.0.40 Bugs & Improvements
     - Corrected a regression where modified tab events with favicon already coded as data: URL were not
@@ -864,22 +864,22 @@ Please find here the release notes, TODO's, and some limitations I know of today
       in the console log.
       Please report those errors on GitHub by copying the console contents on:
         https://github.com/aaFn/Bookmark-search-plus-2/issues/52 
-    - Realized TODO: added using browser.topSites API to fill the Most Visited special bookmark for those
-      who have it. It was so far just a special icon / bookmark item without any href, or item).
+    - Realized TODO: added using `browser.topSites` API to fill the Most Visited special bookmark for those
+      who have it. It was so far just a special icon / bookmark item without any `href`, or item).
       It is now a folder with up to 10 items inside, and is the best possible approximation to the
       "Most Visited" special folder in the native Bookmark sidebar if present, by using the same list as
       new page top sites.
       This requires a new permission :-( = topSites permission is now required.
-    - Realized TODO: added using browser.bookmarks.getRecent() to fill the "Recently Bookmarked" special
-      bookmark for those who have it. It was so far just a special icon / bookmark item without any href
+    - Realized TODO: added using `browser.bookmarks.getRecent()` to fill the "Recently Bookmarked" special
+      bookmark for those who have it. It was so far just a special icon / bookmark item without any `href`
       or item.
       It is now a folder with up to 10 items inside, and is fully aligned with the "Recently Bookmarked"
       special folder in the native Bookmark sidebar, if present.
     - Aligned with latest FF behavior to not anymore open the bookmark property window when dragging
       and dropping a link from a page, or the (i) icon in the address bar, to the bookmarks tree.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/37
-    - Added an option to change the font size of the bookmarks to suit your taste, between 10 px and 16 px.
-      Default is 12 px when the option is not set.
+    - Added an option to change the font size of the bookmarks to suit your taste, between 10px and 16px.
+      Default is 12px when the option is not set.
          https://github.com/aaFn/Bookmark-search-plus-2/issues/56
 - 2.0.34 Improvements
     - Added a "Go parent folder" action on the context menu, both for result and for bookmark pane rows.
@@ -973,7 +973,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
       is empty - coming from pull request from jun1x
         https://github.com/aaFn/Bookmark-search-plus-2/pull/45 
 - 2.0.26 Improvements
-    - Accelerated display phase by a factor between 2 and 4 depending on cases, by using cloneNode()
+    - Accelerated display phase by a factor between 2 and 4 depending on cases, by using `cloneNode()`
       techniques, background images for folders and for disabled favicon mode, and most of all by
       deferring favicon display (which is the longest piece) out of the main cycles, in background
       after the main display is done. Total time is roughly the same than before or a little inferior,
@@ -981,11 +981,11 @@ Please find here the release notes, TODO's, and some limitations I know of today
         https://github.com/aaFn/Bookmark-search-plus-2/issues/5
     - Added an option to revert to old favicon display behavior during main display phase, and to
       not defer them, in case the new behavior would create problems for some users. It is not
-      disabling the usage of cloneNode() though, which is supposed to always have a gain.
+      disabling the usage of `cloneNode()` though, which is supposed to always have a gain.
 - 2.0.25 Improvements
-    - Support working with the websites.resistFingerprinting setting as manipulated in the
-      Privacy Settings add-on, which alter the Navigator.buildID returned value.
-        https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/privacy/websites
+    - Support working with the `websites.resistFingerprinting` setting as manipulated in the
+      Privacy Settings add-on, which alters the `Navigator.buildID` returned value.
+        https://developer.mozilla.org/Add-ons/WebExtensions/API/privacy/websites
 - 2.0.24 Improvements
     - Reproduced the native bookmarks behavior on Shift and Ctrl Keys:
         https://github.com/aaFn/Bookmark-search-plus-2/issues/44
@@ -993,7 +993,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
       mode:
         https://github.com/aaFn/Bookmark-search-plus-2/issues/3
 - 2.0.23 Bug
-    - Removed the annoying "force trace" textarea left by error from a temporary version made for
+    - Removed the annoying "force trace" `textarea` left by error from a temporary version made for
       investigating issue https://github.com/aaFn/Bookmark-search-plus-2/issues/40.
       - See https://github.com/aaFn/Bookmark-search-plus-2/issues/42
       - Sorry for the inconvenience.
@@ -1094,7 +1094,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
         https://github.com/aaFn/Bookmark-search-plus-2/issues/35
 - 2.0.16 Improvements
     - Decreased memory usage on massive favicon loads by spacing the saves to local storage.
-      Apparently, browser.storage.local.set() is leaving significant chunks of memory to garbage
+      Apparently, `browser.storage.local.set()` is leaving significant chunks of memory to garbage
       collect, and having saves too close to each other (initially at each new favicon load)
       is not sparing enough time for the GC to officiate properly.
     - Improved display performances by around 200% through converting favicons to 16x16 when
@@ -1104,7 +1104,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
       machine with around 1900 bookmarks and as many favicons.
       This is also using much less local storage + decreasing by 2 the duration to save favicons.
       No visual impact to favicons, thanks to rewriting on my own some of the Canvas 2d context
-      drawImage() algorithms, which are a little poor :-(
+      `drawImage()` algorithms, which are a little poor :-(
       A migration task has been added to trigger only once, 1 minute after add-on loading,
       and until all stored valid favicons are converted, so that this improvement applies also to
       existing favicons.
@@ -1173,12 +1173,12 @@ Please find here the release notes, TODO's, and some limitations I know of today
     - Added option to immediately close search pane after showing a bookmark, per users
       demand. Unchecked by default.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/20
-    - Added close of search pane when Esc is pressed anywhere in the sidebar, plus set focus
+    - Added close of search pane when `Esc` is pressed anywhere in the sidebar, plus set focus
       to the search box, if no context menu to close.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/20
     - Tried to make faster and less conspicuous the change of position when opening bookmark
       property popups, necessary because position is ignored by FF when creating popups/panels
-        https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/windows/create
+        https://developer.mozilla.org/Add-ons/WebExtensions/API/windows/create
     - Added support of two settings of FF which are made available to add-ons as of FF 59.x,
       for opening bookmarks and search results in new tabs, instead of in current tab by
       default:
@@ -1190,8 +1190,8 @@ Please find here the release notes, TODO's, and some limitations I know of today
         https://github.com/aaFn/Bookmark-search-plus-2/issues/23
     - Removed a memory leak due to URL object which needs to be revoked after it has been
       instantiated with "new URL (xx)", in favicon retrieval background process (worker),
-      as documented in https://developer.mozilla.org/en-US/docs/Web/API/URL/revokeObjectURL
-      and in https://developer.mozilla.org/en-US/docs/Web/API/URL/createObjectURL.
+      as documented in https://developer.mozilla.org/docs/Web/API/URL/revokeObjectURL
+      and in https://developer.mozilla.org/docs/Web/API/URL/createObjectURL.
       This could get to very high amounts of memory on initial load of the add-on when all
       bookmarks require favicon retrieval, and crash FF.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/12
@@ -1255,20 +1255,20 @@ Please find here the release notes, TODO's, and some limitations I know of today
       open by default when closing search" is not set (if set, Open parent(s) is done automatically).
     - Simplified wording for preferences, using shorter sentences for better readability.
     - Gained around 10% on display performances during initial load by removing the usage of
-      DocumentFragment, which was supposed to improve things but apparently doesn't ..
+      `DocumentFragment`, which was supposed to improve things but apparently does not.
     - Prepared things for the experimental delayed load feature for large bookmark trees,
       which should accelerate significantly the availability of the sidebar interface.
       There is however a caveat :-(
-      Per documentation, FF does not give the separators when calling bookmarks.getChildren()
-      (nor bookmarks.get()) ..!
-      So I have to stick for now to bookmarks.getTree() (or bookmarks.getSubTree()) which is still
+      Per documentation, FF does not give the separators when calling `bookmarks.getChildren()`
+      (nor `bookmarks.get()`) ..!
+      So I have to stick for now to `bookmarks.getTree()` (or `bookmarks.getSubTree()`) which is still
       long in itself, and I have no way to break it in smaller pieces ..
       However, from experience, this is around 1/3rd of the total time, so that should still allow
       to be faster by a factor of around 3 for people with large number of bookmarks ...
 - 2.0.5 Bugs and improvements
     - Added support for drag and dropping the (i) icon of the Location bar
         https://github.com/aaFn/Bookmark-search-plus-2/issues/8
-    - Changed shortcut for MacOS to Alt+B
+    - Changed shortcut for macOS to Alt+B
         https://github.com/aaFn/Bookmark-search-plus-2/issues/4
     - Corrected a bug when copy-pasting into a folder
     - Changed cut behavior to leave bookmark in place, but dimmed, until it is
@@ -1298,10 +1298,10 @@ Please find here the release notes, TODO's, and some limitations I know of today
       as default action when right clicking outside of favicon and text, and "Open" when
       right clicking on favicon or text.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/3
-    - Added quit context menu through Esc key without selecting anything when the sidebar has
+    - Added quit context menu through `Esc` key without selecting anything when the sidebar has
       focus
         https://github.com/aaFn/Bookmark-search-plus-2/issues/9 
-    - Added close search on pressing Esc key when the search input has focus
+    - Added close search on pressing `Esc` key when the search input has focus
         https://github.com/aaFn/Bookmark-search-plus-2/issues/10
     - Added a preference <[ ] On "Show bookmark", force state to open for all ancestor folders of shown
       bookmark> to set to open state all folders leading to the bookmark being shown from a search
@@ -1337,7 +1337,7 @@ Please find here the release notes, TODO's, and some limitations I know of today
     - Configured Middle click on bookmarks to open in a new tab next to current bookmark.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/3 
     - Corrected a bug when dragging a tab over results rows and going to bookmarks pane,
-      triggering a TypeError: row is undefined.
+      triggering a `TypeError: row is undefined`.
     - Corrected a bug where menu entries in bold (= default) in a context menu were not actioned.
     - Corrected a few minor bugs, no effect, but cleaner without them.
 - 2.0.3 Bugs and improvements
