@@ -19,13 +19,10 @@ LIMitations / TODO's:
    For example: https://sol-resine.ooreka.fr/comprendre/resine-sol-garage  
    and https://www.netgear.com/support/product/dg834gv3.aspx
  
-- TODO: Be able to select and manipulate multiple bookmark items with Shift+arrow-up/down,
-  Shift-hold+click and Ctrl-hold+click.
-
 
 
 - LIM: When retrieving favicons, it seems that following redirects in fetch() is not perfect,
-  and so we end up with network errors where the normal browser on such a page gets to some
+  and so we end up with network errors, while the normal browser on such a page gets to some
   other page and finds a favicon.
   Tried {redirect: "follow"} without success :-(
 
