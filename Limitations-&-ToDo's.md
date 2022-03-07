@@ -57,9 +57,11 @@ LIMitations / TODO's:
       in the FF API only from version 57.
     - Separators at end of a folder go undetected until there's something added after them in
       the bookmarks library in the native bookmark sidebar. Again goes away with FF57 and later.
-    - Also, the button is doing nothing, because the API function of opening/closing the sidebar
-      is only available with FF57 and higher.
+    - Also, the BSP2 action button in the toolbar is doing nothing, because the API function of
+      opening/closing the sidebar is only available with FF57 and higher.
       So I am disabling it under FF56. Please remove it from the toolbar manually when using FF56,
       as it is useless in that version (but there is no way in code to make it appear as a condition
       to the FF version. It is there for all, or not there for all :-( ).
-    - There is no support for adapting to active theme colors in FF56, so the option is disabled.
+    - Menus are not as rich as in later Firefox versions (>= FF64), in particular missing the
+      Bookmark path and Advanced submenus.
+    - There is no support for adapting to active theme colors below FF58, so the option is disabled.
