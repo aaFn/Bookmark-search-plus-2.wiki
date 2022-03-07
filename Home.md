@@ -27,6 +27,24 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Limitations-&-ToDo's
 Release notes:
 --------------
 Please find here the release notes, TODOs, and some limitations I know of today.
+- 2.0.103 Bugs & Improvements
+    - Corrected a bug where the cursor top & bottom borders were not having a darker color as intended,
+      when no focus on the sidebar.
+    - Made hover color a bit lighter, to better distinguish from selection color.
+    - Implemented multi-selection with Ctrl and Shift, on mouse and keyboard.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/29
+    - Added display support of multi-selection in the Bookmark History window.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/29
+    - Improved somewhat success rate on getting favicons from tab switches, by getting around an FF API limitation on
+      browser.bookmarks.search().
+        https://bugzilla.mozilla.org/show_bug.cgi?id=1352835#c3
+    - Extended history list of last search values to 5, and keep most specific search when there is an include match
+      with a previously saved search string.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/217
+    - Corrected context menu on Search pane which was showing undue choices for protected folders (e.g. Cut).
+    - Corrected context menu on "Most visited.." and "Recent.." folders to not enable Paste into them.
+    - Reintroduced support for FF below 58, which was broken by calls and options to match current browser theme.
+    - Corrected bugs on the pre-FF64 (non-native) menus.
 - 2.0.102 Improvements
     - Added a button for triggering re-fetch of unsuccessful favicons, as well as a counter of unsuccessful favicons
       on the options page statistics.
