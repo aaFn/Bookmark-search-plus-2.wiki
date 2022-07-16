@@ -27,6 +27,12 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Limitations-&-ToDo's
 Release notes:
 --------------
 Please find here the release notes, TODOs, and some limitations I know of today.
+- 2.0.109 16/07/2022 Improvements
+    - Palliate to FF bookmark search API apparently failing and returning 0 results when too many "&" arguments, to
+      improve search results completeness and tab favicon matching on tab switching or modification.
+    - Add a decodeUri() at front of any FF bookmark search, as it seems that the FF API does not interpret
+      escape sequences, and so return 0 result -> To improve search results completeness and tab favicon matching on
+      tab switching or modification.
 - 2.0.108 09/07/2022 Bugs and Improvements
     - Refresh favicon from tabs also on tab switches or on BSP2 toolbar icon modifications for active tabs.
     - Corrected a regression on FF native bookmark sidebar drag
