@@ -16,6 +16,10 @@ Library of alternate folder icons (as of 2.0.74)
 ------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
 
+Debugging BSP2
+------------------------------------------
+https://github.com/aaFn/Bookmark-search-plus-2/wiki/Getting-and-providing-logs-for-debugging-BSP2
+
 Documentation of main ids and attributes
 ------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Documentation-of-main-ids-and-attributes
