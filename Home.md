@@ -8,6 +8,10 @@ Mouse clicks and modifiers summary table (as of 2.0.98)
 --------------------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-summary-table-(as-of-2.0.98)
 
+Keyboard shortcuts
+------------------
+https://github.com/aaFn/Bookmark-search-plus-2/wiki/Keyboard-shortcuts
+
 Advanced searching documentation (as of 2.0.65)
 ------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Advanced-searching-documentation-(as-of-2.0.65)
