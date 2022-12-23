@@ -14,7 +14,7 @@ The following keyboard shortcuts are active in BSP2 (in addition to classical na
   </tr>
   <tr>
     <td><b>Shift Left Arrow </b></td>
-    <td align="center">On folder, collapse all in branch under folder, recursively</td>
+    <td align="center">On folder, collapse all in branch under folder, recursively (even if already closed)</td>
   </tr>
   <tr>
     <td rowspan="2"><b>Right Arrow</b></td>
@@ -25,6 +25,6 @@ The following keyboard shortcuts are active in BSP2 (in addition to classical na
   </tr>
   <tr>
     <td><b>Shift Right Arrow </b></td>
-    <td align="center">On folder, expand all in branch under folder, recursively</td>
+    <td align="center">On folder, expand all in branch under folder, recursively (even if already open)</td>
   </tr>
 </table>
