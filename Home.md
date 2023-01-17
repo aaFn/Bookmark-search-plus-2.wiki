@@ -35,6 +35,9 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Limitations-&-ToDo's
 Release notes:
 --------------
 Please find here the release notes, TODOs, and some limitations I know of today.
+- 2.0.112 17/01/2023 Bugs
+    - Fixed regression which was making the search pane height not remembered across BSP2 sessions, and not properly reset
+      when disabling the remember sizes option.
 - 2.0.111 24/09/2022 Improvements
     - Show path of folders on the right in search results, to distinguish multiple folders with same names.
       Thank you to Morikko (Eric Masseran) for his contribution.
