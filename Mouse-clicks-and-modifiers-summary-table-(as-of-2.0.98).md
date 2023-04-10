@@ -198,21 +198,26 @@ and which is now active since 2.0.42, modified in 2.0.46 and then in 2.0.73 and 
   </tr>
   <tr>
     <th><i>Bookmark Tab Here</i></th>
+    <th><i>Open All in Tabs</i></th>
   </tr>
   <tr>
     <td><b>None</b></td>
     <td rowspan="2" align="center">Create bookmark</td>
+    <td align="center">Open all bookmarks inside the folder in new tabs in same window</td>
   </tr>
   <tr>
     <td><b>Shift</b></td>
+    <td align="center">Open all bookmarks inside the folder in new tabs in a new window</td>
   </tr>
   <tr>
     <td><b>Ctrl</b></td>
     <td align="center">Create bookmark + open Property window for edit (*)</td>
+    <td align="center">like <i>None</i></td>
   </tr>
   <tr>
     <td><b>Alt</b></td>
     <td align="center">n/a (close context menu)</td>
+    <td align="center">like <i>None</i></td>
   </tr>
 </table>
 
