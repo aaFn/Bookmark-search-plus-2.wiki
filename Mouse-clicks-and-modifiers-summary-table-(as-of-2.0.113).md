@@ -112,6 +112,10 @@ and which is now active since 2.0.42, modified in 2.0.46 and then in 2.0.73 and 
 
 <i>(**) Actually, shift+right click shows the FF default right click context menu, this cannot be modified by any add-on or javascript .. Could not find a way to prevent it so far, this appears to be a feature of FF to avoid add-ons completely obscuring / preventing access to FF native functions, as a safety measure</i>
 
+### Middle click on the magnifier glass button (left of search box)
+
+Cycle displayed search results through Show all / Show folders only / Show bookmarks only
+
 ### Right click
 
 <table>
