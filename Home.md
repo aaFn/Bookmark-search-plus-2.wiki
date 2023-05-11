@@ -35,6 +35,11 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Limitations-&-ToDo's
 Release notes:
 --------------
 Please find here the release notes, TODOs, and some limitations I know of today.
+- 2.0.116 11/05/2023 Bugs
+    - Corrected a bug introduced in 2.0.114 where the setFontSize option was ignored due to a bad object property name
+      (I really hate Javascript and all these non-typed languages which make people believe they go faster while in fact
+       they just are allowed to introduce bugs by typos and get slower !).
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/275
 - 2.0.115 11/05/2023 Bugs
     - Reverted to the use of hasOwnProperty() instead of the recommended Object.hasOwn(), since the latter is only
       supported as of FF 92.
