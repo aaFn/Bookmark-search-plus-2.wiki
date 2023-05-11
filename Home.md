@@ -35,6 +35,10 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Limitations-&-ToDo's
 Release notes:
 --------------
 Please find here the release notes, TODOs, and some limitations I know of today.
+- 2.0.115 11/05/2023 Bugs
+    - Reverted to the use of hasOwnProperty() instead of the recommended Object.hasOwn(), since the latter is only
+      supported as of FF 92.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/274
 - 2.0.114 10/05/2023 Bugs and Improvements
     - Made the explanation text for "Advanced click" more understandable in the BSP2 options page.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/272
