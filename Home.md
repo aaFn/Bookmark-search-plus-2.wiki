@@ -36,7 +36,8 @@ Release notes:
 --------------
 Please find here the release notes, TODOs, and some limitations I know of today.
 - 2.0.117 08/09/2023 Bugs and Improvements
-    - Added undo/redo support.
+    - Added undo/redo support (for now only by keyboard shortcuts Ctrl-Z and Ctrl-Y on the main panel - buttons,
+      and Ctrl-Z / Ctrl-Y in the history window, will come in next version. 
     - Added support for multiple create when copying a list of bookmarks or copying a folder with children,
       so that they group as one operation in history, and can be undone/redone in one go - until now, they were
       created as individual actions, not grouped.
