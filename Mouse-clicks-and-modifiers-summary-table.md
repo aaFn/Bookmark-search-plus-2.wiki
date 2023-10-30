@@ -1,3 +1,5 @@
+(as of 2.0.113)
+
 This summarizes in one place all that was elaborated in
 
 - [https://github.com/aaFn/Bookmark-search-plus-2/issues/3](https://github.com/aaFn/Bookmark-search-plus-2/issues/3)
