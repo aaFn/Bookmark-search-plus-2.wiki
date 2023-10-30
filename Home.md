@@ -4,9 +4,9 @@ Explanation of Firefox permissions required by BSP2
 -----------------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions-and-Privacy-policy
 
-Mouse clicks and modifiers summary table (as of 2.0.113)
---------------------------------------------------------
-https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-summary-table-(as-of-2.0.113)
+Mouse clicks and modifiers summary table
+----------------------------------------
+https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-summary-table
 
 Keyboard shortcuts
 ------------------
