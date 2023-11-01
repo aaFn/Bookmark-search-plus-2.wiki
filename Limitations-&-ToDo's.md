@@ -48,7 +48,7 @@ LIMitations / TODO's:
   or with the "All bookmarks" window, as this is not exposed by the Web Extension API's.
 
 - LIM: In FF integrated context menu mode (FF >= 64), it is not possible for now to highlight
-  default actions in bold. In such a mode, so they are shown between "<" and ">".
+  default actions in bold. So they are shown between "<" and ">".
   Note that the native FF bookmark sidebar does not highlight default actions (anymore ?).
 
 - LIM: The add-on works with FF56, however:
