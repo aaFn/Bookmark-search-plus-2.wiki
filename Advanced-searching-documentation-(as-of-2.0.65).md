@@ -14,7 +14,7 @@ From that version, the magnifier glass in the search box becomes an active butto
   * With "words" (= default FF method), all specified words, separated by blanks, must match, in any order. So order of words does not have any significance.
   * With "use regex", [Regular Expressions](https://www.regular-expressions.info/quickstart.html) are used to find matches.
     * It is not the purpose here to give a course on using Regex ... see the link above or this one in [MDN](https://developer.mozilla.org/docs/Web/JavaScript/Guide/Regular_Expressions)
-    * Warning: the implementation comes for JavaScript included inside FF, and it appears not all is working. For example, the look behind feature `(?<...)` doesn't appear to work. However, the look ahead `(?...)` does work.
+    * Warning: the implementation comes for JavaScript included inside FF, and it appears that not all is working. For example, the look behind feature `(?<...)` doesn't appear to work. However, the look ahead `(?...)` does work.
     * An illustration:
     * to find all bookmarks & folders having the word "inter" but not followed by "net" (i.e. all inter... except "internet"), use the regex:
     * `inter(?!net)`
