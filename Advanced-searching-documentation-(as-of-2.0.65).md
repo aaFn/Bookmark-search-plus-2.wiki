@@ -5,7 +5,7 @@ From that version, the magnifier glass in the search box becomes an active butto
   * When "both", it is sufficient that title or URL matches to be selected.
 * **Search scope**: _all_ or _inside current folder_.
   * When "inside current folder", this is referring to the currently highlighted item in the bookmark tree:
-    * if the selected bookmark item is a folder, the search occurs only **inside** the folder (the folder item itself is not part of it).
+    * if the selected bookmark item is a folder, the search occurs only **inside** the folder (the folder item itself and its sibblings are not part of it).
     * If it is a bookmark item or separator, the search starts from the containing folder, so including the selected item siblings (but again, not the parent folder item itself).
     * If none selected, search is starting from Root of the tree (not visible).
   * When "all", the search is applied on the full list of items
