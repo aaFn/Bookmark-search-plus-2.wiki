@@ -36,8 +36,9 @@ Limitations & TODOs
 -------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Limitations-&-ToDo's
 
-Release notes:
 --------------
+# Release notes:
+
 Please find here the release notes, TODOs, and some limitations I know of today.
 - 2.0.118 23/09/2023 Bugs and Improvements
     - Hide the reset filters button of the search box when it is not active. Only show it when there is something
