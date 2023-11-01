@@ -2,7 +2,7 @@ BSP2 2.0.65 introduces new power search capabilities, as per [#90](https://githu
 
 From that version, the magnifier glass in the search box becomes an active button. Its filling, image and color changes depending on the selected search combination. Clicking on the button allows to select the:
 * **Search field**: _both_, _title only_ or _URL only_.
-  * When "both", it is sufficient that one of them matches to be selected.
+  * When "both", it is sufficient that title or URL matches to be selected.
 * **Search scope**: _all_ or _inside current folder_.
   * When "inside current folder", this is referring to the currently highlighted item in the bookmark tree:
     * if the selected bookmark item is a folder, the search occurs only **inside** the folder (the folder item itself is not part of it).
