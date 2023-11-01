@@ -1,4 +1,4 @@
-(as of 2.0.113)
+(as of 2.0.119)
 
 This summarizes in one place all that was elaborated in
 
@@ -6,8 +6,9 @@ This summarizes in one place all that was elaborated in
 - [https://github.com/aaFn/Bookmark-search-plus-2/issues/44](https://github.com/aaFn/Bookmark-search-plus-2/issues/44)
 - [https://github.com/aaFn/Bookmark-search-plus-2/issues/66](https://github.com/aaFn/Bookmark-search-plus-2/issues/66)
 - [https://github.com/aaFn/Bookmark-search-plus-2/issues/136](https://github.com/aaFn/Bookmark-search-plus-2/issues/136)
+- [https://github.com/aaFn/Bookmark-search-plus-2/issues/284](https://github.com/aaFn/Bookmark-search-plus-2/issues/284)
 
-and which is now active since 2.0.42, modified in 2.0.46 and then in 2.0.73 and 2.0.76, when click on bookmark items (not folders nor separators), or when drag & drop.
+and which is now active since 2.0.42, modified in 2.0.46, 2.0.73, 2.0.76, 2.0.133, 2.0.119 when clicking on bookmark items, folders and separators, or when drag & drop.
 
 ### Legend
 * **select**: means that the cursor is set on the item, and any key action will go to it (like Del for item delete, Enter to activate the default action which is open the bookmark in current tab, arrow up or arrow down for moving the cursor by one ...) as long as it keeps the keyboard focus.
@@ -34,15 +35,15 @@ and which is now active since 2.0.42, modified in 2.0.46 and then in 2.0.73 and 
   <tr>
     <td><b>None</b></td>
     <td align="center">select</td>
-    <td align="center">select + open in cur tab (*) (**)</td>
+    <td align="center">select + open in cur tab (*) (***)</td>
     <td colspan="2" align="center">select + show</td>
     <td align="center">select + show</td>
-    <td align="center">select + open in cur tab (**)</td>
+    <td align="center">select + open in cur tab (***)</td>
   </tr>
   <tr>
     <td><b>Shift</b></td>
     <td align="center">select</td>
-    <td align="center">select + open in new window (*)</td>
+    <td align="center">select + open in new window (*)(**)</td>
     <td colspan="2" align="center">select</td>
     <td align="center">select</td>
     <td align="center">select + open in new window</td>
@@ -63,9 +64,11 @@ and which is now active since 2.0.42, modified in 2.0.46 and then in 2.0.73 and 
   </tr>
 </table>
 
-<i>(*) If the object is a folder, it switches between open / closed instead</i>
+<i>(*) If the object is a folder, this switches between open / closed instead</i>
 
-<i>(**) If BSP2 is running in a tab, "open in cur tab" is not acted, except when forced with Alt, to avoid losing the BSP2 page (since 2.0.87)</i>
+<i>(**) If the object is a folder, and the "Only 1 open folder at a time .." option is set, this forces sibbling folders to stay open and to ignore the option (since 2.0.119)</i>
+
+<i>(***) If BSP2 is running in a tab, "open in cur tab" is not acted, except when forced with Alt, to avoid losing the BSP2 page (since 2.0.87)</i>
 
 ### Middle click
 
