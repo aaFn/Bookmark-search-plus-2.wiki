@@ -26,7 +26,7 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Getting-and-providing-logs-f
 
 Documentation of main ids and attributes
 ------------------------------------------
-https://github.com/aaFn/Bookmark-search-plus-2/wiki/Documentation-of-main-ids-and-attributes
+https://github.com/aaFn/Bookmark-search-plus-2/wiki/Documentation-of-main-CSS-ids-and-HTML-attributes
 
 Limitations & TODOs
 ------------------------------------------
