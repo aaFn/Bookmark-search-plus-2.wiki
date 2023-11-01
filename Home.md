@@ -1,7 +1,7 @@
 # Welcome to the Bookmark-search-plus-2 Wiki!
 
 Explanation of Firefox permissions required by BSP2
------------------------------------------------------
+---------------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions-and-Privacy-policy
 
 Mouse clicks and modifiers summary table
@@ -13,7 +13,7 @@ Keyboard shortcuts
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Keyboard-shortcuts
 
 Advanced searching documentation (as of 2.0.65)
-------------------------------------------
+-----------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Advanced-searching-documentation-(as-of-2.0.65)
 
 Library of alternate folder icons (as of 2.0.74)
@@ -25,11 +25,11 @@ Documentation of main CSS ids and HTML attributes
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Documentation-of-main-CSS-ids-and-HTML-attributes
 
 Debugging BSP2 / reporting errors
-------------------------------------------
+---------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Getting-and-providing-logs-for-debugging-BSP2
 
 Limitations & TODOs
-------------------------------------------
+-------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Limitations-&-ToDo's
 
 Release notes:
