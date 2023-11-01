@@ -16,9 +16,9 @@ From that version, the magnifier glass in the search box becomes an active butto
     * It is not the purpose here to give a course on using Regex ... see the link above or this one in [MDN](https://developer.mozilla.org/docs/Web/JavaScript/Guide/Regular_Expressions)
     * Warning: the implementation comes for JavaScript included inside FF, and it appears that not all is working. For example, the look behind feature `(?<...)` doesn't appear to work. However, the look ahead `(?...)` does work.
     * An illustration:
-    * to find all bookmarks & folders having the word "inter" but not followed by "net" (i.e. all inter... except "internet"), use the regex:
-    * `inter(?!net)`
-  * Note: do not forget to set the field to "title only" if you do not want to get caught by "hidden matches" on the URL!
+      to find all bookmarks & folders having the word "inter" but not followed by "net" (i.e. all inter... except "internet"), use the regex:
+      `inter(?!net)`
+  * Note: do not forget to set the field to "title only" if you do not want matches on the URL!
 
 **IMPORTANT NOTE:** all matches are:
 * case insensitive
