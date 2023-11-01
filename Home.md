@@ -24,7 +24,7 @@ Documentation of main CSS ids and HTML attributes
 -------------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Documentation-of-main-CSS-ids-and-HTML-attributes
 
-Debugging BSP2
+Debugging BSP2 / reporting errors
 ------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Getting-and-providing-logs-for-debugging-BSP2
 
