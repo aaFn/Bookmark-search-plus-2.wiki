@@ -6,7 +6,7 @@ From that version, the magnifier glass in the search box becomes an active butto
 * **Search scope**: _all_ or _inside current folder_.
   * When "inside current folder", this is referring to the currently highlighted item in the bookmark tree:
     * if the selected bookmark item is a folder, the search occurs only **inside** the folder (the folder item itself and its sibblings are not part of it).
-    * If it is a bookmark item or separator, the search starts from the containing folder, so including the selected item siblings (but again, not the parent folder item itself).
+    * If it is a bookmark item or separator, the search starts from the containing folder, so including the selected item sibblings (but again, not the parent folder item itself).
     * If none selected, search is starting from Root of the tree (not visible).
   * When "all", the search is applied on the full list of items
     * Note that this can have a different result from starting from the Root, as it was observed that some bookmarks or folders can be attached to nowhere when the FF bookmark DB has some corruption, and in such cases only "all" can find them.
