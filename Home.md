@@ -16,8 +16,12 @@ Advanced searching documentation (as of 2.0.65)
 -----------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Advanced-searching-documentation-(as-of-2.0.65)
 
+Notes on the BSP2 trash and on the Bookmark history window
+----------------------------------------------------------
+https://github.com/aaFn/Bookmark-search-plus-2/wiki/Notes-on-the-BSP2-trash-and-on-the-Bookmark-history-window
+
 Library of alternate folder icons (as of 2.0.74)
-------------------------------------------
+------------------------------------------------
 https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
 
 Documentation of main CSS ids and HTML attributes
