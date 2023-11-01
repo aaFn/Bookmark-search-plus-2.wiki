@@ -1,39 +1,32 @@
 # Welcome to the Bookmark-search-plus-2 Wiki!
 
-Explanation of Firefox permissions required by BSP2
----------------------------------------------------
+
+## Explanation of Firefox permissions required by BSP2
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Permissions-and-Privacy-policy
 
-Mouse clicks and modifiers summary table
-----------------------------------------
+## Mouse clicks and modifiers summary table
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Mouse-clicks-and-modifiers-summary-table
 
-Keyboard shortcuts
-------------------
+## Keyboard shortcuts
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Keyboard-shortcuts
 
-Advanced searching documentation (as of 2.0.65)
------------------------------------------------
+## Advanced searching documentation (as of 2.0.65)
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Advanced-searching-documentation-(as-of-2.0.65)
 
-Notes on the BSP2 trash and on the Bookmark history window
-----------------------------------------------------------
+## Notes on the BSP2 trash and on the Bookmark history window
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Notes-on-the-BSP2-trash-and-on-the-Bookmark-history-window
 
-Library of alternate folder icons (as of 2.0.74)
-------------------------------------------------
+## Library of alternate folder icons (as of 2.0.74)
 https://github.com/aaFn/Bookmark-search-plus-2/tree/master/altFldrIcons
 
-Documentation of main CSS ids and HTML attributes
--------------------------------------------------
+## Documentation of main CSS ids and HTML attributes
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Documentation-of-main-CSS-ids-and-HTML-attributes
 
-Debugging BSP2 / reporting errors
----------------------------------
+## Debugging BSP2 / reporting errors
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Getting-and-providing-logs-for-debugging-BSP2
 
-Limitations & TODOs
--------------------
+--------------
+# Limitations & TODOs
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Limitations-&-ToDo's
 
 --------------
