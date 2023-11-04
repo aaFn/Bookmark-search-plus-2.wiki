@@ -12,12 +12,12 @@ I think there should be a way to let users know to do this, perhaps with an exte
 ## When BSP2 trash is activated (default)
 When the BSP2 trash option is activated (this is the default), all bookmark deletes made inside BSP2 go instead to the BSP2 trash, so that it is possible to "undo" the delete by simply moving back the "deleted" bookmark to where it was.
 
-Undo/redo also apply to deletes or other actions made outside of BSP2, although the undo of a delete made outside of BSP2 will recreate it since BSP2 does not have access to the undo/redo stack of the FF native bookmark sidebar or the add-on which deleted the bookmark, so it will be seen as another bookmark, and if after that, an undo is made in the original interface, the bookmark will then appear twice.
+Undo/redo also apply to deletes or other actions made outside of BSP2, although the undo of a delete made outside of BSP2 will recreate it since BSP2 does not have access to the undo/redo stack of the FF native bookmark sidebar or the add-on which deleted the bookmark. Therefore, it will be considered as another bookmark, and if after that, an undo is made in the original interface, the bookmark will then appear twice.
 
 ## When BSP2 trash is not activated
 When the BSP2 trash option is not activated, all bookmark deletes really delete the bookmark. In such cases, "undo" will create a new bookmark which will look the same, but it will have a different internal unique id, and a new creation time not reflecting the old one. Also, any tag, keyword, or description field which were present on the old bookmark will be lost, because BSP2 - like other add-ons -, cannot see them (see https://bugzilla.mozilla.org/show_bug.cgi?id=1225916 (vote for this bug!)).
 
-Again, undo/redo also apply to deletes or other actions made outside of BSP2, although the undo of a delete made outside of BSP2 will recreate it since BSP2 does not have access to the undo/redo stack of the FF native bookmark sidebar or the add-on which deleted the bookmark, so it will be seen as another bookmark, and if after that, an undo is made in the original interface, the bookmark will then appear twice.
+Again, undo/redo also apply to deletes or other actions made outside of BSP2, although the undo of a delete made outside of BSP2 will recreate it since BSP2 does not have access to the undo/redo stack of the FF native bookmark sidebar or the add-on which deleted the bookmark. Therefore, it will be considered as another bookmark, and if after that, an undo is made in the original interface, the bookmark will then appear twice.
 
 ## Bookmark history window
 The bookmark history window can be accessed by clicking/right clicking on the search button (magnifying glass) at left of the search box and clicking on "Bookmark history..".
