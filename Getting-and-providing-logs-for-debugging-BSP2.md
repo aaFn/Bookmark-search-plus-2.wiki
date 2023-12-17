@@ -1,6 +1,6 @@
 Here is a procedure to get some logs on what is happening when BSP2 gets stuck:
 
-1. Open the browser console log (Ctrl+Shit+J)
+1. Open the browser console log (press Ctrl+Shit+J, or open it from the menu Tools->Browser Tools->Browser Console)
 2. Activate at least Errors, warnings, journals, information and debugging
 3. Set it to multiprocess (for some reasons, add-on logs do not seem to show in parent process mode, or not always)
 4. Empty the console with the trash icon on the top left
