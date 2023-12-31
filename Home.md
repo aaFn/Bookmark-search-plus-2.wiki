@@ -33,6 +33,10 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Limitations-&-ToDo's
 # Release notes:
 
 Please find here the release notes, TODOs, and some limitations I know of today.
+- 2.0.122 31/12/2023 Improvements
+    - Improved handling of BSP2 trash when removed, and of cleaning up undue instances. Also added the automatic
+      recreation of it when it is needed but it is not there anymore.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/282
 - 2.0.121 30/12/2023 Improvements
     - Added some robustness for cases where a remnant of a past BSP2 trash folder would still be around, disconnected
       from any parent in the FF bookmarks, by deleting all occurrence of it when BSP2 trash option is disabled.
