@@ -30,6 +30,9 @@ LIMitations / TODO's:
   "New folder.." actions on context menus.
   So these are normal popups. Hope this won't be too much trouble. 
 
+- LIM: it is not possible to get auto-focus on the search box when opening BSP2 sidebar
+https://bugzilla.mozilla.org/show_bug.cgi?id=1502713
+
 - LIM: No access to the sqlite db of favicons. So I had to code myself the fetch of favicons
   from pages, and then save them into local storage for next time the sidebar is loaded.
   This could make initial load of the add-on quite active, and so I spaced retrieval actions
