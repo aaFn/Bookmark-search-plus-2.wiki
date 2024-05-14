@@ -33,6 +33,10 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Limitations-&-ToDo's
 # Release notes:
 
 Please find here the release notes, TODOs, and some limitations I know of today.
+- 2.0.127 14/05/2024 Improvements
+    - Change decodeURI() to decodeURIComponent() at front of any FF bookmark search, to further increase search results
+      completeness, and tab favicon matching on tab switching or modification (reminder, it seems that the FF API does not
+      interpret escape sequences, and so returns 0 result without this).
 - 2.0.126 09/03/2024 Bugs
     - Corrected a bug on importing from a saved BSP2 config, where the searchHeight option is stored as String, but an
       Integer was expected, which resulted in an import failure when the rememberSizes option is true.
