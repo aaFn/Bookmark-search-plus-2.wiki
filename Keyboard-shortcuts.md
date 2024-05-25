@@ -35,4 +35,20 @@ The following keyboard shortcuts are active in BSP2 (in addition to classical na
     <td><b>Ctrl-Y</b></td>
     <td align="center">Redo last undone operation, if still active in the undo stack (the undo stack is cleared up by any operation which is not an undo or a redo)</td>
   </tr>
+  <tr>
+    <td><b>Enter</b></td>
+    <td align="center">In main panel, open current highlighted bookmark in current tab<br>In search panel, focus on corresponding bookmark in the main panel</td>
+  </tr>
+  <tr>
+    <td><b>Alt+Enter</b></td>
+    <td align="center">Open current highlighted bookmark in current tab</td>
+  </tr>
+  <tr>
+    <td><b>Ctrl+Enter</b></td>
+    <td align="center">Open current highlighted bookmark in a new tab</td>
+  </tr>
+  <tr>
+    <td><b>Shift+Enter</b></td>
+    <td align="center">Open current highlighted bookmark in a new window</td>
+  </tr>
 </table>
