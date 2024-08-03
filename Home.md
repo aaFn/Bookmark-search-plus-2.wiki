@@ -38,7 +38,8 @@ Please find here the release notes, TODOs, and some limitations I know of today.
       getting empty or null data transfers upon enter in some cases.
     - Added support for dragging BSP2 bookmarks from one FF instance to another, and support for dragging one bookmark
       from the native FF bookmark sidebar of another FF instance (cannot do more, nor support folders in that second
-      case, since FF is not sending all data as in past in the "text/x-moz-place" case).
+      case, since FF is not sending all data as in past in the "text/x-moz-place" case - note that the native FF
+      bookmark sidebar has the same limitation and cannot do better).
         https://github.com/aaFn/Bookmark-search-plus-2/issues/304
     - Added display of full path for folders on hover in the standard navigation, in the second line of the bubble.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/297
