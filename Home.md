@@ -33,6 +33,8 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Limitations-&-ToDo's
 # Release notes:
 
 Please find here the release notes, TODOs, and some limitations I know of today.
+- 2.0.129 09/08/2024 Bugs
+    - Corrected a regression on dragging empty folders, introduced in 2.0.128.
 - 2.0.128 03/08/2024 Improvements
     - Added protections in code when dragging BSP2 bookmarks from one FF instance to another: the receiving BSP2 is
       getting empty or null data transfers upon enter in some cases.
