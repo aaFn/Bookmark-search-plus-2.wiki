@@ -30,7 +30,12 @@ https://github.com/aaFn/Bookmark-search-plus-2/wiki/Getting-and-providing-logs-f
 https://github.com/aaFn/Bookmark-search-plus-2/wiki/Limitations-&-ToDo's
 
 --------------
+# Atom (RSS-like) feed for Wiki pages
+Subscribe with an Atom reader to https://github.com/aaFn/Bookmark-search-plus-2/wiki.atom.
+
+--------------
 # Release notes:
+(North Americans: The dates in the following list are in format DD/MM/YYYY.)
 
 Please find here the release notes, TODOs, and some limitations I know of today.
 - 2.0.129 09/08/2024 Bugs
