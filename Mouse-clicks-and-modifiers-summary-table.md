@@ -225,8 +225,7 @@ Cycle displayed search results through Show all / Show folders only / Show bookm
   </tr>
   <tr>
     <td><b>Alt</b></td>
-    <td align="center">n/a (close context menu)</td>
-    <td align="center">like <i>None</i></td>
+    <td colspan="2" align="center">n/a (close context menu)</td>
   </tr>
 </table>
 
