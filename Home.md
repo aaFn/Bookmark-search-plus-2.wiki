@@ -38,6 +38,10 @@ Subscribe with an Atom reader to https://github.com/aaFn/Bookmark-search-plus-2/
 (North Americans: The dates in the following list are in format DD/MM/YYYY.)
 
 Please find here the release notes, TODOs, and some limitations I know of today.
+- 2.0.134 02/05/2025 Improvements
+    - Slight performance improvement of initial display of the panel, by 5% to 10%.
+      Same for the build and display of Search results.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/330
 - 2.0.133 19/01/2025 Improvements
     - Added comments in the options panel that alternate icons should ideally be 16x16 in size, to avoid resizing
       (and possible blurring or non-homothetic scaling due to resizing).
