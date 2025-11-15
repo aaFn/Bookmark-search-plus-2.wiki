@@ -28,6 +28,10 @@ The following keyboard shortcuts are active in BSP2 (in addition to classical na
     <td align="center">On folder, expand all in branch under folder, recursively (even if already open)</td>
   </tr>
   <tr>
+    <td><b>Down Arrow</b></td>
+    <td align="center">In search box, focus on first bookmark in the search panel (like Enter), else go down 1 bookmark in panel</td>
+  </tr>
+  <tr>
     <td><b>Ctrl-Z</b></td>
     <td align="center">Undo last operation, and place it in the undo stack (look at the history window to see it)</td>
   </tr>
@@ -37,7 +41,7 @@ The following keyboard shortcuts are active in BSP2 (in addition to classical na
   </tr>
   <tr>
     <td><b>Enter</b></td>
-    <td align="center">In main panel, open current highlighted bookmark in current tab<br>In search panel, focus on corresponding bookmark in the main panel</td>
+    <td align="center">In main panel, open current highlighted bookmark in current tab<br>In search panel, focus on corresponding bookmark in the main panel<br>In search box, focus on first bookmark in the search panel (like Down Arrow)</td>
   </tr>
   <tr>
     <td><b>Alt+Enter</b></td>
