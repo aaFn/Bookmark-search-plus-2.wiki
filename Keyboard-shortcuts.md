@@ -29,7 +29,7 @@ The following keyboard shortcuts are active in BSP2 (in addition to classical na
   </tr>
   <tr>
     <td><b>Down Arrow</b></td>
-    <td align="center">In search box, focus on first bookmark in the search panel (like Enter), else go down 1 bookmark in panel</td>
+    <td align="center">In search box, focus on first bookmark in the search panel (like Enter) (*), else go down 1 bookmark in panel</td>
   </tr>
   <tr>
     <td><b>Ctrl-Z</b></td>
@@ -56,3 +56,5 @@ The following keyboard shortcuts are active in BSP2 (in addition to classical na
     <td align="center">Open current highlighted bookmark in a new window</td>
   </tr>
 </table>
+
+(*) Since 2.0.136
