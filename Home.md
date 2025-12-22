@@ -38,6 +38,11 @@ Subscribe with an Atom reader to https://github.com/aaFn/Bookmark-search-plus-2/
 (North Americans: The dates in the following list are in format DD/MM/YYYY.)
 
 Please find here the release notes, TODOs, and some limitations I know of today.
+- 2.0.137 22/12/2025 Improvements
+    - Removed browser_style in options_ui in the add-on manifest, since no more supported in future Manifest v3.
+    - Workaround for an FF regression on default dark theme + found a way to better reflect system defaults,
+      even when dark.
+        https://github.com/aaFn/Bookmark-search-plus-2/issues/344
 - 2.0.136 15/11/2025 Improvements
     - Now handle multiple selected/highlighted tabs when doing "Bookmark Tab(s) Here" in the conctext menu.
         https://github.com/aaFn/Bookmark-search-plus-2/issues/334
