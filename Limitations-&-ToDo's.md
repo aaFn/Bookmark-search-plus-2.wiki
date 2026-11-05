@@ -3,11 +3,6 @@ LIMitations / TODO's:
 - TODO: Internationalization (i18n) of the UI with users who want to help.
   Currently only English available.
 
-- TODO: I have no Mac nor Open/FreeBSD, so cannot verify how this is behaving under them, and if
-  there are also variations / different bugs there. I am hoping that since these are all
-  BSD UNIX, this is similar or not far from Linux. Have to rely solely on user feedback
-  for those operating systems.
-
 - TODO: Android (and Chrome OS also?). Are mobile users going to have that many bookmarks and
   install + make use of that extension? Again, will wait for user feedback.
 
@@ -20,6 +15,11 @@ LIMitations / TODO's:
    and https://www.netgear.com/support/product/dg834gv3.aspx
  
 
+
+- LIM: I have no Mac nor Open/FreeBSD, so cannot verify how this is behaving under them, and if
+  there are also variations / different bugs there. I am hoping that since these are all
+  BSD UNIX, this is similar or not far from Linux. Have to rely solely on user feedback
+  for those operating systems.
 
 - LIM: When retrieving favicons, it seems that following redirects in fetch() is not perfect,
   and so we end up with network errors, while the normal browser on such a page gets to some
