@@ -38,6 +38,9 @@ Subscribe with an Atom reader to https://github.com/aaFn/Bookmark-search-plus-2/
 (North Americans: The dates in the following list are in format DD/MM/YYYY.)
 
 Please find here the release notes, TODOs, and some limitations I know of today.
+- 2.0.140 13/11/2026 Improvements
+    - Still some disorder when book-marking multiple selected tabs, changed the code forcing serialization with async/await
+      to fully respect the order of selected tabs and insert the new bookmarks in the same order.
 - 2.0.139 25/10/2026 Improvements
     - When bookmarking multiple selected tabs, respect the order of tabs in the selection to insert new bookmarks in
       the same order.
